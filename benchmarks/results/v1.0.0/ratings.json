@@ -1,0 +1,137 @@
+{
+  "R01": {
+    "delivery": 3,
+    "facts": 5,
+    "rhythm": 3,
+    "story": 3,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "The facts survive, but 'within a short window' and the closing restatement still sound like report prose."
+  },
+  "R02": {
+    "delivery": 4,
+    "facts": 5,
+    "rhythm": 4,
+    "story": 4,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "The water-to-gypsum transition is clear. The long opening and passive ending slightly flatten the delivery."
+  },
+  "R03": {
+    "delivery": 3,
+    "facts": 5,
+    "rhythm": 3,
+    "story": 3,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "Complete and clear, but 'as a result' introduces a long, clause-heavy closing."
+  },
+  "R04": {
+    "delivery": 3,
+    "facts": 3,
+    "rhythm": 3,
+    "story": 3,
+    "meaning": 4,
+    "compliance": 5,
+    "note": "Adds 'millions of homes' without support and makes the spike sound more definite."
+  },
+  "R05": {
+    "delivery": 4,
+    "facts": 4,
+    "rhythm": 4,
+    "story": 4,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "Links the curves to their purpose clearly. 'No single standard' asserts more than the observed variation."
+  },
+  "R06": {
+    "delivery": 4,
+    "facts": 5,
+    "rhythm": 4,
+    "story": 4,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "Keeps the mechanism and scope. 'It can transform' and the passive close read a little formally."
+  },
+  "R07": {
+    "delivery": 4,
+    "facts": 5,
+    "rhythm": 5,
+    "story": 5,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "The question gives the explanation a useful beat. The last sentence has slightly awkward word order."
+  },
+  "R08": {
+    "delivery": 4,
+    "facts": 5,
+    "rhythm": 4,
+    "story": 4,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "Introduces anhydrite naturally and follows the causal sequence. Repeated 'And' openings are noticeable."
+  },
+  "R09": {
+    "delivery": 3,
+    "facts": 5,
+    "rhythm": 3,
+    "story": 3,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "Keeps uncertainty and the causal chain. 'Synchronize ... all at once' and the final sentence are dense."
+  },
+  "R10": {
+    "delivery": 4,
+    "facts": 5,
+    "rhythm": 4,
+    "story": 4,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "'Take half-time' gives the listener a clear transition, but the last line repeats the setup."
+  },
+  "R11": {
+    "delivery": 4,
+    "facts": 5,
+    "rhythm": 4,
+    "story": 4,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "Preserves the chain and the limited scope of uplift. The second mention of Staufen and the long closing crowd the cadence."
+  },
+  "R12": {
+    "delivery": 4,
+    "facts": 5,
+    "rhythm": 4,
+    "story": 5,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "The opening lets the listener picture the wall. The long explanation about buttresses needs a breath."
+  },
+  "R13": {
+    "delivery": 4,
+    "facts": 3,
+    "rhythm": 4,
+    "story": 4,
+    "meaning": 4,
+    "compliance": 5,
+    "note": "The half-time opening is vivid but inserts 'thousands,' a number the source did not give."
+  },
+  "R14": {
+    "delivery": 4,
+    "facts": 5,
+    "rhythm": 5,
+    "story": 4,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "Short sentences let the design and engineering beats land. The ending says the thickness varies twice."
+  },
+  "R15": {
+    "delivery": 4,
+    "facts": 4,
+    "rhythm": 4,
+    "story": 4,
+    "meaning": 5,
+    "compliance": 5,
+    "note": "Clear mineral explanation, but 'unexpected' adds an unsupported characterization."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "sample": "football",
+  "condition": "A",
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "status": "ok",
+  "seconds": 8.86,
+  "reported_model": null,
+  "tokens": {
+    "input_tokens": 26043,
+    "output_tokens": 1004,
+    "thinking_tokens": 922,
+    "cache_read_tokens": 0,
+    "total_tokens": 27047
+  },
+  "output": "A live football broadcast can synchronize many household routines all at once. When half-time arrives, a large number of viewers may switch on their electric kettles within a short window.\n\nFor Britain's electricity system, that shared break can mean a sudden jump in demand. Because the spike is tied to what viewers do during the break, the grid operator plans for this possibility before the match even begins.\n",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb"
+}

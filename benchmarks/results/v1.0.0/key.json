@@ -1,0 +1,77 @@
+{
+  "R01": {
+    "agent": "antigravity",
+    "sample": "football",
+    "condition": "B"
+  },
+  "R02": {
+    "agent": "antigravity",
+    "sample": "staufen",
+    "condition": "B"
+  },
+  "R03": {
+    "agent": "codex",
+    "sample": "walls",
+    "condition": "A"
+  },
+  "R04": {
+    "agent": "codex",
+    "sample": "football",
+    "condition": "A"
+  },
+  "R05": {
+    "agent": "codex",
+    "sample": "walls",
+    "condition": "B"
+  },
+  "R06": {
+    "agent": "codex",
+    "sample": "staufen",
+    "condition": "A"
+  },
+  "R07": {
+    "agent": "claude",
+    "sample": "walls",
+    "condition": "A"
+  },
+  "R08": {
+    "agent": "claude",
+    "sample": "staufen",
+    "condition": "A"
+  },
+  "R09": {
+    "agent": "antigravity",
+    "sample": "football",
+    "condition": "A"
+  },
+  "R10": {
+    "agent": "claude",
+    "sample": "football",
+    "condition": "A"
+  },
+  "R11": {
+    "agent": "antigravity",
+    "sample": "staufen",
+    "condition": "A"
+  },
+  "R12": {
+    "agent": "antigravity",
+    "sample": "walls",
+    "condition": "A"
+  },
+  "R13": {
+    "agent": "codex",
+    "sample": "football",
+    "condition": "B"
+  },
+  "R14": {
+    "agent": "antigravity",
+    "sample": "walls",
+    "condition": "B"
+  },
+  "R15": {
+    "agent": "codex",
+    "sample": "staufen",
+    "condition": "B"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "agent": "claude",
+  "sample": "staufen",
+  "condition": "A",
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "status": "ok",
+  "seconds": 4.15,
+  "reported_model": "claude-sonnet-5-5",
+  "tokens": {
+    "input_tokens": 2,
+    "output_tokens": 136,
+    "cache_creation_input_tokens": 4468,
+    "cache_read_input_tokens": 649
+  },
+  "output": "In Staufen, Germany, engineers drilled for geothermal energy. That drilling opened a route for groundwater to reach rock containing a mineral called anhydrite.\n\nWhen anhydrite meets water, it can turn into gypsum. And in Staufen, that change contributed to swelling in the rock beneath the town.\n\nThe swelling pushed some of the ground upward. And as the ground moved, buildings were damaged.",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb"
+}

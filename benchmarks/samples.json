@@ -1,0 +1,40 @@
+[
+  {
+    "id": "football",
+    "title": "Football and electricity demand",
+    "source": "https://www.neso.energy/news/its-coming-ohm-national-grid-eso-expects-2gw-spike-during-euro-2020-final",
+    "input": "A live football broadcast can make many household routines happen at the same time. At half-time, a large number of viewers may switch on their electric kettles within a short period. For Britain's electricity system, that can mean a sudden increase in demand. The grid operator plans for this possibility before the match. The increase is associated with viewers' actions during the break.",
+    "facts": [
+      "Televised football synchronizes some household routines",
+      "Many viewers may switch on electric kettles around half-time",
+      "Simultaneous kettle use can raise electricity demand suddenly",
+      "Britain's grid operator plans in advance"
+    ]
+  },
+  {
+    "id": "staufen",
+    "title": "Ground uplift in Staufen",
+    "source": "https://lgrbwissen.lgrb-bw.de/geothermie/oberflaechennahe-geothermie/erdwaermesonden/ews-schadensfaelle/schadensfall-staufen",
+    "input": "In Staufen, Germany, geothermal drilling created a route for groundwater to reach rock that contained anhydrite. When anhydrite comes into contact with water, it can turn into gypsum. In Staufen, that change contributed to swelling in the rock below the town. The swelling pushed some of the ground upward. Ground movement damaged buildings.",
+    "facts": [
+      "Staufen is in Germany",
+      "Geothermal drilling gave groundwater a route to rock containing anhydrite",
+      "Contact with water can turn anhydrite into gypsum",
+      "The change contributed to underground swelling, which lifted some of the ground",
+      "Ground movement damaged buildings"
+    ]
+  },
+  {
+    "id": "walls",
+    "title": "Wavy garden walls",
+    "source": "https://historicengland.org.uk/listing/the-list/list-entry/1488076",
+    "input": "Some English gardens are enclosed by brick walls built in alternating curves. A wall with this shape is sometimes called a crinkle-crankle wall. The curves help the wall resist sideways movement. This gives some examples enough stability to stand without buttresses even though they are only one brick thick. The thickness varies from wall to wall.",
+    "facts": [
+      "Some English garden walls take the form of alternating brick curves",
+      "The design is called crinkle-crankle",
+      "The curves help resist sideways movement",
+      "Some examples stand without buttresses at one brick thick",
+      "Thickness varies, so one brick is not universal"
+    ]
+  }
+]

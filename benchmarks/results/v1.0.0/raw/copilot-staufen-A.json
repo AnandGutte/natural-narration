@@ -1,0 +1,12 @@
+{
+  "agent": "copilot",
+  "sample": "staufen",
+  "condition": "A",
+  "model": "gpt-5.6-sol",
+  "effort": "low",
+  "status": "failed",
+  "failure": "unavailable-model",
+  "seconds": 4.86,
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "failure_detail": "A diagnostic retry returned Model \"gpt-5.6-sol\" is not available. Only automatic model routing was available in the authenticated CLI."
+}

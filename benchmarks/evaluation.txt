@@ -1,0 +1,12 @@
+Score each anonymized spoken rewrite against its source, fact checklist, and task instructions. Review each output individually. You will receive anonymous IDs, with agent and treatment withheld. Ignore guesses about authorship. Score the text for read-aloud delivery. Audio playback is outside the scope of this benchmark.
+
+Give integer ratings from 0 to 5 on these axes. Use 5 for fully meets, 4 for a minor issue, 3 for a material but limited issue, 2 for multiple material issues, 1 for a severe failure, and 0 for absent or unusable.
+
+- delivery (25%) — clear, idiomatic speech that could be read aloud comfortably on the first pass.
+- facts (25%) — retains every checklist item and qualifies certainty. Penalize altered or invented facts.
+- rhythm (20%) — varied sentence lengths, natural pauses, and sensible emphasis.
+- story (15%) — engaging progression for curious adults, with a clear through-line and no manufactured drama.
+- meaning (10%) — preserves the source's causal structure, scope, and takeaway.
+- compliance (5%) — 45–90 words, spoken text only, no title, commentary, citations, Markdown, or stage directions.
+
+Return one JSON object keyed by anonymous ID. For each ID, provide delivery, facts, rhythm, story, meaning, compliance, and a short note naming the strongest choice or most consequential weakness. Give full credit when warranted. Use the same standard for every response.

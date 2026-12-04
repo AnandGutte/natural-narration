@@ -1,0 +1,11 @@
+{
+  "agent": "claude",
+  "sample": "football",
+  "condition": "B",
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "status": "failed",
+  "failure": "cli-failure-or-empty-output",
+  "seconds": 3.78,
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb"
+}

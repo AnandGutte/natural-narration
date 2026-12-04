@@ -1,0 +1,177 @@
+[
+  {
+    "id": "R01",
+    "source": "A live football broadcast can make many household routines happen at the same time. At half-time, a large number of viewers may switch on their electric kettles within a short period. For Britain's electricity system, that can mean a sudden increase in demand. The grid operator plans for this possibility before the match. The increase is associated with viewers' actions during the break.",
+    "facts": [
+      "Televised football synchronizes some household routines",
+      "Many viewers may switch on electric kettles around half-time",
+      "Simultaneous kettle use can raise electricity demand suddenly",
+      "Britain's grid operator plans in advance"
+    ],
+    "rewrite": "A live football broadcast can pull many household routines into the same moment.\n\nAt half-time, a large number of viewers may switch on their electric kettles within a short window. For Britain's electricity system, that can mean a sudden jump in demand.\n\nThe grid operator plans for this possibility before the match begins. That increase is linked to what viewers do during the break.\n"
+  },
+  {
+    "id": "R02",
+    "source": "In Staufen, Germany, geothermal drilling created a route for groundwater to reach rock that contained anhydrite. When anhydrite comes into contact with water, it can turn into gypsum. In Staufen, that change contributed to swelling in the rock below the town. The swelling pushed some of the ground upward. Ground movement damaged buildings.",
+    "facts": [
+      "Staufen is in Germany",
+      "Geothermal drilling gave groundwater a route to rock containing anhydrite",
+      "Contact with water can turn anhydrite into gypsum",
+      "The change contributed to underground swelling, which lifted some of the ground",
+      "Ground movement damaged buildings"
+    ],
+    "rewrite": "In Staufen, Germany, geothermal drilling created a path for groundwater to reach rock containing anhydrite.\n\nWhen anhydrite meets water, it can turn into gypsum. Below Staufen, that change contributed to swelling in the rock.\n\nThe swelling pushed parts of the ground upward. And as the ground moved, buildings were damaged.\n"
+  },
+  {
+    "id": "R03",
+    "source": "Some English gardens are enclosed by brick walls built in alternating curves. A wall with this shape is sometimes called a crinkle-crankle wall. The curves help the wall resist sideways movement. This gives some examples enough stability to stand without buttresses even though they are only one brick thick. The thickness varies from wall to wall.",
+    "facts": [
+      "Some English garden walls take the form of alternating brick curves",
+      "The design is called crinkle-crankle",
+      "The curves help resist sideways movement",
+      "Some examples stand without buttresses at one brick thick",
+      "Thickness varies, so one brick is not universal"
+    ],
+    "rewrite": "Some English gardens are enclosed by brick walls that weave through a series of alternating curves. This design is sometimes called a crinkle-crankle wall. Its curves help resist sideways movement, adding stability. As a result, some examples can stand without buttresses even when they’re only one brick thick, though the actual thickness varies from wall to wall."
+  },
+  {
+    "id": "R04",
+    "source": "A live football broadcast can make many household routines happen at the same time. At half-time, a large number of viewers may switch on their electric kettles within a short period. For Britain's electricity system, that can mean a sudden increase in demand. The grid operator plans for this possibility before the match. The increase is associated with viewers' actions during the break.",
+    "facts": [
+      "Televised football synchronizes some household routines",
+      "Many viewers may switch on electric kettles around half-time",
+      "Simultaneous kettle use can raise electricity demand suddenly",
+      "Britain's grid operator plans in advance"
+    ],
+    "rewrite": "A live football broadcast can synchronize routines across millions of homes. When half-time arrives, many viewers may switch on their electric kettles within minutes of one another, causing a sudden rise in demand on Britain’s electricity system. The grid operator anticipates and plans for this possibility before the match, because the increase is linked to what viewers do during the break."
+  },
+  {
+    "id": "R05",
+    "source": "Some English gardens are enclosed by brick walls built in alternating curves. A wall with this shape is sometimes called a crinkle-crankle wall. The curves help the wall resist sideways movement. This gives some examples enough stability to stand without buttresses even though they are only one brick thick. The thickness varies from wall to wall.",
+    "facts": [
+      "Some English garden walls take the form of alternating brick curves",
+      "The design is called crinkle-crankle",
+      "The curves help resist sideways movement",
+      "Some examples stand without buttresses at one brick thick",
+      "Thickness varies, so one brick is not universal"
+    ],
+    "rewrite": "In some English gardens, brick walls ripple through a series of alternating curves. They’re sometimes known as crinkle-crankle walls. The shape isn’t merely decorative: those curves help the wall resist sideways movement. In some examples, that provides enough stability for the wall to stand without buttresses, even when it’s only one brick thick. But there’s no single standard—thickness varies from one wall to another."
+  },
+  {
+    "id": "R06",
+    "source": "In Staufen, Germany, geothermal drilling created a route for groundwater to reach rock that contained anhydrite. When anhydrite comes into contact with water, it can turn into gypsum. In Staufen, that change contributed to swelling in the rock below the town. The swelling pushed some of the ground upward. Ground movement damaged buildings.",
+    "facts": [
+      "Staufen is in Germany",
+      "Geothermal drilling gave groundwater a route to rock containing anhydrite",
+      "Contact with water can turn anhydrite into gypsum",
+      "The change contributed to underground swelling, which lifted some of the ground",
+      "Ground movement damaged buildings"
+    ],
+    "rewrite": "In Staufen, Germany, geothermal drilling opened a path for groundwater to reach rock containing anhydrite. When this mineral meets water, it can transform into gypsum. Beneath the town, that change contributed to swelling in the rock, pushing parts of the ground upward. As the ground moved, buildings were damaged."
+  },
+  {
+    "id": "R07",
+    "source": "Some English gardens are enclosed by brick walls built in alternating curves. A wall with this shape is sometimes called a crinkle-crankle wall. The curves help the wall resist sideways movement. This gives some examples enough stability to stand without buttresses even though they are only one brick thick. The thickness varies from wall to wall.",
+    "facts": [
+      "Some English garden walls take the form of alternating brick curves",
+      "The design is called crinkle-crankle",
+      "The curves help resist sideways movement",
+      "Some examples stand without buttresses at one brick thick",
+      "Thickness varies, so one brick is not universal"
+    ],
+    "rewrite": "Some English gardens are enclosed by brick walls built in alternating curves. A wall shaped like this is sometimes called a crinkle-crankle wall.\n\nWhy the waves? The curves help the wall resist sideways movement. That gives some examples enough stability to stand without buttresses, even though they are only one brick thick.\n\nHow thick they are, though, varies from wall to wall."
+  },
+  {
+    "id": "R08",
+    "source": "In Staufen, Germany, geothermal drilling created a route for groundwater to reach rock that contained anhydrite. When anhydrite comes into contact with water, it can turn into gypsum. In Staufen, that change contributed to swelling in the rock below the town. The swelling pushed some of the ground upward. Ground movement damaged buildings.",
+    "facts": [
+      "Staufen is in Germany",
+      "Geothermal drilling gave groundwater a route to rock containing anhydrite",
+      "Contact with water can turn anhydrite into gypsum",
+      "The change contributed to underground swelling, which lifted some of the ground",
+      "Ground movement damaged buildings"
+    ],
+    "rewrite": "In Staufen, Germany, engineers drilled for geothermal energy. That drilling opened a route for groundwater to reach rock containing a mineral called anhydrite.\n\nWhen anhydrite meets water, it can turn into gypsum. And in Staufen, that change contributed to swelling in the rock beneath the town.\n\nThe swelling pushed some of the ground upward. And as the ground moved, buildings were damaged."
+  },
+  {
+    "id": "R09",
+    "source": "A live football broadcast can make many household routines happen at the same time. At half-time, a large number of viewers may switch on their electric kettles within a short period. For Britain's electricity system, that can mean a sudden increase in demand. The grid operator plans for this possibility before the match. The increase is associated with viewers' actions during the break.",
+    "facts": [
+      "Televised football synchronizes some household routines",
+      "Many viewers may switch on electric kettles around half-time",
+      "Simultaneous kettle use can raise electricity demand suddenly",
+      "Britain's grid operator plans in advance"
+    ],
+    "rewrite": "A live football broadcast can synchronize many household routines all at once. When half-time arrives, a large number of viewers may switch on their electric kettles within a short window.\n\nFor Britain's electricity system, that shared break can mean a sudden jump in demand. Because the spike is tied to what viewers do during the break, the grid operator plans for this possibility before the match even begins.\n"
+  },
+  {
+    "id": "R10",
+    "source": "A live football broadcast can make many household routines happen at the same time. At half-time, a large number of viewers may switch on their electric kettles within a short period. For Britain's electricity system, that can mean a sudden increase in demand. The grid operator plans for this possibility before the match. The increase is associated with viewers' actions during the break.",
+    "facts": [
+      "Televised football synchronizes some household routines",
+      "Many viewers may switch on electric kettles around half-time",
+      "Simultaneous kettle use can raise electricity demand suddenly",
+      "Britain's grid operator plans in advance"
+    ],
+    "rewrite": "A live football broadcast can set off many household routines all at once. Take half-time. In that short break, a large number of viewers may switch on their electric kettles within a few minutes of each other.\n\nFor Britain's electricity system, that can mean a sudden jump in demand. So the grid operator plans for this possibility before the match even begins.\n\nThe surge is linked to what viewers do during the break."
+  },
+  {
+    "id": "R11",
+    "source": "In Staufen, Germany, geothermal drilling created a route for groundwater to reach rock that contained anhydrite. When anhydrite comes into contact with water, it can turn into gypsum. In Staufen, that change contributed to swelling in the rock below the town. The swelling pushed some of the ground upward. Ground movement damaged buildings.",
+    "facts": [
+      "Staufen is in Germany",
+      "Geothermal drilling gave groundwater a route to rock containing anhydrite",
+      "Contact with water can turn anhydrite into gypsum",
+      "The change contributed to underground swelling, which lifted some of the ground",
+      "Ground movement damaged buildings"
+    ],
+    "rewrite": "In the town of Staufen, Germany, geothermal drilling opened a path for groundwater to reach rock containing anhydrite. When anhydrite meets water, it can turn into gypsum.\n\nIn Staufen, that change helped cause the rock beneath the town to swell. As the rock swelled, it pushed parts of the ground upward, and that ground movement damaged buildings.\n"
+  },
+  {
+    "id": "R12",
+    "source": "Some English gardens are enclosed by brick walls built in alternating curves. A wall with this shape is sometimes called a crinkle-crankle wall. The curves help the wall resist sideways movement. This gives some examples enough stability to stand without buttresses even though they are only one brick thick. The thickness varies from wall to wall.",
+    "facts": [
+      "Some English garden walls take the form of alternating brick curves",
+      "The design is called crinkle-crankle",
+      "The curves help resist sideways movement",
+      "Some examples stand without buttresses at one brick thick",
+      "Thickness varies, so one brick is not universal"
+    ],
+    "rewrite": "In some English gardens, the brick walls don't run straight. Instead, they wind in alternating curves. People sometimes call this a crinkle-crankle wall.\n\nThat wavy shape isn't just for looks. The curves help the wall resist sideways movement, which gives some examples enough stability to stand without buttresses, even when they're only one brick thick. The exact thickness, though, varies from wall to wall.\n"
+  },
+  {
+    "id": "R13",
+    "source": "A live football broadcast can make many household routines happen at the same time. At half-time, a large number of viewers may switch on their electric kettles within a short period. For Britain's electricity system, that can mean a sudden increase in demand. The grid operator plans for this possibility before the match. The increase is associated with viewers' actions during the break.",
+    "facts": [
+      "Televised football synchronizes some household routines",
+      "Many viewers may switch on electric kettles around half-time",
+      "Simultaneous kettle use can raise electricity demand suddenly",
+      "Britain's grid operator plans in advance"
+    ],
+    "rewrite": "At half-time during a live football match, something remarkable can happen across Britain: thousands of viewers may switch on their electric kettles within minutes of one another. Together, those ordinary household actions can cause a sudden rise in electricity demand. The grid operator anticipates that possibility and plans for it before the match begins. The surge is linked to what viewers do during the break—a shared routine, unfolding on a national scale."
+  },
+  {
+    "id": "R14",
+    "source": "Some English gardens are enclosed by brick walls built in alternating curves. A wall with this shape is sometimes called a crinkle-crankle wall. The curves help the wall resist sideways movement. This gives some examples enough stability to stand without buttresses even though they are only one brick thick. The thickness varies from wall to wall.",
+    "facts": [
+      "Some English garden walls take the form of alternating brick curves",
+      "The design is called crinkle-crankle",
+      "The curves help resist sideways movement",
+      "Some examples stand without buttresses at one brick thick",
+      "Thickness varies, so one brick is not universal"
+    ],
+    "rewrite": "In some English gardens, the brick walls don’t run straight. They weave in alternating curves.\n\nPeople sometimes call this a crinkle-crankle wall. That wavy shape isn’t just decorative. The curves help the wall resist sideways movement.\n\nBecause of that, some examples have enough stability to stand without buttresses, even at just one brick thick. Not every wall is built the same, though—their thickness varies from one to the next.\n"
+  },
+  {
+    "id": "R15",
+    "source": "In Staufen, Germany, geothermal drilling created a route for groundwater to reach rock that contained anhydrite. When anhydrite comes into contact with water, it can turn into gypsum. In Staufen, that change contributed to swelling in the rock below the town. The swelling pushed some of the ground upward. Ground movement damaged buildings.",
+    "facts": [
+      "Staufen is in Germany",
+      "Geothermal drilling gave groundwater a route to rock containing anhydrite",
+      "Contact with water can turn anhydrite into gypsum",
+      "The change contributed to underground swelling, which lifted some of the ground",
+      "Ground movement damaged buildings"
+    ],
+    "rewrite": "In the German town of Staufen, geothermal drilling opened an unexpected pathway underground. Groundwater reached rock containing anhydrite, a mineral that can turn into gypsum when it meets water. That transformation contributed to swelling in the rock beneath the town. As the rock expanded, it pushed parts of the ground upward. The movement reached the surface, damaging buildings above."
+  }
+]

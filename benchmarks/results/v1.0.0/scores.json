@@ -1,0 +1,40 @@
+{
+  "antigravity": {
+    "pairs": {
+      "football": {
+        "B": 76.0,
+        "A": 76.0
+      },
+      "staufen": {
+        "B": 88.0,
+        "A": 88.0
+      },
+      "walls": {
+        "A": 91.0,
+        "B": 92.0
+      }
+    },
+    "baseline": 85.0,
+    "skill": 85.33,
+    "delta": 0.33
+  },
+  "codex": {
+    "pairs": {
+      "football": {
+        "A": 64.0,
+        "B": 76.0
+      },
+      "staufen": {
+        "A": 88.0,
+        "B": 83.0
+      },
+      "walls": {
+        "A": 76.0,
+        "B": 83.0
+      }
+    },
+    "baseline": 76.0,
+    "skill": 80.67,
+    "delta": 4.67
+  }
+}

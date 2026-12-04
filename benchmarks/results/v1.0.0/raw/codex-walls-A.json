@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "sample": "walls",
+  "condition": "A",
+  "model": "gpt-5.6-sol",
+  "effort": "low",
+  "status": "ok",
+  "seconds": 5.34,
+  "reported_model": null,
+  "tokens": {
+    "input_tokens": 20245,
+    "cached_input_tokens": 11520,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 74,
+    "reasoning_output_tokens": 0
+  },
+  "output": "Some English gardens are enclosed by brick walls that weave through a series of alternating curves. This design is sometimes called a crinkle-crankle wall. Its curves help resist sideways movement, adding stability. As a result, some examples can stand without buttresses even when they’re only one brick thick, though the actual thickness varies from wall to wall.",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb"
+}

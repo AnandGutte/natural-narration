@@ -1,0 +1,61 @@
+{
+  "tested_on": "2026-12-04",
+  "skills_cli": "1.7.0",
+  "node": "22.22.2",
+  "agents": [
+    {
+      "id": "codex",
+      "cli": "0.166.0",
+      "model": "gpt-5.6-sol",
+      "effort": "low",
+      "installer": "verified",
+      "native_discovery": "skills/list in Codex app-server",
+      "quality": "3 complete pairs"
+    },
+    {
+      "id": "claude",
+      "cli": "2.1.332",
+      "model": "claude-sonnet-5-5",
+      "effort": "low",
+      "installer": "verified",
+      "native_discovery": "/skills listed the project copy",
+      "quality": "not tested as a pair; three baseline successes and three treatment failures without usable output"
+    },
+    {
+      "id": "antigravity",
+      "cli": "1.5.24",
+      "model": "gemini-4-hydrogen-low",
+      "effort": "low",
+      "installer": "verified",
+      "native_discovery": "/skills reported the project path",
+      "quality": "3 complete pairs"
+    },
+    {
+      "id": "gemini",
+      "cli": null,
+      "model": null,
+      "effort": null,
+      "installer": "target verified",
+      "native_discovery": "CLI absent",
+      "quality": "not tested"
+    },
+    {
+      "id": "opencode",
+      "cli": null,
+      "model": null,
+      "effort": null,
+      "installer": "target verified",
+      "native_discovery": "CLI absent",
+      "quality": "not tested"
+    },
+    {
+      "id": "copilot",
+      "cli": "1.0.112",
+      "model": "gpt-5.6-sol (rejected)",
+      "effort": "low",
+      "installer": "verified",
+      "native_discovery": "/skills info reported the project path",
+      "quality": "not tested; the CLI rejected the requested fixed model and the available plan offered automatic model routing"
+    }
+  ]
+}

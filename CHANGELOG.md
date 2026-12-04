@@ -6,3 +6,4 @@
 - Preserves the writing profiles, read-aloud pass, controlled listening comparisons, and approved-output handling.
 - Makes local text-to-speech optional and documents a portable video handoff.
 - Adds newly written before-and-after examples for three documentary topics.
+- Adds a reproducible cross-agent benchmark with paired results, blind ratings, raw outputs, and skipped-agent reasons.

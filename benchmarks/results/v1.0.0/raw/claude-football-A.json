@@ -1,0 +1,18 @@
+{
+  "agent": "claude",
+  "sample": "football",
+  "condition": "A",
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "status": "ok",
+  "seconds": 3.77,
+  "reported_model": "claude-sonnet-5-5",
+  "tokens": {
+    "input_tokens": 2,
+    "output_tokens": 120,
+    "cache_creation_input_tokens": 4459,
+    "cache_read_input_tokens": 649
+  },
+  "output": "A live football broadcast can set off many household routines all at once. Take half-time. In that short break, a large number of viewers may switch on their electric kettles within a few minutes of each other.\n\nFor Britain's electricity system, that can mean a sudden jump in demand. So the grid operator plans for this possibility before the match even begins.\n\nThe surge is linked to what viewers do during the break.",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb"
+}

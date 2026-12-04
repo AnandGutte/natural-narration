@@ -46,6 +46,23 @@ These are newly written text comparisons. The [full examples](skills/natural-nar
 | **Why the ground rose in Staufen** | Geothermal drilling allowed groundwater to reach rock containing anhydrite beneath Staufen. The mineral's transformation into gypsum caused expansion and lifted the ground above it. | Geothermal drilling opened a path for groundwater into the rock beneath Staufen. The water reached a mineral in the rock called anhydrite. As it turned into gypsum, the rock expanded and pushed the ground up. |
 | **England's wavy brick walls** | The alternating curves of a crinkle-crankle garden wall provide enough rigidity for some examples to stand without buttresses, even when built just one brick thick. | Picture a crinkle-crankle garden wall. It bends one way, then the other. Those curves stiffen the wall. Some stand without buttresses, just one brick thick. |
 
+## Cross-agent benchmark
+
+Three documentary topics, one run per condition, and blind grading of the written outputs. The scores are out of 100. “With skill” means the agent received the packaged writing guidance in its prompt. Installer and native discovery checks are listed separately from writing quality.
+
+| Agent | Installation check | Paired samples | Alone | With skill | Change |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Codex · GPT-5.6 Sol | Installed and discovered | 3 | 76.0 | 80.7 | +4.7 |
+| Claude Code · Sonnet 5.5 | Installed and discovered | 0 | — | — | Three baseline runs completed. Treatment runs failed. |
+| Antigravity CLI · Gemini 4 Hydrogen | Installed and discovered | 3 | 85.0 | 85.3 | +0.3 |
+| Gemini CLI | Installer target verified | 0 | — | — | CLI absent |
+| OpenCode | Installer target verified | 0 | — | — | CLI absent |
+| GitHub Copilot CLI | Installed and discovered | 0 | — | — | Fixed model unavailable |
+
+Codex regressed by 5 points on Staufen after adding an unsupported characterization. Antigravity tied on two of the three samples. The small sample and one evaluator limit what the scores can establish. [Methods, raw outputs, and scores](benchmarks/README.md)
+
+
+
 ## What's included
 
 - [Skill instructions](skills/natural-narration/SKILL.md) for drafting, previewing, and reviewing narration.
