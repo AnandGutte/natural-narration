@@ -1,6 +1,6 @@
-# Natural Narration
+# Natural Narration — a voiceover script humanizer
 
-An Agent Skill for turning stiff scripts into spoken narration for documentaries, video voiceovers, explainers, and short-form video. It gives your agent a repeatable editing pass for rhythm, conversational transitions, and clear explanations while preserving names, facts, and uncertainty.
+Natural Narration is an Agent Skill for writing and humanizing voiceover scripts for YouTube, documentaries, video essays, and explainers. It helps Codex, Claude Code, Antigravity CLI, and GitHub Copilot CLI turn stiff copy into natural spoken narration, with a focus on rhythm, transitions, pronunciation, and preserving the facts.
 
 The writing workflow runs in your agent with no extra package or model to install. Optional local text-to-speech (TTS) uses a separately installed engine and an authorized voice reference.
 
@@ -26,17 +26,17 @@ Use the [skills CLI agent list](https://github.com/vercel-labs/skills/blob/main/
 | Claude Code | `.claude/skills/` | `/natural-narration` |
 | Antigravity CLI | `.agents/skills/` | `/natural-narration` |
 
-## Use it
+## Write and edit voiceover scripts
 
-Ask for the skill by name, then give the agent the audience, the desired tone, and the source text. For example:
+Ask for the skill by name and give the agent your audience, tone, and source text. For a YouTube voiceover, include the section you want to revise and flag names, numbers, and claims the script needs to preserve.
 
 > Use Natural Narration to rewrite this documentary opening for curious adults. Keep the facts and level of certainty. Return the spoken copy first, with any pronunciation or delivery notes below it.
 
-> Use Natural Narration to make this explainer easier to read aloud. Keep the technical terms and define them where they first matter. Leave the approved closing line intact.
+> Use Natural Narration to humanize this YouTube voiceover script. Keep the technical terms and define them where they first matter. Make the sentences easier to read aloud and leave the approved closing line intact.
 
 For audio work, ask for a short preview and use the [local generation guide](skills/natural-narration/references/generation.md) and [listening checklist](skills/natural-narration/references/listening.md). Compare different wording with the voice, model, speed, and seed fixed. Compare seeds using identical text. Use only authorized voice recordings and handle sensitive material according to your agent's data settings.
 
-## Before and after
+## Narration script examples
 
 These are newly written text comparisons. The [full examples](skills/natural-narration/references/examples.md) include sources and explain the edits.
 
@@ -61,8 +61,6 @@ Three documentary topics, one run per condition, and blind grading of the writte
 
 Codex regressed by 5 points on Staufen after adding an unsupported characterization. Antigravity tied on two of the three samples. The small sample and one evaluator limit what the scores can establish. [Methods, raw outputs, and scores](benchmarks/README.md)
 
-
-
 ## What's included
 
 - [Skill instructions](skills/natural-narration/SKILL.md) for drafting, previewing, and reviewing narration.
@@ -74,4 +72,4 @@ Codex regressed by 5 points on Staufen after adding an unsupported characterizat
 
 Copyright (c) 2026 Anand Gutte. Licensed under [CC BY 4.0](LICENSE). Adapted from [Natural Narration in Local Voice Studio v0.2.0](https://github.com/AnandGutte/local-voice-studio/tree/v0.2.0/skills/natural-narration) by Anand Gutte. The standalone edition generalizes synthesis instructions, makes the editing path independent of a TTS engine, and adds writing examples. See the [Agent Skills specification](https://agentskills.io/specification) for the package format.
 
-If you try the skill on a script, a GitHub star helps others find it. Share suggestions with a public or synthetic example in [GitHub Issues](https://github.com/AnandGutte/natural-narration/issues).
+Browse the [skills.sh listing](https://skills.sh/anandgutte/natural-narration/natural-narration) or share feedback with a public or synthetic script in [GitHub Issues](https://github.com/AnandGutte/natural-narration/issues).
