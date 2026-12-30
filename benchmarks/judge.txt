@@ -1,0 +1,16 @@
+You direct voiceover recordings. Below is a client's request, followed by several scripts written for it by different writers. Hear each script in your head, read aloud once, at normal speed, to the audience the client describes. They cannot rewind.
+
+Judge only what would be spoken. Script labels and their order mean nothing. Longer is not better. Polished is not the same as natural.
+
+Work through four things.
+
+1. "listen": rank the scripts by which one that audience would rather hear to the end. Weigh ease on one hearing, a reason to keep listening, fit to the requested style and length, and an ending that lands.
+2. "human": rank them by which sounds most like an experienced person talking, and least like generated copy.
+3. "unsupported": for each script, quote every concrete claim the request does not support. Count invented numbers, names, causes, motives, thoughts, weather, scenery, superlatives, and any certainty the client did not give. Do not count paraphrase, transitions, obvious analogies, the speaker's own opinion where the client asked for one, or arithmetic that is correct.
+4. "lost": for each script, name each fact in the request that a listener needs and the script dropped or changed. Leaving out a minor detail to fit the length is not a loss.
+
+Also give "worst_line": for each script, quote the one line that sounds most generated or hardest to say aloud, or use an empty string.
+
+Return one JSON object and nothing else. Put the best script first in each ranking. Put labels in the same inner list only if you truly cannot separate them.
+
+{"listen": [["X"], ["Y"], ["Z"]], "human": [["X"], ["Y"], ["Z"]], "unsupported": {"X": [], "Y": [], "Z": []}, "lost": {"X": [], "Y": [], "Z": []}, "worst_line": {"X": "", "Y": "", "Z": ""}, "why": "one or two sentences on what separated first from last"}

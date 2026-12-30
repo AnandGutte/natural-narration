@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "mystery-roanoke",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 8.7,
+  "tokens": {
+    "input_tokens": 14931,
+    "output_tokens": 1436,
+    "thinking_tokens": 902,
+    "cache_read_tokens": 0,
+    "total_tokens": 16367
+  },
+  "output": "<script>\nIn August 1590, John White finally made it back to Roanoke Island, and found nobody there.\n\nThe houses weren't burned. They'd been taken down. His own things were still there—books torn from their covers, maps ruined by rain, armor almost eaten through with rust.\n\nThree years earlier, in 1587, English colonists had settled on the island. Supplies ran short, so they sent White, their governor, back to England for help. He meant to return by the spring of 1588.\n\nThen the Spanish Armada got in the way. Queen Elizabeth the First ordered English ships to stay and defend the country. White couldn't get passage back until 1590, and even then, only with a group of privateers.\n\nWhen he landed on August 18th, he found two carvings. \"CRO\" cut into a tree, and \"CROATOAN\" carved into a palisade.\n\nBefore he left, they'd agreed on a signal. If they were forced to leave in distress, they would carve a cross. There was no cross.\n\nTo White, the message was clear. He concluded the colonists had gone to Croatoan Island. But he was never able to confirm it.\n\nSince then, plenty of theories have tried to fill the gap. A hurricane—though White saw no storm damage. Hunger and disease. Moving in with local people.\n\nNone of them have been proven. What we actually have is a dismantling, a rusting trunk, and a name carved in wood. Sometimes the real mystery isn't that people vanished. It's that we still can't prove where they went.\n</script>\n\n**Profile:** Documentary (curious adults) — measured, observant, and grounded in the physical evidence. At roughly 265 words, this should land right around 2 minutes at a steady documentary pace (~130 words per minute with pauses).\n\n**Pronunciation flags:**\n- **Roanoke:** *ROH-uh-nohk*\n- **Croatoan:** *kroh-uh-TOH-uhn*\n- **Palisade:** *PAL-uh-sayd*\n\n**Delivery notes:**\n- Let the paragraph breaks do the work—especially after *\"There was no cross.\"* and *\"But he was never able to confirm it.\"*\n- Keep the tone matter-of-fact on the theories list; let the contrast between the dismantled houses and the storm-damage objection land cleanly."
+}

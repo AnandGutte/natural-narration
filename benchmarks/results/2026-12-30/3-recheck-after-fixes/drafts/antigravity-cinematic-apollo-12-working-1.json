@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "cinematic-apollo-12",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "c82a22418417dbfc3ae69a9608d066914edd109b33cc6cb65afc5900f8378936",
+  "status": "ok",
+  "seconds": 11.4,
+  "tokens": {
+    "input_tokens": 18699,
+    "output_tokens": 1713,
+    "thinking_tokens": 1456,
+    "cache_read_tokens": 0,
+    "total_tokens": 20412
+  },
+  "output": "<script>\nNovember 14th, 1969. Apollo 12 lifts off from Kennedy Space Center, rising from Pad A at Launch Complex 39 on a Saturn V.\n\nThirty-six and a half seconds into the flight, at about six thousand feet, lightning strikes the rocket.\n\nAt fifty-two seconds, it's struck again.\n\nOn board, there's an electrical disturbance.\n\nIn Mission Control, flight controller John Aaron spots the way back. He realises normal readings can be restored by switching the Signal Conditioning Electronics—the SCE—to its auxiliary setting. On auxiliary, it still works when the voltage is low.\n\nThey make the switch. The readings come back.\n\nApollo 12 goes on to the Moon, and the crew comes home safely.\n</script>\n\n**Notes:**\n- **Voice:** Cinematic storytelling (~130 words per minute), leaving room for picture, sound design, and music.\n- **Length:** 111 words, which reads in roughly 50–55 seconds at a measured pace and lands around 70 seconds with cinematic pauses.\n- **Facts:** Strictly limited to the NASA notes provided; no external details added."
+}

@@ -1,0 +1,242 @@
+{
+  "P008": {
+    "writer": "antigravity",
+    "scenario": "v1-staufen",
+    "repeat": 2,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P001": {
+    "writer": "codex",
+    "scenario": "v1-walls",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P002": {
+    "writer": "antigravity",
+    "scenario": "v1-staufen",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P004": {
+    "writer": "antigravity",
+    "scenario": "v1-staufen",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P007": {
+    "writer": "codex",
+    "scenario": "v1-football",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P006": {
+    "writer": "codex",
+    "scenario": "v1-staufen",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P003": {
+    "writer": "codex",
+    "scenario": "v1-staufen",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P005": {
+    "writer": "antigravity",
+    "scenario": "v1-football",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P011": {
+    "writer": "codex",
+    "scenario": "v1-football",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P012": {
+    "writer": "antigravity",
+    "scenario": "v1-football",
+    "repeat": 2,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P009": {
+    "writer": "antigravity",
+    "scenario": "v1-football",
+    "repeat": 1,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P010": {
+    "writer": "antigravity",
+    "scenario": "v1-football",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P016": {
+    "writer": "codex",
+    "scenario": "v1-walls",
+    "repeat": 2,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P014": {
+    "writer": "codex",
+    "scenario": "v1-football",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P015": {
+    "writer": "codex",
+    "scenario": "v1-staufen",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P013": {
+    "writer": "antigravity",
+    "scenario": "v1-walls",
+    "repeat": 2,
+    "labels": {
+      "X": "none",
+      "Y": "working",
+      "Z": "v1.0.0"
+    }
+  },
+  "P018": {
+    "writer": "antigravity",
+    "scenario": "v1-walls",
+    "repeat": 2,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "working",
+      "Z": "none"
+    }
+  },
+  "P017": {
+    "writer": "antigravity",
+    "scenario": "v1-walls",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P020": {
+    "writer": "codex",
+    "scenario": "v1-walls",
+    "repeat": 1,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P019": {
+    "writer": "antigravity",
+    "scenario": "v1-staufen",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P021": {
+    "writer": "codex",
+    "scenario": "v1-football",
+    "repeat": 2,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P022": {
+    "writer": "codex",
+    "scenario": "v1-walls",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P023": {
+    "writer": "antigravity",
+    "scenario": "v1-walls",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P024": {
+    "writer": "codex",
+    "scenario": "v1-staufen",
+    "repeat": 2,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "emotional-repair-shop",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 10.5,
+  "tokens": {
+    "input_tokens": 14806,
+    "output_tokens": 1076,
+    "thinking_tokens": 713,
+    "cache_read_tokens": 0,
+    "total_tokens": 15882
+  },
+  "output": "<script>\nFor forty-one years, Tomasz Wierzba repaired radios on Dunmore Street.\n\nWhen customers didn't come back for them, he kept them. One hundred and twelve radios, each with a paper tag tied to the dial: a name, a date, and what was wrong.\n\nTomasz died in March. Now his daughter, Hania, is closing the shop.\n\nBefore she clears the shelves, she has been phoning the names on the tags. So far, nineteen people have come in.\n\nOne of them was a man in his seventies. The tag on his radio was in his mother's name, from nineteen eighty-three. It read: hums on long wave.\n\nTomasz had fixed it. He had fixed all of them.\n\nHania has kept one radio for herself. Its tag has no name on it.\n</script>\n\n**Profile:** Documentary (measured, observant, unsentimental).\n\n**Timing:** ~132 words. At a unhurried documentary pace with room for the pauses between paragraphs, this sits right around 70–75 seconds.\n\n**Pronunciation flags:**\n- **Tomasz Wierzba** — Confirm Polish pronunciation with the family (roughly *TOH-mash VYEZH-bah*).\n- **Hania** — Confirm pronunciation with the family (roughly *HAH-nyah*).\n\n**Delivery notes:**\n- Keep the tone plain and matter-of-fact; let the numbers (*forty-one years*, *one hundred and twelve*, *nineteen eighty-three*) carry the weight without leaning on them emotionally.\n- Give a full beat of silence after *\"He had fixed all of them.\"* and before the final line."
+}

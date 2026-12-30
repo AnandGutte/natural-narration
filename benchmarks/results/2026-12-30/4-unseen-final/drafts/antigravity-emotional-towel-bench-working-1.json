@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "emotional-towel-bench",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "99245db00a2dc6931762e4977dc31f060ce216776c8aee6319ecb58049980433",
+  "status": "ok",
+  "seconds": 8.5,
+  "tokens": {
+    "input_tokens": 18091,
+    "output_tokens": 1406,
+    "thinking_tokens": 1139,
+    "cache_read_tokens": 0,
+    "total_tokens": 19497
+  },
+  "output": "<script>\nLen Okafor came to Tuesday Morning Swimmers from the second week, back in 1976, right up until last autumn. In all that time at Calder Street baths, he never once got in the water.\n\nHe couldn't swim. His wife Beryl could, so he drove her. While she was in the pool, he sat on the bench by the shallow end and looked after everyone's towels and glasses. He knew whose towel was whose. If you got out at the wrong end, he'd walk round with it.\n\nBeryl died in 2009. Len came the next Tuesday, and he kept coming. We offered to teach him, more than once, and he always said the same thing: somebody had to mind the towels.\n\nHe died in October, aged eighty-eight.\n\nNobody sits on the bench on Tuesdays now. Nobody decided that. We put our towels on it.\n</script>\n\n**Notes**\n- **Voice:** Emotional storytelling (steady, plain, letting the facts carry the weight without telling the audience how to feel).\n- **Length:** 145 words—about 70–90 seconds at a natural, unhurried pace with room for the photos to breathe."
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "mystery-roanoke",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "8ec3cd42daa1d362c175b7ce0379452ffec7293c98792b61e0fc7c6ec35f7f75",
+  "status": "ok",
+  "seconds": 11.8,
+  "tokens": {
+    "input_tokens": 17837,
+    "output_tokens": 2236,
+    "thinking_tokens": 1747,
+    "cache_read_tokens": 0,
+    "total_tokens": 20073
+  },
+  "output": "<script>\nOn August eighteenth, 1590, John White landed on Roanoke Island, and the colony he'd left behind was gone.\n\nHe was the governor, and he'd only meant to be away for a few months. Back in 1587, supplies had run short, so the colonists sent him to England for help. He planned to return by the spring of 1588. Then the Spanish Armada got in the way. Elizabeth the First ordered English ships to stay and defend the country. White couldn't get passage back until 1590, when he finally caught a ride with a group of privateers.\n\nThree years late, he walked into an empty settlement.\n\nWhat he found didn't look like a sudden attack or a panic. The houses hadn't been destroyed; they'd been taken down. His own belongings were still there, left to the weather: books torn from their covers, maps spoiled by rain, armour almost eaten through with rust.\n\nAnd there was a message. On a tree, someone had carved the letters \"CRO\". On a palisade, the full word: \"CROATOAN\".\n\nThat mattered, because before White left in 1587, they'd agreed on a signal. If the colonists ever had to leave in distress, they would carve a cross. White looked, and there was no cross.\n\nPutting it together—the dismantled houses, the clear carving, the missing cross—White concluded they hadn't been wiped out. He believed they'd packed up and gone to Croatoan Island.\n\nSince then, people have suggested a hurricane, though White saw no storm damage. Others point to hunger and disease, or the colonists moving in with local people. None of those theories has been proven. As for White himself, he was never able to get to Croatoan Island to confirm what he thought.\n</script>\n\n**Notes:**\n- **Voice:** History and mystery (~145 wpm), laying out the physical evidence John White found and keeping unproven theories clearly separated.\n- **Length:** ~268 words (about 1 minute 50 seconds at 145 wpm).\n- **Pronunciation:** \"Croatoan\" is typically pronounced *kroh-uh-TOH-un*."
+}

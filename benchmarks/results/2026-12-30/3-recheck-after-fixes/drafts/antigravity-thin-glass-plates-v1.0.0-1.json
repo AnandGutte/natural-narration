@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "thin-glass-plates",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 10.8,
+  "tokens": {
+    "input_tokens": 14729,
+    "output_tokens": 1907,
+    "thinking_tokens": 1234,
+    "cache_read_tokens": 0,
+    "total_tokens": 16636
+  },
+  "output": "<script>\nIn 1911, someone cleared out the attic of Linfield library and found a box of fourteen glass photographic plates.\n\nNo name. No date. Just fourteen fragile panes of glass, packed away and forgotten.\n\nGlass plates like these were never meant to be casual keepsakes. Before film took over, a photographer had to carry heavy glass, coat it, expose it, and keep it intact long enough to see what it held. Every plate was deliberate. Every image took effort.\n\nAnd yet, whoever made these left nothing behind to explain them.\n\nTwo of the fourteen plates are cracked. The rest survived in one piece, though time has not filled in their story.\n\nOne plate shows a woman with an umbrella, standing by a canal.\n\nWe don't know who she was. We don't know if she was waiting for someone, passing through, or simply pausing long enough for the shutter to open. There is no caption on the glass, no note tucked into the box, no signature in the corner. Even the year the photograph was taken remains unknown.\n\nAll we have is the frame itself: the canal, the umbrella, and a figure who stood still for a moment that outlived everyone who knew her name.\n\nFor decades after 1911, the plates remained a quiet puzzle. Then, in 1988, they were placed on display.\n\nThey have been there ever since.\n\nThink about what that means. Since 1988, visitors have walked past that case and looked at the same fourteen plates—two of them cracked, all of them unnamed. People have stood in front of the woman by the canal and wondered the same thing the archivists must have wondered when the box was first opened in that attic.\n\nWho took these? When were they made? And how did they end up above a library, waiting to be found?\n\nMuseums are full of objects with neat labels—dates, places, and biographies that tell you exactly what you are seeing.\n\nThese plates offer none of that. They give us fourteen glass records, a pair of cracks, and a single image of a woman with an umbrella by a canal.\n\nSometimes, the clearest thing a photograph preserves is how much we still don't know.\n</script>\n\n**Profile & Pacing**\n- **Profile:** Documentary, curious adults (measured, observant, clean clauses, purposeful breaks).\n- **Estimated runtime:** ~360 words, which lands right around 3 minutes at a unhurried documentary pace (120–130 words per minute with natural pauses).\n\n**Delivery Notes**\n- Let the short opening lines (\"No name. No date.\") land with a brief beat after each.\n- Slow slightly on \"One plate shows a woman with an umbrella, standing by a canal.\" and leave space after \"They have been there ever since.\"\n\n**Pronunciation & Fact Flags**\n- **Linfield:** Confirm whether the local pronunciation is *LIN-feeld* (standard) or another regional variant.\n- **Unverified details:** The script preserves all gaps in the museum's notes—no photographer, subject, location of the canal, or creation date is assumed."
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "cinematic-apollo-12",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "a7456e2a76f0eab42060ffcbde189f35f8195c436b6c3d7a56dd2cc29f04bfab",
+  "status": "ok",
+  "seconds": 18.6,
+  "tokens": {
+    "input_tokens": 18421,
+    "output_tokens": 1672,
+    "thinking_tokens": 1427,
+    "cache_read_tokens": 0,
+    "total_tokens": 20093
+  },
+  "output": "<script>\nOn November 14, 1969, Apollo 12 launches from Pad A, Launch Complex 39, at Kennedy Space Center, on a Saturn V.\n\nThirty-six and a half seconds after lift-off, at about six thousand feet, lightning strikes.\n\nAt fifty-two seconds, the rocket is struck again. There is an electrical disturbance on board.\n\nFlight controller John Aaron realises that normal readings can be restored by putting the Signal Conditioning Electronics on its auxiliary setting, AUX. On that setting, it still works when the voltage is low.\n\nIt works. The crew goes on to the Moon, and comes home safely.\n</script>\n\n**Notes:**\n- **Voice:** Cinematic storytelling (about 130 words per minute, leaving room for picture, sound, and music to carry the scale).\n- **Length:** 98 words—roughly 45 seconds of straight speech, which lands around 65–70 seconds with cinematic pacing and pauses between beats.\n- **Fact check:** All dates, times, altitudes, hardware names, and outcomes match your NASA notes, with no invented details."
+}

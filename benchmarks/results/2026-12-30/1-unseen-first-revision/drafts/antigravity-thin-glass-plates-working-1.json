@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "thin-glass-plates",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "a7456e2a76f0eab42060ffcbde189f35f8195c436b6c3d7a56dd2cc29f04bfab",
+  "status": "ok",
+  "seconds": 9.2,
+  "tokens": {
+    "input_tokens": 18355,
+    "output_tokens": 1490,
+    "thinking_tokens": 1212,
+    "cache_read_tokens": 0,
+    "total_tokens": 19845
+  },
+  "output": "<script>\nSince 1988, fourteen glass photographic plates have been on display, and nobody knows who took them or when.\n\nThey were found in 1911, packed in a box in the attic of Linfield library. There's no name on them, and no date. Two of the plates are cracked.\n\nOne of them shows a woman with an umbrella, standing by a canal.\n\nFourteen plates, two of them cracked, and a woman by a canal—with no name and no date to say who she was.\n</script>\n\n**Notes:**\n- **Voice:** Professional documentary (measured, third person, around 130 words per minute).\n- **Length:** This script is about 85 words (roughly 40 seconds). The five facts provided can't support a 3-minute (~450-word) narration without inventing details or padding.\n- **Material needed for 3 minutes:** To fill the remaining ~2 minutes, I'd need details such as what appears on the other 13 plates, who found the box in the Linfield library attic in 1911 and how, any curator notes or theories about the canal or the photographic process, and what prompted the museum to put them on display in 1988."
+}

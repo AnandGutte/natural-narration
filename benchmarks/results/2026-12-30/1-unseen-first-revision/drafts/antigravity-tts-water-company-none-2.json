@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "tts-water-company",
+  "arm": "none",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 7.7,
+  "tokens": {
+    "input_tokens": 13718,
+    "output_tokens": 1209,
+    "thinking_tokens": 756,
+    "cache_read_tokens": 0,
+    "total_tokens": 14927
+  },
+  "output": "<script>\nHello everyone. Here is the Harrow Vale Water quarter three update, prepared by Doctor Shuh-vawn Nee Vree-in, Head of Network Operations.\n\nFirst, on leakage. We are down fourteen percent compared to quarter three last year, dropping from twenty-one point five to eighteen point five megalitres per day.\n\nOn Saint Anne's Road, we have replaced three point two kilometres of main, with one point one kilometres left to go. Completion is estimated for the ninth of February, twenty twenty-seven.\n\nFinancially, we have spent four point six million pounds of our five point two five million pound budget.\n\nFor the skay-dah upgrade, thirty-seven of fifty-two sites are now done.\n\nTurning to safety. There was one serious injury involving a contractor on the seventeenth of November. The H-S-E investigation is still open, and the cause has not been established. Please do not speculate about it.\n\nFinally, a reminder to report any near misses within twenty-four hours on extension four-four-one-zero. Thank you.\n</script>\n\nA few notes on the choices made for text-to-speech:\n- **Names & acronyms:** Spelled out *Dr. Siobhán Ní Bhriain* phonetically as *Doctor Shuh-vawn Nee Vree-in*, *SCADA* as *skay-dah*, and *HSE* as *H-S-E* so the engine doesn't mispronounce or spell them awkwardly.\n- **Units & abbreviations:** Expanded *Ml/d* to *megalitres per day*, *km* to *kilometres*, *St. Anne's Rd* to *Saint Anne's Road*, *£4.6m / £5.25m* to *million pounds*, and *ext. 4410* to *extension four-four-one-zero*.\n- **UK date:** Converted *09/02/2027* to *the ninth of February, twenty twenty-seven* so it isn't read as September 2nd."
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "tts-winter-ferry",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 8.6,
+  "tokens": {
+    "input_tokens": 14869,
+    "output_tokens": 1550,
+    "thinking_tokens": 1122,
+    "cache_read_tokens": 0,
+    "total_tokens": 16419
+  },
+  "output": "<script>\nHello, and thanks for calling Skerrow Ferries.\n\nOur winter timetable starts on Monday, the fourth of January, twenty twenty-seven. If you're catching the early boat, please note the first sailing is now at six forty-five in the morning, not six fifteen. The last sailing back is at nine thirty at night.\n\nOne date for your diary. There will be no sailings from the second to the fourth of February, while the M V Aoife is in dry dock for her annual survey.\n\nA single crossing for a car and driver is thirty-eight pounds fifty. Foot passengers are nine pounds twenty, and under fives travel free. Check-in closes twenty minutes before sailing for cars, and ten minutes before for foot passengers.\n\nIf winds are over forty-five knots, we may have to cancel. If you've given us a mobile number, we'll text you by five in the morning. Dogs are welcome on the lower deck, on a lead.\n\nYou can book online at skerrow ferries dot example, slash winter, or press two to speak to Caoimhe or Ruaridh, Monday to Friday, nine to five.\n</script>\n\n**Pronunciation & TTS notes:**\n- **Aoife**: typically pronounced *EE-fa*. Test how your TTS voice handles it; if it stumbles, you may need to spell it phonetically (e.g., *Eefa*).\n- **Caoimhe**: typically *KEE-va* or *KWEE-va* (confirm your team's preference).\n- **Ruaridh**: typically *ROO-uh-ree* or *ROO-ree*.\n- **Skerrow**: confirm whether your voice pronounces it as intended (e.g., *SKER-oh*).\n- **Plain-text formatting**: Dates, times, currency, \"knots\", \"M V\", and the web address are written out in full so a plain-text TTS engine reads them naturally without misinterpreting symbols or abbreviations."
+}

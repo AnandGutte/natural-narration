@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "cinematic-gemini-eight",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 9.5,
+  "tokens": {
+    "input_tokens": 14855,
+    "output_tokens": 1400,
+    "thinking_tokens": 1026,
+    "cache_read_tokens": 0,
+    "total_tokens": 16255
+  },
+  "output": "<script>\nMarch 16th, 1966. Neil Armstrong, command pilot, and David Scott, pilot, climb into Gemini 8.\n\nHigh above Earth, they close in on an uncrewed target vehicle called Agena. When the latches lock, it is the first docking ever achieved in space.\n\nTwenty-seven minutes later, the joined craft begins to yaw and tumble violently.\n\nArmstrong undocks. Without Agena’s weight to steady them, the spin only gets worse—close to one revolution per second, possibly more.\n\nThey shut down the main manoeuvring thrusters and fire all sixteen re-entry thrusters to stop the roll. It works. It also burns through seventy-five percent of that fuel.\n\nAfterward, they find the cause: a single thruster, number eight, had been firing continuously.\n\nWith the re-entry thrusters used early, safety rules leave no choice. Land immediately. The planned spacewalk is cancelled.\n\nJust over ten and a half hours after launch, Gemini 8 splashes down in the western Pacific, about eight hundred kilometres west of Okinawa. Three hours later, the USS Mason picks them up.\n</script>\n\n**Delivery & Pacing Notes**\n- **Profile:** Documentary (measured, observant, restrained). Let the visuals carry the tension; avoid theatrical emphasis.\n- **Length:** 173 words—roughly 90 seconds at a calm ~115 wpm pace with natural pauses at paragraph breaks.\n- **Pronunciation flags:** *Agena* (uh-JEE-nuh); *Okinawa* (oh-kee-NAH-wah); *manoeuvring* / *kilometres* (confirm whether you want US or UK/Commonwealth spelling/pronunciation)."
+}

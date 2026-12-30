@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "thin-glass-plates",
+  "arm": "working",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "a7456e2a76f0eab42060ffcbde189f35f8195c436b6c3d7a56dd2cc29f04bfab",
+  "status": "ok",
+  "seconds": 8.7,
+  "tokens": {
+    "input_tokens": 18347,
+    "output_tokens": 1415,
+    "thinking_tokens": 1120,
+    "cache_read_tokens": 0,
+    "total_tokens": 19762
+  },
+  "output": "<script>\nSince nineteen eighty-eight, fourteen glass photographic plates have been on display, and nobody knows who took them.\n\nThey were found in nineteen eleven, packed in a box in the attic of Linfield library. There's no name on the box, and no date on the glass.\n\nTwo of the fourteen plates are cracked. On one of the others, a woman with an umbrella is standing by a canal.\n\nAnd that's all the record gives us: fourteen plates, an attic, and a photograph with no one left to name it.\n</script>\n\n**Notes:**\n- **Voice:** Professional documentary (~130 words per minute).\n- **Length:** About 80 words (roughly 35–40 seconds). The five facts provided can't fill a 3-minute script (~390–450 words) without inventing details or padding.\n- **What's needed for 3 minutes:** Information on what's in the other thirteen plates, who found the box in 1911, how the two plates were cracked (or conserved), and why the museum put them on display in 1988.\n- **Pronunciation / check:** Confirm whether \"Linfield\" is pronounced *LIN-field* and whether the museum wants \"Linfield library\" or \"Linfield Library\" (capitalized) in its own records."
+}

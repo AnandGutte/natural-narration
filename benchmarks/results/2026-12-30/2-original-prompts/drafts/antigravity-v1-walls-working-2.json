@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "v1-walls",
+  "arm": "working",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "8ec3cd42daa1d362c175b7ce0379452ffec7293c98792b61e0fc7c6ec35f7f75",
+  "status": "ok",
+  "seconds": 9.5,
+  "tokens": {
+    "input_tokens": 17671,
+    "output_tokens": 1585,
+    "thinking_tokens": 1510,
+    "cache_read_tokens": 0,
+    "total_tokens": 19256
+  },
+  "output": "Some English gardens are enclosed by brick walls built in alternating curves, a shape sometimes called a crinkle-crankle wall.\n\nThose curves do more than catch the eye. They help the wall resist sideways movement, which gives some examples enough stability to stand without buttresses, even though they're only one brick thick. The thickness still varies from wall to wall."
+}

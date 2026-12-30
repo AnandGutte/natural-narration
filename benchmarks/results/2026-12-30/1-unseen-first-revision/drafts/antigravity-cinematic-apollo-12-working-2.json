@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "cinematic-apollo-12",
+  "arm": "working",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "a7456e2a76f0eab42060ffcbde189f35f8195c436b6c3d7a56dd2cc29f04bfab",
+  "status": "ok",
+  "seconds": 20.8,
+  "tokens": {
+    "input_tokens": 18430,
+    "output_tokens": 2241,
+    "thinking_tokens": 1983,
+    "cache_read_tokens": 0,
+    "total_tokens": 20671
+  },
+  "output": "<script>\nApollo 12 launches from Pad A at Launch Complex 39, Kennedy Space Center, on November 14, 1969, riding a Saturn V.\n\nThirty-six and a half seconds after lift-off, at about six thousand feet, lightning strikes.\n\nAt fifty-two seconds, the rocket is struck again, causing an electrical disturbance on board.\n\nFlight controller John Aaron realises that normal readings can be restored by putting the Signal Conditioning Electronics—the SCE—on its auxiliary setting, AUX. On that setting, it still works when the voltage is low.\n\nIt works. The crew goes on to the Moon, and comes home safely.\n</script>\n\n**Notes**\n- **Voice:** Cinematic storytelling (~130 words per minute, leaving room for picture and music to carry the scale without invented weather, thoughts, or superlatives).\n- **Length:** ~105 words, which lands around 65–70 seconds at a cinematic pace with pauses between the launch, the two strikes, and the resolution.\n- **Pronunciation:** \"SCE\" and \"AUX\" are read as individual letters (*S-C-E*, *A-U-X*)."
+}

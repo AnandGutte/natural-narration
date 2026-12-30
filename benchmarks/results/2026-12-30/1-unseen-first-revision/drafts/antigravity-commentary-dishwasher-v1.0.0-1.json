@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "commentary-dishwasher",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 8.2,
+  "tokens": {
+    "input_tokens": 14808,
+    "output_tokens": 887,
+    "thinking_tokens": 599,
+    "cache_read_tokens": 0,
+    "total_tokens": 15695
+  },
+  "output": "<script>\nI bought a new dishwasher last week. Just a basic one—£429.\n\nAnd on the front, there’s a delay-start button. A physical button. I can press it. It lights up. And then it tells me I need to download an app to use it.\n\nTo *delay a wash*.\n\nSo I download the app, and immediately it wants an account, my date of birth, and my location. \"To improve my experience.\" My old dishwasher was from 2009. It had a dial. You turned the dial, and it worked.\n\nAnyway, I gave it a fake birthday, so according to my dishwasher, I am now 104 years old. Which I forgot about, until it sent me a push notification this morning wishing me a happy birthday.\n\nLook, I don’t hate technology. I just already paid for the button.\n</script>\n\n**Delivery notes:**\n- **Pacing:** ~145 words, which lands right around 60 seconds at a relaxed commentary pace with room for the beats.\n- **\"To *delay a wash*.\"**: Let the previous line hang for a half-second before dropping this in dryly.\n- **Last line:** Keep it warm and matter-of-fact rather than angry—the charm comes from how reasonable the complaint is."
+}

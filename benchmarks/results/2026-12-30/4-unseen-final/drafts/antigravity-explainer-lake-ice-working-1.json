@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "explainer-lake-ice",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "99245db00a2dc6931762e4977dc31f060ce216776c8aee6319ecb58049980433",
+  "status": "ok",
+  "seconds": 16.8,
+  "tokens": {
+    "input_tokens": 17908,
+    "output_tokens": 3375,
+    "thinking_tokens": 2880,
+    "cache_read_tokens": 0,
+    "total_tokens": 21283
+  },
+  "output": "<script>\nIf you drop an ice cube into a glass of water, it floats. You've seen that a hundred times, so it doesn't seem weird. But for almost anything else in nature, the solid version sinks in the liquid version. Solid wax sinks in melted wax. Solid iron sinks in melted iron. Water is the odd one out, and that's the only reason lakes don't freeze solid from the bottom up.\n\nTo see why, picture a lake in autumn. The air above it turns cold, and it cools down the water at the surface. Like most things, cold water packs tighter than warm water. The same amount of water takes up less space, so it's heavier for its size, and it sinks to the bottom. Warmer water from below rises up to take its place, gets cooled, and sinks too.\n\nIf water kept doing that all the way down to zero degrees Celsius, the whole lake would eventually turn into one giant block of ice, starting from the lake bed.\n\nExcept water stops playing by the rules at four degrees. Just before it freezes, the water molecules stop packing closer together. Instead, they start pushing apart into a rigid, open pattern with tiny gaps between them.\n\nBecause of those gaps, ice is lighter for its size than liquid water. Scientists call that being less dense. So instead of sinking, the coldest water stays right at the top, and that's where it freezes.\n\nOnce that sheet of ice forms, it actually slows down the cold from getting any deeper. The ice sits on the surface like a lid, leaving the water underneath at around four degrees—cold, sure, but still liquid. That's why fish and frogs can survive the winter down there, waiting for spring under a roof of ice.\n</script>\n\n**Notes:**\n- **Voice:** Educational explainer (~145 words per minute), aimed at 10–13 year olds.\n- **Length:** 297 words (about 2 minutes at a natural speaking pace).\n- **Facts to check:** Water reaches its maximum density at ~4 °C (3.98 °C, rounded to \"four degrees\" for speech) and freezes at 0 °C; solid wax and solid iron sink in their respective liquids; surface ice insulates the deeper water, keeping it liquid at around 4 °C."
+}

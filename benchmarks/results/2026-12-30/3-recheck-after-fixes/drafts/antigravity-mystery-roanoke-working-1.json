@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "mystery-roanoke",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "8d8853ad221a4225e20290e2bc7033debbe463dc98624d1e6041b2c0065a7522",
+  "status": "ok",
+  "seconds": 11.8,
+  "tokens": {
+    "input_tokens": 18106,
+    "output_tokens": 2006,
+    "thinking_tokens": 1555,
+    "cache_read_tokens": 0,
+    "total_tokens": 20112
+  },
+  "output": "<script>\nIn 1587, English colonists settled on Roanoke Island. Supplies were short, so they sent their governor, John White, back to England for help. He meant to return by the spring of 1588. Instead, the Spanish Armada got in the way, and Queen Elizabeth the First ordered English ships to stay and defend the country. White couldn't get passage back until 1590, when he finally sailed with a group of privateers.\n\nHe landed on the eighteenth of August, 1590. Nobody was there.\n\nWhat he found instead was a site that didn't look like an attack or a sudden panic. The houses hadn't been destroyed; they'd been taken down. His own belongings were still there, left behind to the weather—books torn from their covers, maps spoiled by rain, and armour almost eaten through with rust.\n\nAnd then there were the carvings. On a tree, someone had cut the letters \"C-R-O.\" On a palisade, the full word: \"CROATOAN.\"\n\nBefore White had left for England, he and the colonists had agreed on a signal. If they had to leave in distress, they would carve a cross. White looked for one, and there was no cross.\n\nPutting that together, White concluded they had gone to Croatoan Island. He was never able to confirm it, and the gap he left has been filled with theories ever since. Some point to a hurricane, though White himself saw no storm damage. Others suggest hunger and disease, or that the colonists moved in with local people. None of it has ever been proven.\n</script>\n\n**Notes:**\n- **Voice:** History and mystery (~145 words per minute). The script is around 265 words, which lands right around 1 minute 50 seconds to 2 minutes at a measured pace.\n- **Pronunciation:** \"Croatoan\" is typically pronounced *kroh-uh-TOH-uhn*.\n- **Facts:** All details are kept strictly to your National Park Service notes, with no invented atmosphere or unverified claims."
+}

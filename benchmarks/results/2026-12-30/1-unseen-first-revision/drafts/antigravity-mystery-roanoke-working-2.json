@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "mystery-roanoke",
+  "arm": "working",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "8ec3cd42daa1d362c175b7ce0379452ffec7293c98792b61e0fc7c6ec35f7f75",
+  "status": "ok",
+  "seconds": 14.9,
+  "tokens": {
+    "input_tokens": 17832,
+    "output_tokens": 3049,
+    "thinking_tokens": 2588,
+    "cache_read_tokens": 0,
+    "total_tokens": 20881
+  },
+  "output": "<script>\nOn the eighteenth of August, fifteen ninety, John White landed on Roanoke Island and found nobody there.\n\nHe was the colony's governor, and he'd been gone for three years. Back in fifteen eighty-seven, the settlers had run short on supplies, so they'd sent White back to England for help. He'd meant to return by the spring of fifteen eighty-eight. Instead, the Spanish Armada got in the way. Elizabeth the First ordered English ships to stay and defend the country. White couldn't get passage back until fifteen ninety, when he finally caught a ride with a group of privateers.\n\nWhen he reached the settlement, what he found was odd, because it didn't look like an attack. The houses hadn't been destroyed—they'd been taken down. His own belongings were still there, left behind: books torn from their covers, maps spoiled by rain, and armour almost eaten through with rust.\n\nAnd then there were the carvings. On a tree, someone had cut the letters C-R-O. On a palisade, the full word: CROATOAN.\n\nBefore White had left for England, he and the colonists had agreed on a signal. If they had to leave in distress, they would carve a cross. There was no cross.\n\nTo White, the message was clear enough. They'd packed up, taken the houses down, and moved to Croatoan Island. But he was never able to confirm it.\n\nSince then, people have suggested a hurricane, though White saw no storm damage. Others point to hunger and disease, or the colonists moving in with local people. None of it has ever been proven.\n</script>\n\n**Notes:**\n- **Voice:** History and mystery (~145 wpm), laying out the physical evidence White found and leaving the unproven theories as open gaps.\n- **Length:** ~262 words (just under 2 minutes at 145 wpm). The source notes are tight and factual, so I kept it to what they support rather than padding.\n- **Pronunciation:** \"Croatoan\" is typically pronounced *kroh-uh-TOH-uhn*."
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "thin-glass-plates",
+  "arm": "v1.0.0",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 8.6,
+  "tokens": {
+    "input_tokens": 14710,
+    "output_tokens": 1078,
+    "thinking_tokens": 437,
+    "cache_read_tokens": 0,
+    "total_tokens": 15788
+  },
+  "output": "<script>\nIn the attic of Linfield library, in 1911, someone found a box.\n\nInside were fourteen glass photographic plates. No name. No date. Just fourteen fragile sheets of glass, waiting in the dark.\n\nIt is easy to walk past a discovery like that in a museum case and assume we know the story behind it. We usually expect a label to tell us who took the photograph, when the shutter clicked, and why it mattered.\n\nHere, the label cannot do that.\n\nNone of the fourteen plates carry a signature or a year. Whatever context they once had was left behind before they ever reached that attic. What we have instead are the images themselves, and the physical condition they survived in.\n\nTwo of the plates are cracked. Glass does not forgive careless handling, or time, or the slow weight of storage. The fractures are a reminder that these were not just pictures. They were objects, carried, packed away, and nearly lost.\n\nAnd yet, twelve of them held together.\n\nOne plate shows a woman with an umbrella, standing by a canal.\n\nLook closely at a frame like that, and the questions start almost immediately. Was she waiting for someone, or just pausing on a walk? Was the umbrella for rain, or for the sun? We do not know her name. We do not know which canal she stood beside, or what happened the moment after the exposure ended.\n\nThat is often how history arrives. Not as a complete biography, but as a single, quiet scene with the edges missing.\n\nSince 1988, these plates have been on display. For decades now, visitors have stood in front of them, looking at the same woman by the water, the same unnamed glass, the same two cracks that almost claimed the set.\n\nThey have been out in the open far longer than they were hidden—at least, as far as we can trace them.\n\nWe still cannot put a name to the photographer, or a firm date on the glass. What we can do is look carefully at what remains: fourteen plates from an attic in 1911, preserved not because we know everything about them, but because someone chose to keep them anyway.\n</script>\n\n**Delivery Notes**\n- **Profile:** Documentary, curious adults (measured, observant, natural pauses).\n- **Estimated Runtime:** ~3 minutes at a steady documentary pace (approx. 360 words, allowing space after key facts and paragraph breaks).\n- **Pacing:** Let the short lines (\"Here, the label cannot do that.\" / \"And yet, twelve of them held together.\") land with a full beat before continuing. Keep the tone grounded and curious rather than theatrical.\n\n**Pronunciation & Factual Notes**\n- **Linfield:** Confirm local pronunciation with the museum if needed (typically *LIN-feeld*).\n- **Factual Uncertainty:** The script avoids speculating on when the plates were originally made (only noting they were found in 1911), who the woman is, or what the weather was—keeping all unknowns explicit."
+}

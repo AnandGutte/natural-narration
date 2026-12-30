@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "reel-venus",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "a7456e2a76f0eab42060ffcbde189f35f8195c436b6c3d7a56dd2cc29f04bfab",
+  "status": "ok",
+  "seconds": 7.8,
+  "tokens": {
+    "input_tokens": 18353,
+    "output_tokens": 1110,
+    "thinking_tokens": 959,
+    "cache_read_tokens": 0,
+    "total_tokens": 19463
+  },
+  "output": "<script>\nOn Venus, one full spin takes longer than a whole year.\n\nIt takes two hundred and forty-three Earth days for the planet to rotate once, and only two hundred and twenty-five to go around the Sun. So before Venus finishes turning, it's already lapped the Sun.\n\nAnd it spins the opposite way to most planets. If you were standing there, you'd watch the Sun come up in the west.\n</script>\n\n- **Voice:** Short-form videos and reels (around 165 words per minute).\n- **Length:** 69 words, roughly 25 seconds at a natural reel pace with room for the opening hook and the ending to land."
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "cinematic-apollo-12",
+  "arm": "v1.0.0",
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 20.0,
+  "tokens": {
+    "input_tokens": 26837,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 219,
+    "reasoning_output_tokens": 0
+  },
+  "output": "<script>\nApollo Twelve is about six thousand feet off the ground when lightning strikes.\n\nIt’s November fourteenth, nineteen sixty-nine. Just thirty-six and a half seconds earlier, the Saturn Five lifted off from Pad A at Launch Complex Thirty-Nine, at Kennedy Space Center.\n\nFifty-two seconds after liftoff, lightning strikes again.\n\nThere’s an electrical disturbance aboard the spacecraft. In Mission Control, the readings coming down from Apollo Twelve no longer make sense.\n\nThen flight controller John Aaron realizes there’s a way to get normal readings back. The equipment that conditions the signals, called S-C-E, has an auxiliary setting. On that setting, it can still do its job when the voltage is low.\n\nThe crew switches S-C-E to aux.\n\nThe readings return to normal.\n\nLess than a minute into the flight, lightning had struck twice. Apollo Twelve went on to the Moon, and its crew came home safely.\n</script>\n\nAbout 70 seconds at a measured documentary pace. Read “S-C-E” as three letters and “aux” as “awks.”"
+}

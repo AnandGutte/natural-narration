@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "cinematic-apollo-12",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 19.1,
+  "tokens": {
+    "input_tokens": 25718,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 171,
+    "reasoning_output_tokens": 0
+  },
+  "output": "<script>\nFor thirty-six and a half seconds, Apollo 12 climbed.\n\nIt was November fourteenth, nineteen sixty-nine. A Saturn Five had lifted off from Pad A at Launch Complex Thirty-Nine, Kennedy Space Center. It was about six thousand feet up when lightning struck.\n\nAt fifty-two seconds, lightning struck again.\n\nThe rocket was still climbing. An electrical disturbance on board had disrupted the readings coming back to the ground.\n\nFlight controller John Aaron realized there was a way to get those readings back. The equipment that conditioned the signals, the Signal Conditioning Electronics, had an auxiliary setting. It was called AUX. On that setting, the equipment could still work when the voltage was low.\n\nThey switched it to AUX.\n\nThe readings returned.\n\nApollo 12 went on to the Moon. And its crew came home safely.\n</script>"
+}

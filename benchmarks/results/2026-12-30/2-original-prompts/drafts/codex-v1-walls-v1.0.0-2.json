@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "v1-walls",
+  "arm": "v1.0.0",
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 5.4,
+  "tokens": {
+    "input_tokens": 26806,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "output": "In some English gardens, the brick walls that enclose them curve one way, then the other. A wall like this is sometimes called a crinkle-crankle wall.\n\nThose curves help keep the wall from shifting sideways. Wall thickness varies, but the curves give some walls enough stability to stand without buttresses, even when they’re only one brick thick."
+}

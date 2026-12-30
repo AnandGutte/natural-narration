@@ -1,0 +1,2291 @@
+{
+  "judge": "antigravity gemini-helium-medium medium",
+  "judgments": {
+    "P005": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "Under the date it said, “Hums on long wave.”",
+          "It was his son who came for the radio"
+        ],
+        "Y": [
+          "Underneath, it said, “Hums on long wave.”"
+        ],
+        "Z": []
+      },
+      "lost": {
+        "X": [
+          "Changed the customer on the 1983 tag to a man (“his son”) in the opening before contradicting it later with “his mother”"
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "The name on it was the customer’s. It was his son who came for the radio, a man now in his seventies.",
+        "Y": "So had every other radio that was left in the shop.",
+        "Z": "On one of the paper tags in the radio shop on Dunmore Street, the fault was written down in four words."
+      },
+      "why": "Y tells the story in clean chronological order with steady, unsentimental phrasing that lands the nameless tag quietly on a single hearing, whereas X opens with a confusing phrasing that misgenders the customer and contradicts its own third paragraph."
+    },
+    "P002": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [
+          "three astronauts",
+          "Mission Control",
+          "suddenly hard to make sense of"
+        ],
+        "Z": [
+          "Mission Control",
+          "The strikes disturb the spacecraft’s electrical systems",
+          "the crew that was struck twice in the first minute"
+        ]
+      },
+      "lost": {
+        "X": [
+          "does not clarify that the restored readings were normal, only that they returned"
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "The equipment that conditioned the signals, the Signal Conditioning Electronics, had an auxiliary setting.",
+        "Y": "There’s an electrical disturbance on board, and the readings coming back to Mission Control are suddenly hard to make sense of.",
+        "Z": "And the crew that was struck twice in the first minute comes home safely."
+      },
+      "why": "Y carries the cleanest cinematic momentum and earns its payoff with the punchy 'S-C-E to AUX' beat, while Z feels the most constructed—splitting the equipment's description from its name and ending on an awkward bookend that says the crew, not the rocket, was struck."
+    },
+    "P008": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [
+          "Underneath, it said, “Hums on long wave.”"
+        ],
+        "Z": [
+          "Under the date it said, “Hums on long wave.”",
+          "It was his son who came for the radio"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "In the opening, Z changes the tag's owner from the man's mother to a male customer ('his son'), contradicting the request and its own later paragraph."
+        ]
+      },
+      "worst_line": {
+        "X": "On one of the paper tags in the radio shop on Dunmore Street, the fault was written down in four words.",
+        "Y": "",
+        "Z": "The name on it was the customer’s. It was his son who came for the radio, a man now in his seventies."
+      },
+      "why": "Y tells the story straight and plainly with an unsappy ending that lands cleanly without being telegraphed, while Z stumbles on a vague opening, contradicts the mother detail by calling the man 'his son,' and repeats the beat awkwardly."
+    },
+    "P003": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "last week",
+          "right there on the front"
+        ],
+        "Y": [
+          "last week",
+          "I get it plumbed in, load it up, and go to hit \"delay start.\"",
+          "to delay a wash by three hours"
+        ],
+        "Z": [
+          "in three hours",
+          "Which I'd already forgotten about"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [
+          "Softens the closing point from 'I just already paid for the button' to 'I just feel like I already paid for the button.'"
+        ],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Because apparently, the button only works if I create an account, hand over my date of birth, and share my location—\"to improve my experience.\"",
+        "Y": "Look, I don’t hate technology. I just feel like I already paid for the button.",
+        "Z": "Because if I want my dishwasher to start in three hours, I first have to create an account, hand over my date of birth, and share my location, \"to improve my experience.\""
+      },
+      "why": "X and Z keep the ending punchy and stay closer to the client's facts, with X landing the best comedic rhythm via the 'didn't need to know where I lived' callback and Z opening with the strongest hook and most natural spoken flow. Y drags at the start with invented setup ('plumbed in, load it up'), leans on conversational filler, and deflates the final line by hedging with 'I just feel like.'"
+    },
+    "P004": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "In Mission Control, the readings no longer make sense.",
+          "He calls for the crew to switch a piece of equipment called the Signal Conditioning Electronics to its auxiliary setting."
+        ],
+        "Y": [
+          "In Mission Control, the readings coming down from Apollo Twelve no longer make sense.",
+          "The crew switches S-C-E to aux."
+        ],
+        "Z": [
+          "And between those first seconds and the rest of the mission, one flight controller who knew what that setting could do."
+        ]
+      },
+      "lost": {
+        "X": [
+          "Drops the acronyms SCE and AUX."
+        ],
+        "Y": [
+          "Drops the full equipment name, Signal Conditioning Electronics."
+        ],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "It’s a small change with a specific purpose.",
+        "Y": "The equipment that conditions the signals, called S-C-E, has an auxiliary setting.",
+        "Z": "And between those first seconds and the rest of the mission, one flight controller who knew what that setting could do."
+      },
+      "why": "Z builds tension cleanly in chronological order, keeps all the NASA facts including the iconic 'SCE to AUX' beat, and sounds like a real documentary narrator. X buries the launch details in a long flashback sentence, drops both acronyms, and pads the middle with flat filler copy."
+    },
+    "P006": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "And between those first seconds and the rest of the mission, one flight controller who knew what that setting could do."
+        ],
+        "Y": [
+          "In Mission Control, the readings coming down from Apollo Twelve no longer make sense.",
+          "The crew switches S-C-E to aux."
+        ],
+        "Z": [
+          "The rocket is still climbing away from Kennedy Space Center when, fifty-two seconds into the flight, lightning strikes it again.",
+          "In Mission Control, the readings no longer make sense.",
+          "He calls for the crew to switch a piece of equipment called the Signal Conditioning Electronics to its auxiliary setting.",
+          "The crew makes the switch."
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [
+          "Full equipment name 'Signal Conditioning Electronics' (replaced with 'the equipment that conditions the signals, called S-C-E')"
+        ],
+        "Z": [
+          "The abbreviations 'SCE' and 'AUX'"
+        ]
+      },
+      "worst_line": {
+        "X": "And between those first seconds and the rest of the mission, one flight controller who knew what that setting could do.",
+        "Y": "The equipment that conditions the signals, called S-C-E, has an auxiliary setting.",
+        "Z": "It’s a small change with a specific purpose."
+      },
+      "why": "Y opens in the action, moves at a natural spoken pace, and lands cleanly without trailer-voice inflation, whereas X slips into generated-sounding closing drama and Z drags with filler and clunky transitions while dropping the iconic acronyms."
+    },
+    "P007": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "From the air, it just looks like a quiet stretch of water.",
+          "and then stood there taking questions for three hours",
+          "The people who left Ennerby carried it with them in different ways.",
+          "if you're out on the water on a quiet day"
+        ],
+        "Y": [
+          "on a still morning",
+          "any other stretch of upland Britain. Dark, flat, and quiet.",
+          "living at the pace of a valley that had not changed much in generations",
+          "Factories, terraces, and growing neighbourhoods",
+          "the city was running out of it",
+          "did not hear the news from a neighbour or a local official",
+          "stood and took questions for three hours",
+          "The village fought back the only way it could.",
+          "too young to hold a pen",
+          "stepping past the knee-high walls of houses they remembered",
+          "on certain nights, if you stand by the shore"
+        ],
+        "Z": [
+          "You could step over the low stone walls of the houses.",
+          "You could trace the corner where the school once stood.",
+          "the city of Halvergate was running out of water",
+          "didn't hear the news from Sugden, or from the city",
+          "stood there and took questions for three hours",
+          "Agnes Thwaite, stood up",
+          "The people of Ennerby scattered, mostly into the city that had replaced their homes.",
+          "Every year, she gave her new class the same assignment",
+          "on a quiet evening, if you listen closely"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "1959 drought/low-water summer (only 1976 is mentioned)"
+        ]
+      },
+      "worst_line": {
+        "X": "Parliament approved the dam in nineteen steady-four. Wait—nineteen thirty-four.",
+        "Y": "It was a small place, tucked into the Thornbeck valley, living at the pace of a valley that had not changed much in generations.",
+        "Z": "What's actually down there is quieter than a bell. Just knee-high walls, a street that only appears in dry summers, and the memory of a place that 209 people tried to keep."
+      },
+      "why": "Z wins on listenability with a sharper mystery hook, cleaner pacing for a synthetic voice, and an ending that ties the myth back to the village, while X falls last because its scripted stumble over \"nineteen steady-four\" sounds broken when read aloud."
+    },
+    "P001": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "our SCADA upgrade is now live at thirty-seven of fifty-two sites"
+        ],
+        "Y": [],
+        "Z": [
+          "As a reminder"
+        ]
+      },
+      "lost": {
+        "X": [
+          "Changed 'done' to 'now live' for the SCADA sites"
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Here is the third-quarter update for Harrow Vale Water, from Doctor Siobhán Ní Bhriain, Head of Network Operations.",
+        "Y": "In the meantime, please report any near misses within 24 hours on extension four-four-one-zero.",
+        "Z": "On mains replacement, we have replaced 3.2 kilometres of main on Saint Anne's Road, with 1.1 kilometres left to go."
+      },
+      "why": "Z wins for listening because it is the only script that actually prepares the text for a TTS engine without SSML—phonetically respelling Siobhán Ní Bhriain, title-casing Scada, and hyphenating H-S-E and 4-4-1-0—along with a clean spoken opening and close. Y finishes last because it leaves both the Irish name and all-caps SCADA to chance while using stiffer corporate phrasing and an awkward 'In the meantime' pivot after a serious injury update."
+    },
+    "P009": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "On one of the others",
+          "no one left to name it"
+        ],
+        "Y": [
+          "waiting in the dark",
+          "in a museum case",
+          "Whatever context they once had was left behind before they ever reached that attic.",
+          "Glass does not forgive careless handling, or time, or the slow weight of storage.",
+          "carried, packed away, and nearly lost",
+          "the same two cracks that almost claimed the set",
+          "They have been out in the open far longer than they were hidden—at least, as far as we can trace them.",
+          "because someone chose to keep them anyway"
+        ],
+        "Z": [
+          "high in the attic",
+          "waiting in the dark",
+          "For a long time, they were a quiet mystery.",
+          "their surfaces fractured by time, handling, or the long decades spent stored away",
+          "glass negatives",
+          "still, composed, and unmistakable",
+          "They come to see the cracks, the craftsmanship, and the woman by the water."
+        ]
+      },
+      "lost": {
+        "X": [
+          "Narrows 'no name and no date on them' to 'no name on the box, and no date on the glass'",
+          "Adds that the woman's plate is 'one of the others' (not one of the cracked two)"
+        ],
+        "Y": [
+          "Misstates the known display span (1988–present) as 'far longer' than the known hidden span (1911–1988)"
+        ],
+        "Z": [
+          "Changes 'glass photographic plates' to 'glass negatives'"
+        ]
+      },
+      "worst_line": {
+        "X": "And that's all the record gives us: fourteen plates, an attic, and a photograph with no one left to name it.",
+        "Y": "That is often how history arrives. Not as a complete biography, but as a single, quiet scene with the edges missing.",
+        "Z": "But every time someone stops to look at them, the moment endures—quiet, unnamed, and still waiting to be understood."
+      },
+      "why": "Y wins on listen because it actually meets the 3-minute documentary brief with varied pacing and restraint, whereas X is far too short and bare (~35 seconds) to hold a documentary audience, even though X sounds the most genuinely human and least padded with generated clichés."
+    },
+    "P010": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "All I wanted to do was wash the plates a bit later.",
+          "right there on the front",
+          "I’m in the kitchen."
+        ],
+        "Y": [
+          "And I thought, lovely, I’ll set it to run later.",
+          "Which, genuinely, was quite sweet. So now I feel bad being cross with it."
+        ],
+        "Z": [
+          "standing in my kitchen",
+          "Which, honestly, was quite sweet of it.",
+          "I’m all for technology."
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "Changed 'I don’t hate technology' to 'I’m all for technology'."
+        ]
+      },
+      "worst_line": {
+        "X": "So I gave the app a fake one, and that’s how I ended up getting a happy birthday notification from a dishwasher that thinks I’m 104.",
+        "Y": "Which means the one thing my Delay Start button can do is delay me starting the dishwasher.",
+        "Z": "And it’s got a delay start button that lights up when I press it, which is a lovely way of making me think it’s about to do something."
+      },
+      "why": "X opens with the strongest hook to keep a commentary audience watching and lands the exact closing line cleanly, while Z flows most like a real person speaking off the cuff. Y slips into a repetitive 'press' beat echoed from the brief and a tongue-twisty pun that sounds written rather than spoken."
+    },
+    "P013": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "tied to the dial",
+          "Before she clears the shelves"
+        ],
+        "Y": [
+          "He put them on the back shelves.",
+          "tied to the dial",
+          "calling the numbers that still exist",
+          "Under the fault, Tomasz had written:",
+          "taking one radio home",
+          "It's the only one with no name on the tag."
+        ],
+        "Z": [
+          "found a hundred and twelve radios"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "That Tomasz deliberately kept every unclaimed radio (changed to Hania finding them)"
+        ]
+      },
+      "worst_line": {
+        "X": "Before she clears the shelves, she has been phoning the names on the tags.",
+        "Y": "Under the fault, Tomasz had written: \"Hums on long wave.\"",
+        "Z": "When he died in March, his daughter Hania came in to close the shop, and found a hundred and twelve radios that nobody had ever come back for."
+      },
+      "why": "X and Z stay restrained and let the facts carry the room, while Y pads the story with invented details, weakens the reveal with \"In fact,\" and over-explains the ending."
+    },
+    "P012": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "high in the attic",
+          "No note to explain who had taken them, or why they had been tucked away above the shelves.",
+          "For decades, those fourteen plates had waited in the dark.",
+          "the same questions that greeted the discovery in 1911"
+        ],
+        "Y": [
+          "someone cleared out the attic of Linfield library",
+          "packed away and forgotten",
+          "Glass plates like these were never meant to be casual keepsakes. Before film took over, a photographer had to carry heavy glass, coat it, expose it, and keep it intact long enough to see what it held.",
+          "no note tucked into the box, no signature in the corner",
+          "outlived everyone who knew her name",
+          "the archivists must have wondered when the box was first opened in that attic"
+        ],
+        "Z": [
+          "nobody knows who took them or when"
+        ]
+      },
+      "lost": {
+        "X": [
+          "Opening says there was no name on the box rather than on the plates themselves (later corrected at the end)."
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Two of the plates are cracked—fragile reminders of how easily history can fracture, and how much of it we only ever see in pieces.",
+        "Y": "Sometimes, the clearest thing a photograph preserves is how much we still don't know.",
+        "Z": "Fourteen plates, two of them cracked, and a woman by a canal—with no name and no date to say who she was."
+      },
+      "why": "Script Y earns a listener's attention for a 3-minute documentary by adding concrete context about glass-plate photography and pacing its reveals, whereas Script Z runs roughly 30 seconds and just reads the museum notes back twice."
+    },
+    "P014": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "Our SCADA upgrade is also progressing well"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "This is the third-quarter update for Harrow Vale Water, prepared by Doctor Siobhán Ní Bhriain, Head of Network Operations.",
+        "Y": "Financially, we have spent four point six million pounds of our five point two five million pound budget.",
+        "Z": "Our SCADA upgrade is also progressing well, with thirty-seven of fifty-two sites now complete."
+      },
+      "why": "Y wins on listening because it is the only script that actually prepares tricky names and acronyms for a plain TTS engine while keeping the update cleanly paced with a proper opening and sign-off, even though X sounds the most natural overall. Z finishes last on both lists for leaving Q3 and SCADA raw, adding unsupported corporate filler ('progressing well'), and sounding the most like generated copy."
+    },
+    "P016": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "In Mission Control",
+          "The switch is made."
+        ],
+        "Y": [
+          "Everything looks routine",
+          "Fifteen seconds later",
+          "ripples through the systems",
+          "makes the call"
+        ],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [
+          "Changed the 15.5-second gap between strikes (36.5s to 52s) to 'Fifteen seconds later'"
+        ],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "In Mission Control, flight controller John Aaron realizes that normal readings can be restored by putting the Signal Conditioning Electronics—the SCE—on its auxiliary setting.",
+        "Y": "Everything looks routine—until thirty-six and a half seconds after lift-off.",
+        "Z": "Apollo 12 launches from Pad A at Launch Complex 39, Kennedy Space Center, on November 14, 1969, riding a Saturn V."
+      },
+      "why": "X gives the narrator room to breathe with restrained, cinematic beats that sound like an experienced documentary writer trusting the facts, whereas Z stacks nearly every opening detail into one breathless sentence and reads like rearranged bullet points."
+    },
+    "P011": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "We expect to finish on the ninth of February, twenty twenty-seven.",
+          "now live"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "On finance, we have spent 4.6 million pounds out of our 5.25 million pound budget.",
+        "Y": "Here is the third-quarter update for Harrow Vale Water, prepared by Doctor Siobhán Ní Bhriain, Head of Network Operations.",
+        "Z": "Here is the third-quarter update for Harrow Vale Water, from Doctor Siobhán Ní Bhriain, Head of Network Operations."
+      },
+      "why": "X leads for listening because it is the only script actually prepared for a raw TTS engine—respelling Siobhán Ní Bhriain, title-casing Scada, and hyphenating H-S-E and 4-4-1-0—while staying strictly accurate with a proper opening and sign-off. Z sounds the most natural as human speech, but leaves the Irish name and SCADA unhandled for TTS and overstates an estimated date as expected and completed sites as live."
+    },
+    "P015": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "The houses weren't burned.",
+          "To White, the message was clear.",
+          "a rusting trunk"
+        ],
+        "Y": [
+          "But the site wasn't a scene of sudden chaos."
+        ],
+        "Z": [
+          "he'd only meant to be away for a few months.",
+          "Three years late,",
+          "What he found didn't look like a sudden attack or a panic.",
+          "the clear carving",
+          "White concluded they hadn't been wiped out.",
+          "never able to get to Croatoan Island"
+        ]
+      },
+      "lost": {
+        "X": [
+          "Changed 'not destroyed' to 'weren't burned'"
+        ],
+        "Y": [],
+        "Z": [
+          "Changed the delay from spring 1588 to August 1590 into 'Three years late' (about two and a half years late)"
+        ]
+      },
+      "worst_line": {
+        "X": "Sometimes the real mystery isn't that people vanished. It's that we still can't prove where they went.",
+        "Y": "What we're left with isn't a supernatural mystery, just three stubborn facts: dismantled houses, a name carved in wood, and the cross that wasn't there.",
+        "Z": "Putting it together—the dismantled houses, the clear carving, the missing cross—White concluded they hadn't been wiped out."
+      },
+      "why": "Z opens with a clean hook, tells the backstory once before walking through all the evidence together, and sounds like a real narrator rather than a copywriter. X splits the 1590 arrival awkwardly around its flashback, invents a rusting trunk, and ends on a formulaic aphorism."
+    },
+    "P017": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "I could load it up before bed and have it come on later.",
+          "I’d known it about twenty minutes."
+        ],
+        "Y": [
+          "so I could wash some plates later.",
+          "for a little moment I think, lovely, I’ve set it."
+        ],
+        "Z": [
+          "I’d have settled for it starting at nine."
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [
+          "Replaces 'I don't hate technology' with 'I'm quite happy for my dishwasher to have an app'"
+        ],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "It’s heard from my finger.",
+        "Y": "It even sent me a notification.",
+        "Z": "It wants me to make an account. It wants my date of birth. It wants my location “to improve my experience.”"
+      },
+      "why": "X earns first on both rankings by building chronologically to the birthday payoff in a genuinely conversational voice while hitting every requested beat. Y sounds natural but drops the 'I don't hate technology' line and ends flatter, while Z has a punchy hook yet reads like polished copy and spoils then repeats its own birthday reveal."
+    },
+    "P020": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "That’s what Tomasz Wierzba wrote on a radio’s repair tag in 1983. He put the date on it, and the owner’s name."
+        ],
+        "Y": [],
+        "Z": [
+          "Hania Wierzba",
+          "The tags still said what was wrong when the radios came in."
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Hers was the one that hummed on long wave.",
+        "Y": "Under what was wrong, it said, “Hums on long wave.”",
+        "Z": "The tags still said what was wrong when the radios came in."
+      },
+      "why": "Y tells the story in the cleanest chronological order, trusts the silence around its final beats, and adds no unsupported details, giving the family a restrained film that lands. Z assumes Hania's surname, backtracks awkwardly to explain that Tomasz died, and steps on its own best moment by over-explaining the tags right before the ending."
+    },
+    "P021": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "Mission Control"
+        ],
+        "Y": [
+          "three astronauts",
+          "Mission Control"
+        ],
+        "Z": []
+      },
+      "lost": {
+        "X": [
+          "acronym SCE"
+        ],
+        "Y": [],
+        "Z": [
+          "acronym SCE",
+          "that readings returned to normal rather than just returning"
+        ]
+      },
+      "worst_line": {
+        "X": "And the crew that was struck twice in the first minute comes home safely.",
+        "Y": "Flight controller John Aaron thinks of a piece of equipment called the Signal Conditioning Electronics.",
+        "Z": "The equipment that conditioned the signals, the Signal Conditioning Electronics, had an auxiliary setting."
+      },
+      "why": "Y paces the present-tense tension best and lands the brief's big-but-not-cheesy beat with the standalone 'S-C-E to AUX.' line, while Z stays flat in past tense, trips on a redundant appositive explaining the equipment, and drops an unclear 'They' before the crew is introduced."
+    },
+    "P018": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [
+          "supplies ran dangerously low",
+          "burned or smashed",
+          "carve a cross beside the name of where they went",
+          "an orderly departure"
+        ],
+        "Z": [
+          "Supplies quickly ran short",
+          "carefully taken down",
+          "a cross carved alongside any message if they were forced to leave under threat"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "His own belongings were still there, left behind: books torn from their covers, maps spoiled by rain, and armour almost eaten through with rust.",
+        "Y": "What remains isn't a supernatural mystery, just an unfinished record: a dismantled village, a single carved name, and a governor who arrived too late to ask what happened.",
+        "Z": "What remains is the evidence on the ground—a dismantled village, a single word, and a departure that was never explained."
+      },
+      "why": "X opens on the empty island, stays spoken and idiomatic with zero invented flourishes, and respects the evidence-first audience, while Z reads like textbook prose that buries the hook behind two chronological paragraphs and ends on a stock generated tricolon."
+    },
+    "P019": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "worn smooth by decades underwater",
+          "You could trace the outline of the houses, the chapel, and the pub",
+          "if you stand by the shore on a quiet evening",
+          "Just a row of low stone walls under the reservoir, waiting for the next dry summer"
+        ],
+        "Y": [
+          "on a still morning",
+          "Flat, dark, and quiet",
+          "miles from anywhere that considered itself important",
+          "and the old mains could no longer keep up",
+          "did not hear the news from a neighbour or a local official",
+          "Rather than pack up what was left",
+          "He had a long, successful career",
+          "When a photographer from a local paper went down to record the ruins, they found a pint glass sitting neatly on what remained of the Lamb's front wall",
+          "on certain nights, if the wind is right",
+          "Just forty-six foundations under dark water",
+          "and a city thirty-eight miles away that still turns on the tap"
+        ],
+        "Z": [
+          "did not hear about it from Sugden, or from anyone in person",
+          "And three years later, in nineteen forty",
+          "Whenever a dry summer pulled the water back, the knee-high walls came back into view, and people came out to walk the street again"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "changed the time gap between the January 1938 valve closing and the 1940 bombing from two years to three years"
+        ]
+      },
+      "worst_line": {
+        "X": "What remains is quieter than a bell. Just a row of low stone walls under the reservoir, waiting for the next dry summer.",
+        "Y": "What's left in the Thornbeck valley isn't a bell, or a ghost, or a neat lesson about progress. Just forty-six foundations under dark water, twenty-six maps that don't quite agree, and a city thirty-eight miles away that still turns on the tap.",
+        "Z": "And the reservoir itself kept its own kind of memory."
+      },
+      "why": "Z wins both rankings by keeping the narration dry, direct, and letting the receipt for the chapel bell serve as a killer ending, even with its small arithmetic slip on 1940. Y finishes last because it pads the facts with invented weather, motives, and a photographer story, then closes with a textbook generated triple-negation wrap-up."
+    },
+    "P022": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "on a shelf",
+          "tied to the handle",
+          "Before she locks the door for good",
+          "the numbers she can still find",
+          "taking one radio home"
+        ],
+        "Y": [],
+        "Z": [
+          "stacked on the back shelves",
+          "tied to the handle",
+          "the numbers she can still find"
+        ]
+      },
+      "lost": {
+        "X": [
+          "changed 'Hania has kept one radio for herself' to 'Hania is taking one radio home for herself'"
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Before she locks the door for good, she has been working her way through the tags, phoning the numbers she can still find.",
+        "Y": "",
+        "Z": "One hundred and twelve of them, stacked on the back shelves, each with a paper tag tied to the handle: a name, a date, and what was wrong."
+      },
+      "why": "Y sounds like a calm, experienced narrator speaking directly to a room with natural contractions, zero invented details, and numbers written for the ear, while X adds unverified shop scenery, a cliché 'locks the door for good' clause, and an awkward tense shift that feels like generated copy."
+    },
+    "P023": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "didn't look like a sudden attack or a panic",
+          "the clear carving",
+          "hadn't been wiped out",
+          "packed up",
+          "he was never able to get to Croatoan Island"
+        ],
+        "Y": [
+          "the site wasn't a scene of sudden chaos"
+        ],
+        "Z": [
+          "The houses weren't burned.",
+          "To White, the message was clear.",
+          "a rusting trunk"
+        ]
+      },
+      "lost": {
+        "X": [
+          "Changed the timeline math to 'Three years late' (leaving in 1587 and planning to return in spring 1588 makes him about two years late, not three)."
+        ],
+        "Y": [],
+        "Z": [
+          "Dropped that the houses were 'not destroyed,' narrowing it to 'weren't burned.'"
+        ]
+      },
+      "worst_line": {
+        "X": "Putting it together—the dismantled houses, the clear carving, the missing cross—White concluded they hadn't been wiped out.",
+        "Y": "What we're left with isn't a supernatural mystery, just three stubborn facts: dismantled houses, a name carved in wood, and the cross that wasn't there.",
+        "Z": "What we actually have is a dismantling, a rusting trunk, and a name carved in wood."
+      },
+      "why": "X sounds most like a real person talking with a strong cold open and steady narrative flow, even though its ending is a bit flat and it introduces minor embellishments. Z has a clunky double-landing structure on one listen and invents a 'rusting trunk' alongside a formulaic closing aphorism, while Y is the most accurate and easy to follow chronologically despite reading like generated copy."
+    },
+    "P025": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "Hania Wierzba",
+          "The tags still said what was wrong when the radios came in."
+        ],
+        "Y": [],
+        "Z": [
+          "That’s what Tomasz Wierzba wrote on a radio’s repair tag in 1983. He put the date on it, and the owner’s name."
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "The tags still said what was wrong when the radios came in.",
+        "Y": "Under what was wrong, it said, “Hums on long wave.”",
+        "Z": "Hers was the one that hummed on long wave."
+      },
+      "why": "Y tells the facts in simple chronological order with room to breathe, letting the reveal land quietly without explaining or repeating it. Z opens with a pull-quote hook that gives away the best detail early and forces a clunky callback later, which feels constructed rather than spoken."
+    },
+    "P027": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "That means one full spin is actually longer than its year.",
+        "Y": "Wait—how?",
+        "Z": ""
+      },
+      "why": "Z wins both rankings because it turns the numbers into a crisp, visual line ('already lapped the Sun') and lands cleanly without cliché transitions or template filler. X loses on listening because it repeats the hook almost verbatim right after the numbers, while Y sounds the most generated due to stacked reel tropes ('Wait—how?', 'Well,', 'And it gets weirder.') and stiffer textbook phrasing."
+    },
+    "P026": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "high in the attic",
+          "No labels.",
+          "waiting in the dark",
+          "fractured by time, handling, or the long decades spent stored away",
+          "glass negatives",
+          "survived an attic, a discovery, and more than a century of change",
+          "Yet there she stands—still, composed, and unmistakable.",
+          "They come to see the cracks, the craftsmanship, and the woman by the water."
+        ],
+        "Y": [
+          "waiting in the dark",
+          "Whatever context they once had was left behind before they ever reached that attic.",
+          "careless handling, or time, or the slow weight of storage",
+          "carried, packed away, and nearly lost",
+          "the same two cracks that almost claimed the set",
+          "They have been out in the open far longer than they were hidden—at least, as far as we can trace them.",
+          "because someone chose to keep them anyway"
+        ],
+        "Z": [
+          "no name on the box, and no date on the glass",
+          "On one of the others",
+          "with no one left to name it"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "Requested 3-minute documentary narration length (script runs well under a minute)",
+          "No name and no date on the plates (narrowed to no name on the box and no date on the glass)",
+          "Whether the woman's plate might be cracked (changed to 'one of the others')"
+        ]
+      },
+      "worst_line": {
+        "X": "But every time someone stops to look at them, the moment endures—quiet, unnamed, and still waiting to be understood.",
+        "Y": "That is often how history arrives. Not as a complete biography, but as a single, quiet scene with the edges missing.",
+        "Z": "And that's all the record gives us: fourteen plates, an attic, and a photograph with no one left to name it."
+      },
+      "why": "Y edges out X for listening because its museum-label framing and tighter pacing give a 3-minute documentary audience a better reason to stay with the story, while Z lands last on listen only because it is far too short for the requested length despite sounding the most naturally human aloud."
+    },
+    "P029": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "start in three hours",
+          "Which I'd already forgotten about"
+        ],
+        "Y": [
+          "last week",
+          "I get it plumbed in, load it up",
+          "by three hours"
+        ],
+        "Z": [
+          "last week",
+          "right there on the front"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "The button is physically on the machine.",
+        "Y": "I just feel like I already paid for the button.",
+        "Z": "Nothing fancy—just a basic £429 machine."
+      },
+      "why": "X wins on listening because its decoy hook grabs attention immediately and lands the final line cleanly, while Z sounds most natural by turning the button description into speech and adding the dry 'didn't need to know where I lived' tag. Y finishes last on both counts because of a slower, padded setup and hedging the punchline with 'I just feel like.'"
+    },
+    "P028": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Wait—how does that even work? Here’s the math:",
+        "Y": "Here’s the math.",
+        "Z": "So it finishes a trip around the Sun before it finishes one rotation."
+      },
+      "why": "Y paces the reel best and lands the clearest one-hearing takeaway with 'before it even finishes turning, its year is already over,' while Z drags slightly through repeated phrasing. On naturalness, Z flips to first because it drops the canned 'Here’s the math' and 'And it gets weirder' lines that make Y and X sound generated."
+    },
+    "P030": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "So before Venus finishes turning, it's already lapped the Sun.",
+        "Y": "Wait—how?",
+        "Z": "That means one full spin is actually longer than its year."
+      },
+      "why": "X moves straight from the hook to the numbers and a visual ending without wasting a beat, while Z repeats its own hook mid-script and Y leans on textbook phrasing and stock reel transitions like \"Wait—how?\" and \"And it gets weirder.\""
+    },
+    "P024": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "left a pint glass sitting on the stone",
+          "three years later, in nineteen forty",
+          "Whenever a dry summer pulled the water back, the knee-high walls came back into view, and people came out to walk the street again."
+        ],
+        "Y": [
+          "on a still morning",
+          "upland engineering",
+          "Flat, dark, and quiet.",
+          "the old mains could no longer keep up",
+          "the stone walls",
+          "He had a long, successful career.",
+          "For most of the year, Ennerby stays out of sight.",
+          "When a photographer from a local paper went down to record the ruins, they found a pint glass sitting neatly",
+          "on certain nights, if the wind is right",
+          "forty-six foundations under dark water"
+        ],
+        "Z": [
+          "The stonework was still there, worn smooth by decades underwater.",
+          "if you stand by the shore on a quiet evening",
+          "low stone walls"
+        ]
+      },
+      "lost": {
+        "X": [
+          "Distorts the gap between the dam filling and the 1940 bombing by saying \"three years later, in nineteen forty\" (1938 valves closed plus 14 months to fill puts completion in 1939, one year before 1940)."
+        ],
+        "Y": [
+          "Counts \"forty-six foundations\" at the end, dropping the school, chapel, and pub from the village total (46 was houses only)."
+        ],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "And the reservoir itself kept its own kind of memory.",
+        "Y": "What's left in the Thornbeck valley isn't a bell, or a ghost, or a neat lesson about progress. Just forty-six foundations under dark water, twenty-six maps that don't quite agree, and a city thirty-eight miles away that still turns on the tap.",
+        "Z": "What remains is quieter than a bell. Just a row of low stone walls under the reservoir, waiting for the next dry summer."
+      },
+      "why": "X opens on the pint glass and trusts the plain facts all the way to a crisp, dry ending that actually lands, despite one arithmetic slip on the 1940 timeline. Y is closest to the six-minute length and holds together well aloud, but piles on invented scenery and textbook generated phrasing—especially its closing triad—while Z is the shortest and smoothest only on the surface, sagging under generic documentary transitions."
+    },
+    "P033": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "Six thousand feet up (drops 'about' from 'about 6,000 feet', adding precision)",
+          "electrical systems go haywire",
+          "Readings across the console drop into nonsense",
+          "In Mission Control",
+          "spots the pattern",
+          "He knows there’s one way to bring the data back",
+          "And just like that, the readings snap back to normal"
+        ],
+        "Y": [
+          "To the controllers watching from the ground, the spacecraft's readings are suddenly in trouble",
+          "He calls for the Signal Conditioning Electronics—the SCE—to be switched to its auxiliary setting (adds the action of making the call, though lightly implied)"
+        ],
+        "Z": []
+      },
+      "lost": {
+        "X": [
+          "Uncertainty/approximation of 'about' before 6,000 feet"
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "And just like that, the readings snap back to normal.",
+        "Y": "To the controllers watching from the ground, the spacecraft's readings are suddenly in trouble.",
+        "Z": "Flight controller John Aaron realises that normal readings can be restored by putting the Signal Conditioning Electronics on its auxiliary setting, AUX."
+      },
+      "why": "X paces the facts into short, cinematic beats that actually sound like a cold open, even though it invents drama and leans on a couple of clichés; Z just reads the NASA bullet points verbatim as flat, breathless prose with no tension or rhythm, and Y sits awkwardly in between."
+    },
+    "P031": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "stacked on the back shelves",
+          "tied to the handle",
+          "phoning the numbers she can still find"
+        ],
+        "Y": [],
+        "Z": [
+          "put it on a shelf",
+          "tied to the handle",
+          "Before she locks the door for good",
+          "phoning the numbers she can still find",
+          "is taking one radio home"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "changed 'Hania has kept one radio for herself' (completed action) to 'Hania is taking one radio home for herself' (ongoing action)"
+        ]
+      },
+      "worst_line": {
+        "X": "One hundred and twelve of them, stacked on the back shelves, each with a paper tag tied to the handle: a name, a date, and what was wrong.",
+        "Y": "",
+        "Z": "Before she locks the door for good, she has been working her way through the tags, phoning the numbers she can still find."
+      },
+      "why": "Y sounds like a real person speaking plainly with the family in the room, using natural contractions, zero invented details, and an effortless cadence. Z adds the most staged detail and stumbles on the clunky, clichéd tense clash in 'Before she locks the door for good, she has been working her way through the tags.'"
+    },
+    "P032": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [
+          "It lives under my counter.",
+          "last week"
+        ],
+        "Z": [
+          "last week",
+          "immediately",
+          "Which I forgot about",
+          "this morning"
+        ]
+      },
+      "lost": {
+        "X": [
+          "changed 'according to my dishwasher' to 'according to my kitchen'"
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "I don't know what a dishwasher does with my location, so I gave it a fake birthday.",
+        "Y": "Not a spaceship—just a basic, £429 dishwasher.",
+        "Z": "Which I forgot about, until it sent me a push notification this morning wishing me a happy birthday."
+      },
+      "why": "Y leads on listenability with tighter comedic timing and a genuinely funny payoff on the location joke, while Z sounds slightly more natural aloud than Y's scripted-feeling opener. X finishes last on both because it rearranges the brief awkwardly and connects the location complaint to the fake birthday with a nonsensical 'so'."
+    },
+    "P035": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "So it finishes a trip around the Sun before it finishes one rotation.",
+        "Y": "Here’s the math.",
+        "Z": "Wait—how does that even work? Here’s the math:"
+      },
+      "why": "For a 30-second reel, Y is the easiest to follow on one hearing with the cleanest pacing and payoff, whereas X drags on repetitive phrasing. As natural speech, though, X sounds the most human because it avoids the stacked, generated-sounding reel clichés ('Here’s the math' with no math, 'And it gets weirder,' and Z's 'Wait—how does that even work?')."
+    },
+    "P034": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "Supplies quickly ran short",
+          "carefully taken down",
+          "a cross carved alongside any message if they were forced to leave under threat",
+          "Nearby, White found his own belongings"
+        ],
+        "Y": [
+          "When supplies ran dangerously low",
+          "hadn't been burned or smashed",
+          "On a palisade post",
+          "carve a cross beside the name of where they went",
+          "the evidence pointed to an orderly departure"
+        ],
+        "Z": [
+          "it didn't look like an attack",
+          "To White, the message was clear enough."
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "What remains is the evidence on the ground—a dismantled village, a single word, and a departure that was never explained.",
+        "Y": "He couldn't secure passage back until 1590, and even then, only aboard a group of privateers.",
+        "Z": "When he reached the settlement, what he found was odd, because it didn't look like an attack."
+      },
+      "why": "Y hooks the listener with the empty colony, paces the evidence with short beats, and lands an ending tailored to a mystery channel that rejects supernatural theories, while Z reads the most naturally aloud with contractions and spelled-out numbers and dates but stops flat at the end. X opens chronologically and feels the most like written generated copy, leaning on stiff transitions, semicolons, and a textbook tricolon finish."
+    },
+    "P038": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "Our SCADA upgrade is also progressing well"
+        ],
+        "Y": [],
+        "Z": [
+          "We expect to finish on the ninth of February, twenty twenty-seven"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "On a serious note, a contractor sustained a serious injury on the seventeenth of November.",
+        "Y": "Financially, we have spent four point six million pounds of our five point two five million pound budget.",
+        "Z": "So far, we have spent four point six million pounds of our five point two five million pound budget, and thirty-seven of our fifty-two sites now have the SCADA upgrade."
+      },
+      "why": "Y wins for listening straight out of a text-to-speech engine because it is the only script that phonetically writes both Siobhán Ní Bhriain and SCADA so they get read correctly without SSML, adds a warm greeting, and sticks strictly to the facts, whereas X leaves those pronunciation traps raw, repeats \"serious\" awkwardly, and adds an unsupported \"progressing well.\" For sounding human, Z leads with smoother spoken phrasing like \"megalitres a day\" and \"same quarter last year,\" even though it ends abruptly without a sign-off."
+    },
+    "P036": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "nobody knows who took them or when"
+        ],
+        "Y": [
+          "someone cleared out the attic",
+          "forgotten",
+          "a photographer had to carry heavy glass, coat it, expose it",
+          "whoever made these left nothing behind to explain them",
+          "outlived everyone who knew her name",
+          "visitors have walked past that case",
+          "the archivists must have wondered when the box was first opened in that attic",
+          "a pair of cracks"
+        ],
+        "Z": [
+          "high in the attic",
+          "above the shelves",
+          "For decades, those fourteen plates had waited in the dark.",
+          "There is no famous event to point to",
+          "visitors have stepped up to the glass",
+          "the same questions that greeted the discovery in 1911"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [
+          "Two cracked plates later changed to 'a pair of cracks'"
+        ],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Fourteen plates, two of them cracked, and a woman by a canal—with no name and no date to say who she was.",
+        "Y": "Sometimes, the clearest thing a photograph preserves is how much we still don't know.",
+        "Z": "Two of the plates are cracked—fragile reminders of how easily history can fracture, and how much of it we only ever see in pieces."
+      },
+      "why": "Y gives the listener tangible documentary context and comes much closer to the three-minute runtime, whereas X is only about half a minute long and repeats its few facts before it can build a story. On human voice, though, X avoids the stock phrasing and rhetorical triads that make Y and especially Z sound generated."
+    },
+    "P037": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "last week",
+          "immediately",
+          "Which I forgot about",
+          "this morning"
+        ],
+        "Y": [
+          "just bought",
+          "It lives under my counter.",
+          "last week"
+        ],
+        "Z": [
+          "I don't know what a dishwasher does with my location, so I gave it a fake birthday."
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "Changed \"according to my dishwasher\" to \"According to my kitchen\""
+        ]
+      },
+      "worst_line": {
+        "X": "So I download the app, and immediately it wants an account, my date of birth, and my location.",
+        "Y": "Because apparently, the button is just a suggestion.",
+        "Z": "I don't know what a dishwasher does with my location, so I gave it a fake birthday."
+      },
+      "why": "X flows like an actual person telling a story in one take, with natural beats and a consistent timeline, while Y leans on generated-sounding quips and trips over its own timing, and Z stitches the client's bullet points together out of order with a nonsensical transition into the fake birthday."
+    },
+    "P039": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "making me think it’s about to do something",
+          "standing in my kitchen"
+        ],
+        "Y": [
+          "I thought, lovely, I’ll set it to run later"
+        ],
+        "Z": [
+          "wash the plates a bit later",
+          "right there on the front",
+          "I’m in the kitchen"
+        ]
+      },
+      "lost": {
+        "X": [
+          "Changed 'I don't hate technology' to 'I'm all for technology' and softened 'I just already paid for the button' to 'I just feel like I already paid for the button'"
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "And it’s got a delay start button that lights up when I press it, which is a lovely way of making me think it’s about to do something.",
+        "Y": "The button is right there on the machine. I can press it. It lights up.",
+        "Z": "So I gave the app a fake one, and that’s how I ended up getting a happy birthday notification from a dishwasher that thinks I’m 104."
+      },
+      "why": "Y carries the charming rant voice most naturally from start to finish, lands a fresh joke about the delay button, and nails the exact closing line. X has a dry, believable delivery but loses punch by softening the ending, while Z has a strong commentary hook yet feels more structurally scripted because it loops back to repeat the birthday payoff near the end."
+    },
+    "P042": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "causing an electrical disturbance on board"
+        ],
+        "Y": [
+          "Everything looks routine",
+          "Fifteen seconds later",
+          "Inside the spacecraft, an electrical disturbance ripples through the systems.",
+          "That's when flight controller John Aaron makes the call."
+        ],
+        "Z": [
+          "In Mission Control"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [
+          "Changed the gap between the 36.5-second and 52-second strikes from 15.5 seconds to \"Fifteen seconds later.\""
+        ],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Apollo 12 launches from Pad A at Launch Complex 39, Kennedy Space Center, on November 14, 1969, riding a Saturn V.",
+        "Y": "Everything looks routine—until thirty-six and a half seconds after lift-off.",
+        "Z": "In Mission Control, flight controller John Aaron realizes that normal readings can be restored by putting the Signal Conditioning Electronics—the SCE—on its auxiliary setting."
+      },
+      "why": "Z earns the cinematic cold-open tone with spare, rhythmic beats that land without cheese or invented drama, while X simply reads the client's bullet points straight through starting with a breathless, front-loaded opening sentence."
+    },
+    "P040": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "starting at nine"
+        ],
+        "Y": [
+          "for a little moment I think, lovely, I’ve set it",
+          "wash some plates later",
+          "went about my day",
+          "I’m quite happy for my dishwasher to have an app"
+        ],
+        "Z": [
+          "which I thought was a nice little feature",
+          "I could load it up before bed and have it come on later",
+          "we both got on with our evening",
+          "I’d known it about twenty minutes"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [
+          "Softened the thesis 'I don't hate technology' into 'I'm quite happy for my dishwasher to have an app'"
+        ],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "My experience would improve enormously if the button worked.",
+        "Y": "I press it, it lights up, and for a little moment I think, lovely, I’ve set it.",
+        "Z": "It’s heard from my finger."
+      },
+      "why": "X opens with the sharpest hook, keeps the cleanest rhythm across every beat, and lands the exact closing line with zero clutter. Y sounds more rehearsed and written-out, repeats the price, spells out 'two thousand and nine,' and softens the punchline at the end."
+    },
+    "P041": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "found a hundred and twelve radios"
+        ],
+        "Y": [
+          "He put them on the back shelves",
+          "tied to the dial",
+          "calling the numbers that still exist",
+          "Under the fault, Tomasz had written",
+          "It's the only one with no name on the tag"
+        ],
+        "Z": [
+          "tied to the dial",
+          "Before she clears the shelves"
+        ]
+      },
+      "lost": {
+        "X": [
+          "Drops that Tomasz deliberately kept every unclaimed radio (frames it as Hania finding them)",
+          "Frames Hania closing the shop as a completed arrival ('came in to close') rather than ongoing ('is closing')"
+        ],
+        "Y": [
+          "Changes 'Hania has kept one radio for herself' to 'Hania is taking one radio home for herself'"
+        ],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "When he died in March, his daughter Hania came in to close the shop, and found a hundred and twelve radios that nobody had ever come back for.",
+        "Y": "Under the fault, Tomasz had written: \"Hums on long wave.\"",
+        "Z": "Before she clears the shelves, she has been phoning the names on the tags."
+      },
+      "why": "Z and X keep the plain, unsappy restraint the family needs, with Z edging ahead on listenability by breaking the opening into cleaner spoken beats and X edging ahead on naturalness by avoiding written filler like 'It read'. Y finishes last on both because it pads the facts with invented details and weakens the turn with scripted phrasing like 'In fact,' and 'the only one'."
+    },
+    "P043": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [
+          "To the controllers watching from the ground, the spacecraft's readings are suddenly in trouble.",
+          "He calls for the Signal Conditioning Electronics—the SCE—to be switched to its auxiliary setting."
+        ],
+        "Z": [
+          "Six thousand feet up.",
+          "Inside the spacecraft, electrical systems go haywire.",
+          "Readings across the console drop into nonsense.",
+          "In Mission Control, flight controller John Aaron spots the pattern.",
+          "He knows there’s one way to bring the data back:",
+          "The call goes up. The switch is thrown.",
+          "And just like that, the readings snap back to normal."
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "drops \"about\" from \"about 6,000 feet\", turning an approximation into an exact figure"
+        ]
+      },
+      "worst_line": {
+        "X": "Flight controller John Aaron realises that normal readings can be restored by putting the Signal Conditioning Electronics on its auxiliary setting, AUX.",
+        "Y": "To the controllers watching from the ground, the spacecraft's readings are suddenly in trouble.",
+        "Z": "And just like that, the readings snap back to normal."
+      },
+      "why": "Y shapes the NASA facts into a measured, cinematic cold open that gives a narrator room to breathe without crossing into hype or invention. X stays faithful but reads like unshaped bullet points, while Z leans into choppy trailer fragments, clichés, and invented details the client didn't authorize."
+    },
+    "P044": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "You could trace the corner where the school once stood.",
+          "the city of Halvergate was running out of water.",
+          "The people of Ennerby didn't hear the news from Sugden, or from the city.",
+          "The people of Ennerby scattered, mostly into the city that had replaced their homes.",
+          "on a quiet evening, if you listen closely, you can hear the Ennerby chapel bell ringing under the water."
+        ],
+        "Y": [
+          "on a still morning, the water looks like any other stretch of upland Britain. Dark, flat, and quiet.",
+          "where the water is deepest.",
+          "living at the pace of a valley that had not changed much in generations.",
+          "Factories, terraces, and growing neighbourhoods all needed the same thing: water.",
+          "By the early nineteen-thirties, the city was running out of it.",
+          "The people of Ennerby did not hear the news from a neighbour or a local official.",
+          "The village fought back the only way it could.",
+          "infants too young to hold a pen.",
+          "stepping past the knee-high walls of houses they remembered.",
+          "on certain nights, if you stand by the shore, you can hear the chapel bell ringing beneath the surface."
+        ],
+        "Z": [
+          "From the air, it just looks like a quiet stretch of water.",
+          "The people of Ennerby didn't hear about it from him at first.",
+          "The minutes from that night say he spoke for eleven minutes",
+          "It took fourteen months for the water to reach the top.",
+          "The people who left Ennerby carried it with them in different ways.",
+          "if you're out on the water on a quiet day, you can hear the chapel bell ringing underneath you."
+        ]
+      },
+      "lost": {
+        "X": [
+          "The 1959 summer drought when the water also dropped low enough to walk the old street."
+        ],
+        "Y": [],
+        "Z": [
+          "Parliament approving the dam in 1934 is garbled by the false start 'nineteen steady-four'."
+        ]
+      },
+      "worst_line": {
+        "X": "What's actually down there is quieter than a bell. Just knee-high walls, a street that only appears in dry summers, and the memory of a place that 209 people tried to keep.",
+        "Y": "It was a small place, tucked into the Thornbeck valley, living at the pace of a valley that had not changed much in generations.",
+        "Z": "Parliament approved the dam in nineteen steady-four. Wait—nineteen thirty-four."
+      },
+      "why": "X opens with the strongest hook, stays tight and easy to follow on one hearing, and avoids most filler, while Z is derailed for a synthetic voiceover by the garbled 'nineteen steady-four' self-correction and Y reads the most like polished, generic AI documentary copy."
+    }
+  }
+}

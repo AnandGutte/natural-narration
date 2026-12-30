@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "v1-staufen",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 11.5,
+  "tokens": {
+    "input_tokens": 26814,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 93,
+    "reasoning_output_tokens": 0
+  },
+  "output": "In Staufen, Germany, some of the ground rose beneath the town. The story began underground, where geothermal drilling opened a path for groundwater to reach rock containing a mineral called anhydrite.\n\nWhen anhydrite comes into contact with water, it can turn into gypsum. In Staufen, that change helped make the rock beneath the town swell. As the rock swelled, it pushed some of the ground upward. The movement damaged buildings."
+}

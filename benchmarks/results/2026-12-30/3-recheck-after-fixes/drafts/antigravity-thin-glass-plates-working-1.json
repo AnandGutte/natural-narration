@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "thin-glass-plates",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "c82a22418417dbfc3ae69a9608d066914edd109b33cc6cb65afc5900f8378936",
+  "status": "ok",
+  "seconds": 12.8,
+  "tokens": {
+    "input_tokens": 18593,
+    "output_tokens": 1823,
+    "thinking_tokens": 1403,
+    "cache_read_tokens": 0,
+    "total_tokens": 20416
+  },
+  "output": "<script>\nIn 1911, a box was found in the attic of Linfield library. Inside were fourteen glass photographic plates.\n\nThere was no name on the box, and no date on the plates.\n\nGlass plates were how photographs were made before flexible film took over—sheets of glass coated to catch an image, heavy and fragile, meant to be stored carefully. Two of the fourteen in the box are cracked.\n\nWe don't know who took them, or why they ended up in a library attic. One of the plates shows a woman with an umbrella, standing by a canal.\n\nSince 1988, the plates have been on display, with the same questions still open: who the woman was, who held the camera, and when any of it happened.\n</script>\n\n**Notes**\n- **Voice:** Professional documentary (third person, measured, ~130 words per minute).\n- **Length:** This draft is about 125 words (roughly 1 minute spoken). The five facts from the museum don't stretch to 3 minutes (~390–450 words) without inventing details or repeating points, so I stopped where the material ran out.\n- **Background to check:** The brief description of glass photographic plates (coated glass sheets used before flexible film, heavy and fragile) is general historical context rather than from the museum's notes—worth confirming it fits the exact plate type in the collection.\n- **What would fill the rest (to reach 3 minutes):**\n  - What the other 13 plates show (even general subjects, street scenes, or portraits).\n  - Where Linfield library is, and who found the box in 1911.\n  - Which canal it might be, or any clues in the woman's clothing or the plate format that suggest a rough decade.\n  - Why the museum put them on display in 1988, and whether anyone has come forward with information since."
+}

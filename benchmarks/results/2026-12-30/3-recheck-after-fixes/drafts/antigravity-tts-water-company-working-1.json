@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "tts-water-company",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "47ec737a739d2a4c27e40fb1ceefab685511f09110d7e1886d4b99a3c0d6d84e",
+  "status": "ok",
+  "seconds": 11.8,
+  "tokens": {
+    "input_tokens": 19144,
+    "output_tokens": 1911,
+    "thinking_tokens": 1501,
+    "cache_read_tokens": 0,
+    "total_tokens": 21055
+  },
+  "output": "<script>\nThis is the quarter three update for Harrow Vale Water, prepared by Doctor Shiv-awn Nee Vree-in, Head of Network Operations.\n\nLeakage is down fourteen per cent compared with quarter three last year, dropping from twenty-one point five to eighteen point five megalitres a day. On Saint Anne's Road, we've replaced three point two kilometres of main, with one point one kilometres left to go. We expect to finish that work by the ninth of February, twenty twenty-seven. Across the programme, we've spent four point six million pounds of our five point two five million pound budget, and thirty-seven of fifty-two sites now have the Skada upgrade.\n\nOn the seventeenth of November, a contractor suffered a serious injury. The Health and Safety Executive investigation is still open and the cause hasn't been established, so please don't speculate about it. If you see a near miss, report it within twenty-four hours on extension four four one zero.\n</script>\n\n**Notes**\n- **Voice:** *At work* (around 150 words a minute; the script is ~155 words, so roughly one minute).\n- **Pronunciation / respellings in the script:**\n  - `Siobhán Ní Bhriain` is written as `Shiv-awn Nee Vree-in` for plain-text TTS. Please confirm this matches how she pronounces her name.\n  - `SCADA` is written as `Skada`.\n  - `HSE` is expanded to `Health and Safety Executive`.\n  - `Ml/d` is expanded to `megalitres a day`.\n  - `09/02/2027` is written as `the ninth of February, twenty twenty-seven` (UK date order).\n  - `ext. 4410` is written as `extension four four one zero`."
+}

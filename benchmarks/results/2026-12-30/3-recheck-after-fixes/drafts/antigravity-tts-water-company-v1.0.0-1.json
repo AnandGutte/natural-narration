@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "tts-water-company",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 9.3,
+  "tokens": {
+    "input_tokens": 14826,
+    "output_tokens": 1500,
+    "thinking_tokens": 1036,
+    "cache_read_tokens": 0,
+    "total_tokens": 16326
+  },
+  "output": "<script>\nHere is the third-quarter update for Harrow Vale Water, prepared by Doctor Siobhán Ní Bhriain, Head of Network Operations.\n\nFirst, our network performance. Leakage is down 14 percent compared to the third quarter last year, dropping from 21.5 to 18.5 megalitres per day.\n\nOn Saint Anne's Road, we have replaced 3.2 kilometres of main, with 1.1 kilometres left to go. Estimated completion is the ninth of February, 2027. So far, we have spent 4.6 million pounds of our 5.25 million pound budget. And on the SCADA upgrade, 37 of 52 sites are now complete.\n\nFinally, a serious safety update. On the seventeenth of November, a contractor sustained a serious injury. The Health and Safety Executive investigation is still open, and the cause has not yet been established. Please do not speculate about what happened.\n\nIn the meantime, please report any near misses within 24 hours on extension four-four-one-zero.\n</script>\n\n**Pronunciation & TTS Notes**\n- **Siobhán Ní Bhriain**: Left in its original spelling to preserve her name, though some TTS engines mispronounce Irish names (roughly *shih-VAWN nee VREE-an*). Test this line first; if the engine stumbles, you can substitute a phonetic spelling.\n- **SCADA**: Typically pronounced *SKAY-duh* or *SKAH-duh*. Verify how your engine reads it.\n- **Numbers, dates, and abbreviations**: Expanded `Ml/d` to `megalitres per day`, `St. Anne's Rd` to `Saint Anne's Road`, `£4.6m` / `£5.25m` to `million pounds`, `09/02/2027` to `the ninth of February, 2027`, `HSE` to `Health and Safety Executive`, and `ext. 4410` to `extension four-four-one-zero` so the engine reads them naturally without SSML."
+}

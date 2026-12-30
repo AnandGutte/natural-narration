@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "emotional-repair-shop",
+  "arm": "working",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "8ec3cd42daa1d362c175b7ce0379452ffec7293c98792b61e0fc7c6ec35f7f75",
+  "status": "ok",
+  "seconds": 16.0,
+  "tokens": {
+    "input_tokens": 17753,
+    "output_tokens": 1964,
+    "thinking_tokens": 1698,
+    "cache_read_tokens": 0,
+    "total_tokens": 19717
+  },
+  "output": "<script>\nWhen Tomasz Wierzba died in March, his daughter Hania started closing his radio repair shop on Dunmore Street. He'd run it for forty-one years, and he'd kept every radio nobody came back for.\n\nThere were a hundred and twelve of them. Each one had a paper tag: a name, a date, and what was wrong.\n\nHania has been phoning the names on the tags. So far, nineteen people have come.\n\nOne was a man in his seventies. The tag was in his mother's name, from nineteen eighty-three. It said, \"Hums on long wave.\"\n\nHer father had fixed it. He'd fixed all of them.\n\nHania has kept one radio for herself. Its tag has no name on it.\n</script>\n\n**Notes:**\n- **Voice:** Emotional storytelling — steady, plain, and unhurried (around 130 words per minute). At roughly 120 words, this leaves about 15–20 seconds of natural pauses for the picture and for the last two beats to land.\n- **Pronunciation to check:** *Tomasz Wierzba* and *Hania* (confirm Polish pronunciation with the family before recording)."
+}

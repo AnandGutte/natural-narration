@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "thin-glass-plates",
+  "arm": "none",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 7.8,
+  "tokens": {
+    "input_tokens": 13572,
+    "output_tokens": 789,
+    "thinking_tokens": 265,
+    "cache_read_tokens": 0,
+    "total_tokens": 14361
+  },
+  "output": "<script>\nIn 1911, high in the attic of Linfield library, someone opened a box.\n\nInside were fourteen glass photographic plates. No labels. No signature. No date. Just fourteen fragile panes of glass, waiting in the dark.\n\nFor a long time, they were a quiet mystery. We still do not know who took them, or when the shutter first clicked. There is no name to attach to the work, no date to anchor it to a single year or season. Whatever notes might once have accompanied the box are gone—if they ever existed at all.\n\nWhat we do have are the plates themselves.\n\nTwelve of them remain intact. Two are cracked, their surfaces fractured by time, handling, or the long decades spent stored away. Even in their damaged state, they carry the weight of something preserved against the odds—glass negatives that survived an attic, a discovery, and more than a century of change.\n\nLook closely at one of the plates, and a single moment comes into focus: a woman, holding an umbrella, standing by a canal.\n\nWe don't know who she was. We don't know if she was waiting for someone, pausing on a walk, or simply posing for a photographer whose name has been lost. We don't know what lay just beyond the frame, or what happened the moment after the exposure was made. Yet there she stands—still, composed, and unmistakable.\n\nSince 1988, these fourteen plates have been on display. For nearly four decades, visitors have stood before them, looking into the same glass that was pulled from the Linfield library attic in 1911. They come to see the cracks, the craftsmanship, and the woman by the water.\n\nPerhaps that is what makes this collection so compelling. Most history comes to us with names, dates, and explanations. These plates offer none of that. They offer only fourteen fragments of light and shadow—a woman with an umbrella, a canal, two fractures in the glass, and a question that remains open.\n\nWe may never know who stood behind the camera, or why these plates were left in an attic. But every time someone stops to look at them, the moment endures—quiet, unnamed, and still waiting to be understood.\n</script>\n\nThis narration is about 385 words, which reads at roughly 3 minutes at a steady documentary pace (around 130 words per minute, leaving room for natural pauses). It uses only the facts from your message."
+}

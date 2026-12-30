@@ -1,0 +1,1059 @@
+{
+  "judge": "antigravity gemini-helium-medium medium",
+  "judgments": {
+    "P008": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Beneath Staufen, that change contributed to swelling in the rock below the town.",
+        "Y": "In Staufen, that reaction helped cause the rock beneath the town to swell.",
+        "Z": "That matters because when anhydrite meets water, it can turn into gypsum."
+      },
+      "why": "Z uses a natural spoken signpost and plain wording that guides a listener smoothly from cause to consequence, while X reads like a light, choppy rewrite that awkwardly repeats 'Beneath Staufen' and 'below the town' in the same sentence."
+    },
+    "P001": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "The walls enclose the gardens"
+        ]
+      },
+      "worst_line": {
+        "X": "The thickness varies from wall to wall, but the curves give some enough stability to stand without buttresses, even when they’re only one brick thick.",
+        "Y": "How thick the brickwork is varies from wall to wall.",
+        "Z": "A wall with this shape is sometimes called a crinkle-crankle wall."
+      },
+      "why": "X reshapes the facts into a natural spoken rhythm with contractions and moves the thickness caveat earlier so the script ends on the memorable one-brick-thick payoff. Y stays stiff and source-bound with redundant phrasing ('the brick walls that enclose them'), no contractions, and an awkward disclaimer ending ('How thick the brickwork is varies from wall to wall.')."
+    },
+    "P002": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "That matters because when anhydrite meets water, it can turn into gypsum.",
+        "Y": "In Staufen, that reaction helped cause the rock beneath the town to swell.",
+        "Z": "Beneath Staufen, that change contributed to swelling in the rock below the town."
+      },
+      "why": "X sounds most like natural spoken narration, using a clear transition and plain verbs to guide a listener on one hearing, while Z barely moves past the source text, repeats 'Beneath Staufen' and 'below the town' in the same sentence, and ends choppily."
+    },
+    "P004": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "the buildings above"
+        ],
+        "Y": [],
+        "Z": [
+          "that mineral"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Beneath Staufen, that transformation contributed to swelling in the rock below the town.",
+        "Y": "Beneath Staufen, that change helped cause the underground rock to swell.",
+        "Z": "Underneath Staufen, that transformation helped make the rock swell."
+      },
+      "why": "Script Z sounds most like natural documentary narration and is easiest to track on a single hearing, with a warm opening, clearer phrasing, and no redundant repetition. Script X trails because it retains the source text's stiffer phrasing and repeats location in a single clunky line ('Beneath Staufen... below the town') while slightly broadening 'damaged buildings' to 'the buildings above.'"
+    },
+    "P007": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "\"within a few minutes\" (source says \"within a short period\")",
+          "\"Many of them switch on their electric kettles.\" (stated as fact rather than \"may switch on\")",
+          "\"may all do the same thing\" (\"all\" overstates \"many household routines\")"
+        ],
+        "Y": [
+          "\"within a few minutes of one another\" (source says \"within a short period\")",
+          "\"can cause a sudden jump in electricity demand\" (upgrades source's \"can mean\" and \"is associated with\" to direct causation)"
+        ],
+        "Z": [
+          "\"sharply up\" (adds steepness/magnitude where source only says \"a sudden increase\")"
+        ]
+      },
+      "lost": {
+        "X": [
+          "Drops the \"broadcast\" framing that explains how routines synchronize across homes",
+          "Drops \"sudden\" from the demand increase (only partially implied by \"jump\")"
+        ],
+        "Y": [],
+        "Z": [
+          "Drops \"sudden\" from the timing of the demand increase (replaced with \"sharply up\")"
+        ]
+      },
+      "worst_line": {
+        "X": "When a live football match reaches half-time, viewers watching in separate homes may all do the same thing within a few minutes.",
+        "Y": "When half-time comes, many viewers may switch on their electric kettles within a few minutes of one another.",
+        "Z": "That can send electricity demand sharply up."
+      },
+      "why": "Y is the smoothest and clearest on a single listen with every key fact intact, while Z sounds slightly more conversational at the close despite the awkward \"sharply up\" and \"short stretch.\" X finishes last because its opening is clunky, drops the broadcast framing, and shifts \"may switch on\" to a flat statement."
+    },
+    "P006": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "In Staufen, that change helped the rock swell and push the ground up.",
+        "Y": "In Staufen, Germany, geothermal drilling opened a path for groundwater to reach rock beneath the town that contained a mineral called anhydrite.",
+        "Z": "The story began underground, where geothermal drilling opened a path for groundwater to reach rock containing a mineral called anhydrite."
+      },
+      "why": "X opens with an immediate, digestible hook and flows in natural spoken phrasing, while Z relies on generic documentary filler (\"The story began underground\"), repeats \"beneath the town\" and \"some of the ground\" awkwardly, and opens with the odd phrasing \"some of the ground rose beneath the town.\""
+    },
+    "P003": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "The rock contained a mineral called anhydrite, which can turn into gypsum when it comes into contact with water.",
+        "Y": "Beneath Staufen, that change helped the rock swell, pushing parts of the town’s surface upward.",
+        "Z": "Beneath Staufen, that transformation helped cause the rock to swell."
+      },
+      "why": "Y opens with a real documentary hook and paces the explanation with a natural break, while X reads most conversationally by smoothing out repeated terms and saying 'helped make the rock swell.' Z trails both because it mirrors the source's choppy sentence-by-sentence cadence and stiffens the phrasing into textbook copy like 'that transformation helped cause the rock to swell.'"
+    },
+    "P005": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "across the country",
+          "Because the surge is tied to what viewers do during the break"
+        ],
+        "Y": [
+          "because that increase is tied to what viewers do during the break"
+        ],
+        "Z": [
+          "has a way of synchronizing",
+          "all within a short window",
+          "So before the match even begins"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "drops 'many' from 'many household routines'",
+          "weakens the uncertainty of 'can make' to 'has a way of'"
+        ]
+      },
+      "worst_line": {
+        "X": "Because the surge is tied to what viewers do during the break, the grid operator plans for the possibility before the match.",
+        "Y": "The grid operator plans for this possibility before the match, because that increase is tied to what viewers do during the break.",
+        "Z": "A live football broadcast has a way of synchronizing everyday household routines."
+      },
+      "why": "X sounds most effortless aloud and ends cleanly on the grid operator preparing before the match, while Z reads like generated prose with phrasing like 'has a way of synchronizing' and a clunky appositive clause."
+    },
+    "P011": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "within a few moments of one another"
+        ],
+        "Y": [
+          "That can cause a sudden rise in demand for electricity across Britain.",
+          "because what viewers do during the break can affect how much power is needed"
+        ],
+        "Z": [
+          "within moments of one another"
+        ]
+      },
+      "lost": {
+        "X": [
+          "The word 'kettles' is misspelled as 'kettins'.",
+          "Drops the explicit link that the demand increase is associated with viewers' actions during the break (only implies it conditionally)."
+        ],
+        "Y": [
+          "The word 'kettles' is truncated to 'kett'.",
+          "Replaces the source's careful association ('is associated with') with causation ('cause' and 'because')."
+        ],
+        "Z": [
+          "Drops 'a large number of' viewers, substituting 'if enough people'."
+        ]
+      },
+      "worst_line": {
+        "X": "If enough viewers switch on their electric kettins within a few moments of one another, Britain’s electricity demand can rise suddenly.",
+        "Y": "At half-time, lots of viewers may switch on their electric kett within minutes of one another.",
+        "Z": "A live broadcast can bring everyday routines into sync, and if enough people switch on their electric kettles during the break, electricity demand can rise suddenly."
+      },
+      "why": "Script Z reads smoothly with a natural documentary cadence, clean contractions, and no typos, making it easy to follow in a single listen. Script Y sounds stiffer and more padded, turns the source's association into causation, and breaks the spoken read by truncating 'kettles' to 'kett'."
+    },
+    "P012": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "has a way of synchronizing (replaces the source's \"can\" with a habitual claim)"
+        ],
+        "Y": [],
+        "Z": [
+          "across the country"
+        ]
+      },
+      "lost": {
+        "X": [
+          "drops the \"can\" uncertainty and \"many\" from the opening claim"
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "A live football broadcast has a way of synchronizing everyday household routines.",
+        "Y": "The grid operator plans for this possibility before the match, because that increase is tied to what viewers do during the break.",
+        "Z": "Because the surge is tied to what viewers do during the break, the grid operator plans for the possibility before the match."
+      },
+      "why": "Z uses plain, conversational phrasing that lands on the grid operator planning ahead, while X sounds more like polished copy with stiffer wording like \"has a way of synchronizing\" and \"one linked to\" that also softens the opening uncertainty."
+    },
+    "P009": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "A live football broadcast can bring many household routines together at the same time.",
+        "Y": "Since that increase is tied to what viewers do during the break, the grid operator plans for the possibility before the match even begins.",
+        "Z": "For Britain's electricity system, that can mean a sudden jump in demand, tied to what viewers do during the break."
+      },
+      "why": "X folds the break-time actions directly into the demand sentence and lands cleanly on \"before the match even starts,\" making it easy to follow in a single pass. Y ends with a long, front-loaded \"Since that increase is tied to...\" sentence that sounds stitched together from a fact checklist rather than spoken aloud."
+    },
+    "P010": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [
+          "Since that increase is tied to what viewers do during the break"
+        ],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "For Britain's electricity system, that can mean a sudden jump in demand, tied to what viewers do during the break.",
+        "Y": "Since that increase is tied to what viewers do during the break, the grid operator plans for the possibility before the match even begins.",
+        "Z": "A live football broadcast can bring many household routines together at the same time."
+      },
+      "why": "Z folds the break's actions smoothly into the demand line and ends with a cleaner cadence, while X sounds slightly more natural in its opening line; Y lags behind because it switches awkwardly from 'jump' to 'that increase' and packs an overstated causal clause into a stiff closing sentence."
+    },
+    "P016": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [
+          "The brick walls enclose the gardens"
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "The thickness varies from wall to wall.",
+        "Y": "In some English gardens, the brick walls that enclose them curve one way, then the other.",
+        "Z": "The thickness varies from wall to wall, but the curves give some enough stability to stand without buttresses, even when they’re only one brick thick."
+      },
+      "why": "Z flows naturally from a clear visual opening to a strong final image, whereas Y stumbles immediately on the stiff, rewritten-sounding phrasing 'the brick walls that enclose them.'"
+    },
+    "P014": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [
+          "within a few minutes of one another",
+          "can cause a sudden jump in electricity demand"
+        ],
+        "Z": [
+          "within a few minutes",
+          "Many of them switch on their electric kettles."
+        ]
+      },
+      "lost": {
+        "X": [
+          "Changed 'sudden increase' to 'sharply up', slightly losing the emphasis on suddenness"
+        ],
+        "Y": [
+          "Changed the hedged 'is associated with viewers' actions' to causal 'can cause'"
+        ],
+        "Z": [
+          "Dropped 'broadcast' (says 'live football match' instead of 'live football broadcast')",
+          "Dropped 'sudden' from the increase in demand",
+          "Softened or lost the hedging on 'may switch on their electric kettles' and shifted 'many' to 'may all do the same thing'"
+        ]
+      },
+      "worst_line": {
+        "X": "That can send electricity demand sharply up.",
+        "Y": "When half-time comes, many viewers may switch on their electric kettles within a few minutes of one another.",
+        "Z": "When a live football match reaches half-time, viewers watching in separate homes may all do the same thing within a few minutes."
+      },
+      "why": "Y reads aloud most smoothly with a clear, escalating rhythm and a crisp ending, even though it slightly oversteps by turning an association into causation and specifying 'a few minutes.' Z opens with an awkward, overlong sentence and loses both the broadcast framing and some of the source text's careful hedging."
+    },
+    "P015": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "The story began underground, where geothermal drilling opened a path for groundwater to reach rock containing a mineral called anhydrite.",
+        "Y": "In Staufen, Germany, geothermal drilling opened a path for groundwater to reach rock beneath the town that contained a mineral called anhydrite.",
+        "Z": "In Staufen, Germany, that change helped the rock swell and push the ground up."
+      },
+      "why": "Z opens with a clear, intriguing hook and uses natural spoken phrasing like 'push the ground up' with a clean ending. X relies on a generic 'The story began underground' transition, awkwardly phrases the ground rising 'beneath the town,' and repeats phrasing before landing abruptly."
+    },
+    "P013": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "the geometry quietly carries the load"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "dropped the hedge 'help' in 'help the wall resist sideways movement' by changing it to 'By bracing the masonry against sideways movement'"
+        ]
+      },
+      "worst_line": {
+        "X": "That gives some of them enough stability to stand without buttresses, even though they're only one brick thick, though the thickness varies from wall to wall.",
+        "Y": "Those curves do more than catch the eye.",
+        "Z": "Thickness varies from wall to wall, yet the geometry quietly carries the load."
+      },
+      "why": "Y reads smoothly on one hearing while preserving every fact and hedge, whereas X sticks too closely to the source and tangles its ending in a double 'though,' and Z slips into generated-sounding documentary prose with an overstated final line about geometry 'quietly' carrying the load."
+    },
+    "P018": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "yet the geometry quietly carries the load"
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Thickness varies from wall to wall, yet the geometry quietly carries the load.",
+        "Y": "Those curves do more than catch the eye.",
+        "Z": "That gives some of them enough stability to stand without buttresses, even though they're only one brick thick, though the thickness varies from wall to wall."
+      },
+      "why": "Y is easiest to follow aloud on a single hearing with clean spoken pacing, whereas Z barely rewrites the source and tangles its ending with a double 'though'; for human feel, Z avoids the generated-sounding documentary cliches that weigh down X."
+    },
+    "P017": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "Those curves aren't just decorative."
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Not every wall is built the same—thickness varies from one to the next—but the curve does the quiet structural work.",
+        "Y": "That added stability allows some examples to stand without buttresses, even when they’re only one brick thick—though the thickness varies from wall to wall.",
+        "Z": "Not every wall is built the same, though: the thickness varies from wall to wall."
+      },
+      "why": "Z turns the facts into clean, natural speech with a strong opening and steady pacing, while Y feels like a dense written summary that trails off on an em-dash caveat and X adds telltale generated flourishes like 'aren't just decorative' and 'quiet structural work.'"
+    },
+    "P020": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [
+          "that the brick walls enclose the gardens"
+        ],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "The thickness varies from wall to wall.",
+        "Y": "In some English gardens, the brick walls that enclose them curve first one way, then the other.",
+        "Z": "The thickness varies from wall to wall, but the curves give some enough stability to stand without buttresses, even when they’re only one brick thick."
+      },
+      "why": "Z actually sounds written for the ear, tucking the thickness caveat before the payoff so the piece lands on \"only one brick thick,\" whereas Y traps listeners in awkward, repetitive syntax right from the opening sentence."
+    },
+    "P019": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Underneath Staufen, that transformation helped make the rock swell.",
+        "Y": "Beneath Staufen, that change helped cause the underground rock to swell.",
+        "Z": "Beneath Staufen, that transformation contributed to swelling in the rock below the town."
+      },
+      "why": "Script X opens more naturally for the ear, clarifies that anhydrite is a mineral, and avoids the word echoes that weigh down Y and Z, giving it the smoothest spoken flow. Y trails on listening because of its repeated 'to swell / swelled' beat and flat ending, while Z drops to last on sounding human because its middle sentence redundantly pairs 'Beneath Staufen' with 'below the town' around stiff source phrasing."
+    },
+    "P021": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [
+          "within minutes of one another",
+          "That can cause a sudden rise",
+          "because what viewers do during the break can affect how much power is needed"
+        ],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [
+          "\"electric kettles\" is truncated to \"electric kett\""
+        ],
+        "Z": [
+          "\"electric kettles\" is garbled as \"electric kettins\"",
+          "the general link between a live broadcast and household routines (narrowed to \"the break\" putting households on \"the same schedule\")"
+        ]
+      },
+      "worst_line": {
+        "X": "A live broadcast can bring everyday routines into sync, and if enough people switch on their electric kettles during the break, electricity demand can rise suddenly.",
+        "Y": "At half-time, lots of viewers may switch on their electric kett within minutes of one another.",
+        "Z": "If enough viewers switch on their electric kettins within a few moments of one another, Britain’s electricity demand can rise suddenly."
+      },
+      "why": "X flows cleanly with documentary rhythm and a crisp ending, whereas Y is padded, contains the typo \"kett\", and shifts the source's association language into causation."
+    },
+    "P022": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "That the walls enclose the gardens (saying only 'In some English gardens, the brick walls' leaves their role as perimeter walls unclear)."
+        ]
+      },
+      "worst_line": {
+        "X": "The thickness varies from wall to wall, but the curves give some enough stability to stand without buttresses, even when they’re only one brick thick.",
+        "Y": "In some English gardens, the brick walls that enclose them curve one way, then the other.",
+        "Z": "The thickness varies from wall to wall."
+      },
+      "why": "X translates the source into natural spoken phrasing and ends on the strongest visual payoff ('only one brick thick'), while Z stays closest to the source's sentence structure, drops that the walls enclose the gardens, and trails off on the flat caveat about varying thickness."
+    },
+    "P023": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "Those curves aren't just decorative."
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Not every wall is built the same, though: the thickness varies from wall to wall.",
+        "Y": "That added stability allows some examples to stand without buttresses, even when they’re only one brick thick—though the thickness varies from wall to wall.",
+        "Z": "Not every wall is built the same—thickness varies from one to the next—but the curve does the quiet structural work."
+      },
+      "why": "X sounds like a real narrator speaking clearly at a natural pace while staying faithful to the source; Y compresses the facts into a stiff, rushed summary, and Z relies on generated-sounding documentary phrasing and an unsupported claim that the curves are decorative."
+    },
+    "P024": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Beneath Staufen, that transformation helped cause the rock to swell.",
+        "Y": "It began with geothermal drilling, which opened a path for groundwater to reach rock containing a mineral called anhydrite.",
+        "Z": "The rock contained a mineral called anhydrite, which can turn into gypsum when it comes into contact with water."
+      },
+      "why": "Y hooks the listener right away with the consequence and Z sounds most natural and effortless to hear once, while X stays stiffly tied to the source sentence-by-sentence with clunkier wording like 'that transformation helped cause.'"
+    }
+  }
+}

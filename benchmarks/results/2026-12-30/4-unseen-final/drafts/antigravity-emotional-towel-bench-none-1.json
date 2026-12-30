@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "emotional-towel-bench",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 6.8,
+  "tokens": {
+    "input_tokens": 13706,
+    "output_tokens": 551,
+    "thinking_tokens": 310,
+    "cache_read_tokens": 0,
+    "total_tokens": 14257
+  },
+  "output": "<script>\nThe Tuesday Morning Swimmers started at Calder Street baths in 1976.\n\nLen Okafor turned up in the second week, and he came every Tuesday after that until last autumn. He never once got in the water.\n\nHe couldn't swim. His wife, Beryl, could, so he drove her down. While she was in the pool, Len sat on the bench by the shallow end and looked after everyone's towels and glasses.\n\nHe knew whose towel was whose. If you got out at the wrong end of the pool, he'd walk round with it.\n\nBeryl died in 2009. The next Tuesday, Len was there. And he kept coming.\n\nPeople offered to teach him to swim, more than once. He always said somebody had to mind the towels.\n\nLen died in October, aged eighty-eight.\n\nNobody sits on the bench on Tuesdays now. Nobody decided that. We just put our towels on it.\n</script>\n\nAt a steady, unhurried pace—leaving room for the photos to breathe—this runs around 85–90 seconds."
+}

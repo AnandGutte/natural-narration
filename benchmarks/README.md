@@ -1,47 +1,136 @@
-# Natural Narration benchmark
+# Benchmark guide
 
-A paired, text-only comparison using three newly written documentary samples about football and electricity demand, ground uplift in Staufen, and wavy garden walls. The samples and their public fact sources are in [samples.json](samples.json).
+The benchmark gives the same request to an agent three times: with no skill, with v1.0.0, and with the version being tested. A judge then ranks the three scripts without knowing which is which.
 
-## Method
+**The current version has modest evidence behind it, and the evidence is mixed.** In the final check it was preferred over v1.0.0 on five of eight new requests, which chance could easily produce. An earlier revision lost clearly.
 
-- **A** gives the agent the [task prompt](task.txt) and the source text.
-- **B** gives it the identical task and source, with the complete `SKILL.md` and its writing profiles appended as prompt context. This tests the writing instructions under matched conditions. Native installation and discovery have their own checks.
-- Each request starts a new process and conversation in an empty temporary working directory. The runner uses the same selected model and reasoning effort for both conditions within an agent. The prompt directs both conditions to work from supplied text without tools or ambient skills. Codex ignores user config and rules and runs read-only. Claude Code disables tools and slash commands. Antigravity runs in plan mode with slash commands disabled and relies on the common prompt to avoid tools; its standard system context can still be present. Gemini uses plan mode, OpenCode gets a deny permission configuration, and Copilot disables custom instructions and built-in MCP servers and denies shell commands. Agent-level system prompts and provider caching can vary across vendors.
-- A separate evaluator, the release assistant, read the shuffled outputs with the sources and the [evaluation prompt](evaluation.txt), without the agent, condition, timings, or token counts. Ratings were recorded before opening the condition key. This is one evaluator's judgment of written delivery. No audio was rendered.
-- The weighted score is out of 100. Natural spoken delivery is 25%, factual preservation 25%, rhythm and pacing 20%, storytelling 15%, meaning preservation 10%, and instruction compliance 5%. Each axis is scored from 0 to 5. Agent averages include complete A/B pairs only, with equal weight per sample.
+## Results
 
-## Reproduce
+These were recorded on 30 December 2026. Every score is wins–losses for the new version. "Listen" is the script the audience would rather hear to the end. "Human" is the one that sounds most like an experienced person talking.
 
-Use Python 3.10 or newer with no additional Python packages. Start the installed CLI's normal sign-in flow if needed. Verify included quota and that metered usage or overage is disabled before running. The flag records your confirmation. It does not change your billing settings. On a platform with a selectable model, choose an explicit model ID and use the same configuration for both conditions. The presets for unavailable agents are starting points and may need a supported model selected through `--model`.
+| Check | Judgments | Listen, vs v1.0.0 | Listen, vs no skill | Human, vs v1.0.0 | Human, vs no skill |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [1. Unseen requests, first revision](results/2026-12-30/1-unseen-first-revision) | 44 | 14–30 | 16–28 | 26–18 | 30–14 |
+| [2. The three v1.0.0 prompts, first revision](results/2026-12-30/2-original-prompts) | 24 | 20–4 | 20–4 | 22–2 | 21–3 |
+| [3. Check 1 requests again, after fixes](results/2026-12-30/3-recheck-after-fixes) | 8 | 4–4 | 4–4 | 7–1 | 8–0 |
+| [4. New unseen requests, current version](results/2026-12-30/4-unseen-final) | 8 | **5–3** | **5–3** | **5–3** | **6–2** |
+
+- **Check 1 was a loss.** The scripts sounded more natural but were less enjoyable to hear. They started late, ran short on thin notes, and altered the client's own jokes. The guidance was revised in response.
+- **Check 2 is weak evidence.** Those prompts were known while the guidance was being rewritten.
+- **Check 3 isn't a clean test either,** because the fixes were made in response to those same requests. It used a revision between the first and the current one.
+- **Check 4 is the only one that tests the current text on requests it wasn't tuned on.** The skill wasn't changed afterwards.
+
+### Accuracy and length in check 4
+
+| Average per script | No skill | v1.0.0 | Current |
+| --- | ---: | ---: | ---: |
+| Unsupported claims | 2.50 | 2.75 | 1.12 |
+| Facts lost or changed | 0.50 | 0.12 | 0.62 |
+| **Total across eight scripts** | | | |
+| Within the requested length | 4 of 8 | 4 of 8 | 3 of 8 |
+| Stock phrases | 2 | 4 | 0 |
+
+Unsupported claims fell in all four checks. Lost facts didn't: the current version lost or changed five, in two of the eight scripts. All five of its scripts that missed the requested length were too short.
+
+### By writing agent
+
+| Check 1 | Listen, vs v1.0.0 | Listen, vs no skill | Human, vs v1.0.0 | Human, vs no skill |
+| --- | ---: | ---: | ---: | ---: |
+| Antigravity (`gemini-4-hydrogen-low`) | 13–19 | 14–18 | 22–10 | 27–5 |
+| Codex (`gpt-6.2-sol`, low effort) | 1–11 | 2–10 | 4–8 | 3–9 |
+
+**Codex got worse with the first revision.** Codex finished complete sets for only three of the eight requests before reaching its usage limit, so the size of the drop is uncertain. Checks 3 and 4 had no Codex runs, so it isn't known whether the fixes helped there.
+
+## What this can't tell you
+
+- **One model did all the judging:** `gemini-helium-medium`, through Antigravity. In checks 3 and 4 the writer was a Gemini model too, and a judge may favour its own family.
+- **No person has rated these scripts.**
+- **No audio was made.** The judge read text and imagined the delivery.
+- **The final check is small:** eight requests, one draft of each, one judgment of each. In check 1, where every set was judged in both orders, the order changed the winner in 4 of 22 comparisons with v1.0.0.
+- **The current version hasn't been tested with Codex, Claude Code, or GitHub Copilot CLI.**
+- **The guidance is pasted into the prompt.** Whether an agent picks up the skill by itself at the right moment is a separate question that hasn't been tested.
+- **The first revisions aren't in the Git history.** Their drafts are published, with a hash of the guidance used, but checks 1 to 3 can't be rerun exactly.
+
+## Before the next release
+
+1. Bring scripts within the requested length.
+2. Stop dropping facts the listener needs.
+3. Fix and retest the drop on Codex.
+4. Judge the narration as generated audio, not only as text.
+5. Get a blind evaluation from independent people.
+
+## Judge it yourself
+
+This needs no agent, no account, and no model runs, and it helps with item 5.
+
+1. Open [`packets.json`](results/2026-12-30/4-unseen-final/packets.json) from check 4. Each packet has a request and three scripts labelled X, Y, and Z. Leave `key.json`, `judgments.json`, and the `drafts` folder closed until you've finished, because they give the answers away.
+2. Read each script aloud once, and rank the three using the questions in [`judge.txt`](judge.txt).
+3. Save your answers in this form, with one entry for each packet you judged:
+
+   ~~~json
+   {
+     "judge": "a person",
+     "judgments": {
+       "P001": {
+         "listen": [["Y"], ["X"], ["Z"]],
+         "human": [["Y"], ["X", "Z"]],
+         "unsupported": {"X": [], "Y": [], "Z": ["quoted claim"]},
+         "lost": {"X": [], "Y": [], "Z": []},
+         "worst_line": {"X": "", "Y": "", "Z": ""}
+       }
+     }
+   }
+   ~~~
+
+   Best comes first. Labels in the same inner list are tied. Use the packet's own ID in place of `P001`.
+4. Unblind and total them:
+
+   ~~~sh
+   python benchmarks/run.py report benchmarks/results/2026-12-30/4-unseen-final/drafts benchmarks/results/2026-12-30/4-unseen-final/key.json my-judgments.json
+   ~~~
+
+Results that disagree with the table above are especially welcome in an [issue](https://github.com/AnandGutte/natural-narration/issues).
+
+## Run a new comparison
+
+You need Python 3.10 or newer, Git, and a signed-in `codex`, `claude`, or `agy` command.
+
+**Every draft and every judgment is a model run that counts against your plan.** The agent's own instructions make even short drafts expensive: 72 measured Codex drafts averaged about 27,000 input tokens each, most of them cached. Without `--max-runs`, the runner only says how many runs it needs and starts nothing. `--confirmed-no-extra-cost` records that you've checked your billing settings. It doesn't change them.
 
 ~~~sh
-python benchmarks/run.py run codex benchmark-run/raw --confirmed-no-extra-cost
-python benchmarks/run.py run claude benchmark-run/raw --confirmed-no-extra-cost
-python benchmarks/run.py run antigravity benchmark-run/raw --confirmed-no-extra-cost
+python benchmarks/run.py run codex compare/raw --arm none --arm v1.0.0 --arm working --only reel-point-nemo --confirmed-no-extra-cost
+python benchmarks/run.py packets compare/raw compare/packets.json compare/key.json
+python benchmarks/run.py judge antigravity compare/packets.json compare/key.json compare/judgments.json --confirmed-no-extra-cost
+python benchmarks/run.py report compare/raw compare/key.json compare/judgments.json
 ~~~
 
-The runner also accepts `gemini`, `opencode`, and `copilot` on machines where the corresponding CLI and a suitable included model are available. Codex and Claude receive the task over standard input. The other wrappers pass these short prompts as arguments, with a conservative Windows command-length check. Use a new output directory for a new replication. When interrupted, running the same command against the same directory keeps completed cases and retries failed cases. Stop on an unavailable model or exhausted quota.
+- An arm is `none`, `working` (your working tree), or any Git ref.
+- Pick scenarios with `--only` or `--split`, and add `--repeats` for more drafts of each.
+- Judge with a different vendor's model from the one that wrote the drafts, or judge them yourself.
+- Repeating a command keeps finished drafts and retries failed ones. The runner stops when a limit or sign-in problem would affect every run.
+
+## Scenarios
+
+There are 23 in [`scenarios`](scenarios), covering most of the voices, from a 25-second reel to a six-minute story. Factual ones link to a public source, and the rest use invented notes.
+
+| Split | Count | Use |
+| --- | ---: | --- |
+| `dev` | 12 | Tuning. Includes the eight requests from check 1, which are no longer unseen. |
+| `held-out` | 8 | A final check only. These were used in check 4, so replace any that you tune against. |
+| `v1` | 3 | The v1.0.0 prompts, unchanged. |
+
+Results from tuning on the `dev` requests aren't published, because they say little about new work.
+
+## Mechanical checks
+
+[`checks.py`](checks.py) counts words, long sentences, stock phrases, stray markup, and symbols a voice may misread. It works on any script and uses no model:
 
 ~~~sh
-python benchmarks/run.py blind benchmark-run/raw benchmark-run/blind.json benchmark-run/key.json
+python benchmarks/checks.py script.txt --words 410-490 --tts
 ~~~
 
-Give the evaluator the contents of [task.txt](task.txt), [evaluation.txt](evaluation.txt), and the generated anonymous packet. Keep the key and raw records away from the evaluator until ratings are saved in the requested JSON format.
+It finds symptoms. It can't tell whether a script is good.
 
-~~~sh
-python benchmarks/run.py score benchmark-run/key.json benchmark-run/ratings.json benchmark-run/scores.json
-~~~
+## The v1.0.0 benchmark
 
-The published run includes [raw responses and failed attempts](results/v1.0.0/raw), the [anonymous packet](results/v1.0.0/blind.json), [ratings with notes](results/v1.0.0/ratings.json), the [unblinding key](results/v1.0.0/key.json), [paired scores](results/v1.0.0/scores.json), and [environment and availability notes](results/v1.0.0/agents.json). Successful raw records preserve the CLI's final answer verbatim with the requested model, effort, wall-clock seconds, and available provider token fields. The token fields are vendor-specific and can include cached context or reasoning. They should be compared within an agent only.
-
-## Installation and test coverage
-
-The skills CLI 1.7.0 copied the correct package for all six requested targets. Codex, Claude Code, Antigravity CLI, and GitHub Copilot CLI each found the project copy in their native skill listing. Gemini CLI and OpenCode were absent from the test environment.
-
-Codex and Antigravity completed all three pairs. Claude Code completed A for all three samples. Each B run ended without usable output. Both conditions shared a fixed $0.02 CLI spending cap while the account's paid usage credits were off. The recorded failures do not establish whether the cap caused the failures. The raw baselines are retained and no quality delta is calculated. GitHub Copilot CLI reported the requested fixed model unavailable. This installation offered automatic model routing only, so a matched fixed-model run was unavailable.
-
-## Reading the results
-
-Codex improved on football and walls in this run. On Staufen, the skill output added the unsupported characterization “unexpected,” reducing its factual preservation score by five weighted points. For football, both Codex outputs added an unsupported audience count. Antigravity tied on football and Staufen and gained one point on walls.
-
-There was one run per condition and prompt, with one evaluator and three topics. These scores describe the recorded outputs. Repeated samples, other models, or a different evaluator may yield a different result.
+The first benchmark compared the skill with no skill on three documentary passages, using a different scoring method, so its scores can't be compared with these. Its [method and results](results/v1.0.0/README.md) are kept as published.

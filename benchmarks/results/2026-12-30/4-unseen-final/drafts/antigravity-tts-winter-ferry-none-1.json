@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "tts-winter-ferry",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 7.5,
+  "tokens": {
+    "input_tokens": 13741,
+    "output_tokens": 1039,
+    "thinking_tokens": 685,
+    "cache_read_tokens": 0,
+    "total_tokens": 14780
+  },
+  "output": "<script>\nWelcome to Skerrow Ferries. Here is our winter timetable, starting Monday the fourth of January, twenty twenty-seven.\n\nOur first sailing is at six forty-five a.m., not six fifteen, and the last sailing back is at nine thirty p.m. Please note there will be no sailings from the second to the fourth of February, while the M V Eefa is in dry dock for her annual survey.\n\nA single ticket for a car and driver is thirty-eight pounds fifty. Foot passengers are nine pounds twenty, and under-fives travel free. Check-in closes twenty minutes before departure for cars, and ten minutes before for foot passengers.\n\nIf the wind is over forty-five knots, we may have to cancel. We will text you by five a.m. if you gave us a mobile number. Dogs are welcome on the lower deck, on a lead.\n\nYou can book at skerrowferries dot example slash winter, or press two to speak to Keeva or Rory, Monday to Friday, nine a.m. to five p.m.\n</script>\n\nNotes:\n- **Phonetic spellings**: I wrote *Aoife*, *Caoimhe*, and *Ruaridh* as *Eefa*, *Keeva*, and *Rory* so a standard plain-text TTS voice pronounces them naturally.\n- **URL & numbers**: Spelled out `dot`, `slash`, times, currency, and `M V` with spaces so the voice reads them cleanly rather than as abbreviations or symbols.\n- **Length**: 157 words, which is roughly one minute at a standard phone-line speaking pace."
+}

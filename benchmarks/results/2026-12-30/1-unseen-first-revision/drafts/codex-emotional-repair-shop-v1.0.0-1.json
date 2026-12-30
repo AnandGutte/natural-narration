@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "emotional-repair-shop",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 48.5,
+  "tokens": {
+    "input_tokens": 26865,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 258,
+    "reasoning_output_tokens": 17
+  },
+  "output": "<script>\n“Hums on long wave.” That’s what Tomasz Wierzba wrote on a radio’s repair tag in 1983. He put the date on it, and the owner’s name.\n\nTomasz ran a radio repair shop on Dunmore Street for forty-one years. Whenever someone left a radio and never came back for it, he kept it. There were a hundred and twelve of them, each with a paper tag. A name, a date, and what was wrong.\n\nTomasz died in March. His daughter, Hania, is closing the shop. She’s been going through the tags and phoning people. So far, nineteen have come in.\n\nOne was a man in his seventies. It was his mother’s name on the tag from 1983. Hers was the one that hummed on long wave.\n\nHania’s father had fixed it. He’d fixed all of them.\n\nHania has kept one radio for herself. There’s no name on its tag.\n</script>\n\nAbout 75 seconds with an unhurried read. Confirm the family’s pronunciation of Tomasz Wierzba and Hania before recording."
+}

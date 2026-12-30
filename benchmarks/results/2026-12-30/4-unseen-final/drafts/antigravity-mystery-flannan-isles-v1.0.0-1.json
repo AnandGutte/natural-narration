@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "mystery-flannan-isles",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 7.3,
+  "tokens": {
+    "input_tokens": 14938,
+    "output_tokens": 1067,
+    "thinking_tokens": 584,
+    "cache_read_tokens": 0,
+    "total_tokens": 16005
+  },
+  "output": "<script>\nOn December 26th, 1900, the relief ship Hesperus arrived at the Flannan Isles lighthouse, off the coast of Scotland.\n\nNo flag was flying. And no one came down to meet the boat.\n\nRelief keeper Joseph Moore went up to the lighthouse first. What he found was eerie, not because of anything supernatural, but because everything looked almost normal. The gate was closed. The outside doors were closed. Inside, the clock had stopped, no fire was lit, and the beds were empty. Upstairs, the lamp was cleaned and ready to be lit.\n\nThree men had been stationed there: principal keeper James Ducat, second assistant Thomas Marshall, and Donald McArthur, an occasional keeper covering for someone on sick leave.\n\nTheir last entries were for December 15th, written on a slate to be copied into the log later. Around midnight that same night, a passing ship noticed the light wasn't burning—and reported it once it reached port.\n\nMoore checked their gear. Ducat's and Marshall's sea boots and wet-weather gear were gone. McArthur's coat was still hanging there, leading Moore to think he'd gone out in his shirt sleeves.\n\nOutside, the east landing was all in order. The west landing told a different story. A box of mooring ropes was gone. Ropes were strewn across the rocks, and iron railings were broken.\n\nThe official conclusion was stark and simple: the three men had gone out, likely to secure gear or check for damage, when a large, unexpected wave swept them into the sea.\n</script>\n\n**Pronunciation & Delivery Notes**\n- **Flannan**: *FLAN-un*\n- **Hesperus**: *HES-per-us*\n- **Ducat**: *DOO-kat* (or *DUCK-it* depending on local preference; worth confirming your preferred Scottish pronunciation)\n- **Pacing**: Roughly 265 words, which lands right around 2 minutes at a measured documentary pace (~130–135 words per minute) with natural pauses at paragraph breaks.\n- **Tone**: Measured and observant—let the quiet details (the stopped clock, the cleaned lamp, the missing boots) land without rushing or adding dramatic inflection."
+}

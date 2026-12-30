@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "mystery-roanoke",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 7.8,
+  "tokens": {
+    "input_tokens": 13779,
+    "output_tokens": 952,
+    "thinking_tokens": 501,
+    "cache_read_tokens": 0,
+    "total_tokens": 14731
+  },
+  "output": "<script>\nIn 1587, English colonists settled on Roanoke Island. With supplies running short, they sent their governor, John White, back to England for help. He meant to return by the spring of 1588.\n\nInstead, the Spanish Armada got in the way. Queen Elizabeth the First ordered English ships to stay and defend the country, stranding White’s relief effort. It wasn't until 1590 that he finally secured passage back—traveling with a group of privateers.\n\nOn August 18th, 1590, White landed on Roanoke. Nobody was there.\n\nBut the site wasn't a scene of sudden chaos. The houses hadn't been destroyed; they had been taken down. White’s own belongings were left behind, showing the toll of time and weather: books torn from their covers, maps spoiled by rain, and armor almost eaten through with rust.\n\nThen there were the carvings. On a tree, the letters \"CRO.\" On a palisade, the word \"CROATOAN.\" \n\nAnd here is the key piece of evidence: before White left, they had agreed on a signal. If the colonists left in distress, they would carve a cross. White found no cross.\n\nPutting the clues together, White concluded the colonists had gone to Croatoan Island. He was never able to confirm it.\n\nIn the centuries since, theories have tried to fill the gap. A hurricane—though White saw no storm damage. Hunger and disease. Or that the colonists simply moved in with local people. None of these theories has ever been proven.\n\nWhat we're left with isn't a supernatural mystery, just three stubborn facts: dismantled houses, a name carved in wood, and the cross that wasn't there.\n</script>\n\n**Notes:**\n- **Length:** ~270 words, which sits right around 1:50–2:00 at a measured documentary pace (135–150 words per minute) with room for pauses.\n- **Fact check:** Strictly follows your National Park Service bullet points with no added speculation."
+}

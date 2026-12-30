@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "cinematic-apollo-12",
+  "arm": "v1.0.0",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 17.9,
+  "tokens": {
+    "input_tokens": 14811,
+    "output_tokens": 1681,
+    "thinking_tokens": 1345,
+    "cache_read_tokens": 0,
+    "total_tokens": 16492
+  },
+  "output": "<script>\nNovember 14th, 1969. Pad A, Launch Complex 39, Kennedy Space Center.\n\nA Saturn V rises off the pad, carrying Apollo 12 toward the Moon. Everything looks routine—until thirty-six and a half seconds after lift-off.\n\nAt about six thousand feet, lightning strikes.\n\nFifteen seconds later, at fifty-two seconds into the flight, the rocket is struck again. Inside the spacecraft, an electrical disturbance ripples through the systems.\n\nThat's when flight controller John Aaron makes the call. He realises normal readings can be restored by putting the Signal Conditioning Electronics—the SCE—on its auxiliary setting. On AUX, the unit still works even when the voltage is low.\n\nIt works.\n\nThe readings return, the mission continues, and the crew of Apollo 12 goes on to the Moon—and comes home safely.\n</script>\n\n**Delivery & Pronunciation Notes**\n- **Profile:** Documentary (measured, observant, clean clauses, space after consequential facts).\n- **Pacing:** ~128 words; at a deliberate documentary pace with 1–2 second beats after *\"lightning strikes\"*, *\"struck again\"*, and *\"It works\"*, this lands right around 70 seconds.\n- **Pronunciation flags:**\n  - *Saturn V* — read as \"Saturn five\".\n  - *SCE* — read as the individual letters: \"S-C-E\".\n  - *AUX* — read as \"aux\" (short for auxiliary), matching standard NASA/mission-control usage."
+}

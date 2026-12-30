@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "reel-venus",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 6.4,
+  "tokens": {
+    "input_tokens": 14705,
+    "output_tokens": 787,
+    "thinking_tokens": 602,
+    "cache_read_tokens": 0,
+    "total_tokens": 15492
+  },
+  "output": "<script>\nOn Venus, a single spin takes longer than an entire year.\n\nWait—how?\n\nWell, Venus takes 243 Earth days to spin once on its axis. But it only takes 225 Earth days to orbit the Sun. So by the time it finishes one full rotation, its year is already over.\n\nAnd it gets weirder. Venus spins the opposite way from most planets—so on Venus, the Sun rises in the west.\n</script>\n\n**Profile:** Short-form video (mobile viewers)  \n**Estimated duration:** ~28–30 seconds (70 words at a brisk, natural pace)  \n**Delivery notes:** Hit the opening line cleanly, let \"Wait—how?\" land with a brief beat, and pause slightly before \"so on Venus, the Sun rises in the west\" to frame the final reveal."
+}

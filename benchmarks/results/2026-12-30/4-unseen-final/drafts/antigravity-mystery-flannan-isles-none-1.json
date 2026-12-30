@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "mystery-flannan-isles",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 6.6,
+  "tokens": {
+    "input_tokens": 13817,
+    "output_tokens": 813,
+    "thinking_tokens": 427,
+    "cache_read_tokens": 0,
+    "total_tokens": 14630
+  },
+  "output": "<script>\nIn December 1900, three men vanished from the Flannan Isles lighthouse off the coast of Scotland.\n\nThey were principal keeper James Ducat, second assistant Thomas Marshall, and Donald McArthur, an occasional keeper covering for a colleague on sick leave.\n\nThe last entries they left were for the fifteenth of December, written on a slate to be copied into the logbook later. Around midnight that same night, a passing ship noticed the lighthouse was dark. Once it reached port, the crew reported that the light hadn't been seen.\n\nOn the twenty-sixth of December, the relief ship Hesperus arrived at the island. There was no flag flying to greet them.\n\nRelief keeper Joseph Moore went up to the lighthouse first. What he found was an eerie stillness. The gate and outside doors were closed. Inside, the clock had stopped, no fire was lit, and the beds were empty. Yet the lamp itself was cleaned and ready to be lit.\n\nLooking closer, Moore noticed that Ducat's and Marshall's sea boots and wet-weather gear were gone. McArthur's coat, however, was still there—leading Moore to think he had gone out in his shirt sleeves.\n\nDown at the east landing, everything was in order. But the west landing told a different story. A box of mooring ropes had vanished, ropes were strewn across the rocks, and the iron railings were broken.\n\nThe official conclusion was grounded in the harsh reality of the North Atlantic: the men had likely gone out to secure gear or check for damage, and a massive, unexpected wave swept all three into the sea.\n</script>\n\nThis script runs about 265 words, which paces out to roughly 2 minutes at a steady, deliberate narration speed (~130–140 words per minute) with room for brief pauses."
+}
