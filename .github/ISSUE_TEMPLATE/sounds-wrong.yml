@@ -1,0 +1,32 @@
+name: A script that sounded wrong
+description: The most useful report. Show the narration that tripped you up.
+title: "Sounds wrong: "
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public, so leave out client work, private scripts, and anything about a real person that isn't already public.
+  - type: textarea
+    id: request
+    attributes:
+      label: What you asked for
+      description: Your request, with the notes or draft you supplied.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What it wrote
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What was wrong with it
+      description: Quote the line that stopped you. If you know how you'd say it, add that too.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Agent, model, and skill version
+      placeholder: Claude Code, Sonnet, 1.0.0

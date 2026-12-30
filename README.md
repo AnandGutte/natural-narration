@@ -1,75 +1,101 @@
-# Natural Narration — a voiceover script humanizer
+# Natural Narration
 
-Natural Narration is an Agent Skill for writing and humanizing voiceover scripts for YouTube, documentaries, video essays, and explainers. It helps Codex, Claude Code, Antigravity CLI, and GitHub Copilot CLI turn stiff copy into natural spoken narration, with a focus on rhythm, transitions, pronunciation, and preserving the facts.
+An Agent Skill for writing voiceover scripts that sound like a person telling you something. It writes from notes, rewrites stiff drafts, and prepares scripts for text-to-speech (TTS), for YouTube, documentaries, explainers, video essays, Shorts and Reels, and workplace narration.
 
-The writing workflow runs in your agent with no extra package or model to install. Optional local text-to-speech (TTS) uses a separately installed engine and an authorized voice reference.
+Most generated narration reads the notes back in order, with every fact at the same weight:
+
+> Pellbrook library opened in 1924. In 1931, a nine-year-old borrowed a book called Birds of the Shore. It was never returned. In 2019, it came back in the post with no name. Inside, the margins held eighty-eight years of bird sightings, all in one handwriting. The library waived the fine.
+
+The skill asks the agent to find the story first, then tell it:
+
+> In 2019 a parcel turned up at Pellbrook library with no name on it. Inside was one of the library's own books, Birds of the Shore, eighty-eight years overdue. A nine-year-old had taken it out in 1931, and once you opened it you could see why it had never come back. It had been in use the whole time. The margins were full of bird sightings, year after year of them, all in the same handwriting. The library waived the fine.
+
+Both passages are illustrations from the skill's own guide, not benchmark output. For unedited agent output, see the [benchmark drafts](benchmarks/results/2026-12-30/4-unseen-final/packets.json).
+
+## What it does
+
+- **Finds a way in, a point, and an ending,** so the script isn't a list of facts.
+- **Keeps to your facts.** It tells the agent not to invent weather, motives, crowds, or numbers, and to list anything that needs checking.
+- **Writes for one hearing,** with plain verbs, clear pronouns, and one new name or number at a time.
+- **Prepares text for a synthetic voice:** figures, dates, abbreviations, and hard names, with [notes on what different engines accept](skills/natural-narration/references/speech.md).
+- **Reviews its own draft** for stock phrasing, unsupported claims, overloaded sentences, and length.
+
+It's plain Markdown. There's no package, model, or account to add, and making audio is optional.
+
+## Voices
+
+There are [eleven](skills/natural-narration/references/profiles.md): YouTube documentary, educational explainer, cinematic, history and mystery, science and technology, short-form, commentary, professional documentary, emotional, faceless channel, and workplace. Each one tells the same true story, the 1628 sinking of the warship Vasa, so you can hear what changes. Here are two:
+
+> **Educational explainer:** Stand up in a canoe and you'll feel it straight away. Sitting down, your weight is low, so the boat tips a little and comes back. Standing, your weight is high, and a small tip wants to become a big one. The Vasa was built standing up.
+
+> **Conversational commentary:** I keep thinking about the vice admiral. He's just watched them stop the test, because the ship's about to go over, and what he's supposed to have said is, "If only His Majesty were at home." And I know exactly what that is. That's a man who's realised somebody has to write to the boss, and he's hoping it won't be him.
 
 ## Install
 
-From the project where you'll use the skill, run the following with Node.js 22.20 or later.
+With Node.js 22.20 or later, run this in the project where you'll use the skill:
 
 ~~~sh
 npx skills add AnandGutte/natural-narration --skill natural-narration
 ~~~
 
-Choose your agent when prompted, then start a new session in that project. Use `--global` to install for future projects, or `--agent` to select an agent directly.
+Choose your agent when prompted, then start a new session. Add `--global` to install it for every project, or `--agent claude-code --yes` to skip the questions. The skills CLI lists [other agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
 
-~~~sh
-npx skills add AnandGutte/natural-narration --skill natural-narration --agent claude-code --yes
-~~~
+To install by hand, copy the whole [`skills/natural-narration`](skills/natural-narration) folder into your agent's skill directory:
 
-Use the [skills CLI agent list](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) for other targets. For a manual install, copy the complete [`skills/natural-narration`](skills/natural-narration) directory into your agent's project skill directory.
-
-| Agent | Project skill directory | Explicit invocation |
+| Agent | Project skill directory | Call it by name |
 | --- | --- | --- |
 | Codex | `.agents/skills/` | `$natural-narration` |
 | Claude Code | `.claude/skills/` | `/natural-narration` |
 | Antigravity CLI | `.agents/skills/` | `/natural-narration` |
 
-## Write and edit voiceover scripts
+With v1.0.0, installation and discovery were checked in these three agents and in GitHub Copilot CLI.
 
-Ask for the skill by name and give the agent your audience, tone, and source text. For a YouTube voiceover, include the section you want to revise and flag names, numbers, and claims the script needs to preserve.
+## Use
 
-> Use Natural Narration to rewrite this documentary opening for curious adults. Keep the facts and level of certainty. Return the spoken copy first, with any pronunciation or delivery notes below it.
+Say what it's for, who's listening, and how long it should run, then paste your notes or draft.
 
-> Use Natural Narration to humanize this YouTube voiceover script. Keep the technical terms and define them where they first matter. Make the sentences easier to read aloud and leave the approved closing line intact.
+> Use Natural Narration to write a three-minute history voiceover from these notes. The audience is curious adults. Keep the facts and say what nobody knows.
 
-For audio work, ask for a short preview and use the [local generation guide](skills/natural-narration/references/generation.md) and [listening checklist](skills/natural-narration/references/listening.md). Compare different wording with the voice, model, speed, and seed fixed. Compare seeds using identical text. Use only authorized voice recordings and handle sensitive material according to your agent's data settings.
+> This script sounds robotic. Fix the lines that trip the ear, leave the rest alone, and keep the last line exactly as it is.
 
-## Narration script examples
+> Prepare this update for a text-to-speech voice that only takes plain text. About a minute.
 
-These are newly written text comparisons. The [full examples](skills/natural-narration/references/examples.md) include sources and explain the edits.
+You get the spoken words first, then short notes on anything to check or pronounce. The [examples](skills/natural-narration/references/examples.md) show rewrites in several genres, including one that goes too far.
 
-| Documentary topic | Before | After |
-| --- | --- | --- |
-| **Football and Britain's power grid** | During major televised football matches, simultaneous use of electric kettles at half-time can cause a spike in demand. Britain's grid operator prepares for that spike. | The football match breaks for half-time. You put the kettle on. When enough people do the same, electricity demand can jump. Britain's grid operator gets ready for that moment. |
-| **Why the ground rose in Staufen** | Geothermal drilling allowed groundwater to reach rock containing anhydrite beneath Staufen. The mineral's transformation into gypsum caused expansion and lifted the ground above it. | Geothermal drilling opened a path for groundwater into the rock beneath Staufen. The water reached a mineral in the rock called anhydrite. As it turned into gypsum, the rock expanded and pushed the ground up. |
-| **England's wavy brick walls** | The alternating curves of a crinkle-crankle garden wall provide enough rigidity for some examples to stand without buttresses, even when built just one brick thick. | Picture a crinkle-crankle garden wall. It bends one way, then the other. Those curves stiffen the wall. Some stand without buttresses, just one brick thick. |
+## How well does it work?
 
-## Cross-agent benchmark
+**Modestly, on the evidence so far.** In a blind comparison on eight new requests, written and judged by Gemini models:
 
-Three documentary topics, one run per condition, and blind grading of the written outputs. The scores are out of 100. “With skill” means the agent received the packaged writing guidance in its prompt. Installer and native discovery checks are listed separately from writing quality.
+| | New version | v1.0.0 | No skill |
+| --- | ---: | ---: | ---: |
+| Preferred by the listener, new version's wins–losses | | 5–3 | 5–3 |
+| Unsupported claims per script | 1.12 | 2.75 | 2.50 |
+| Facts lost or changed per script | 0.62 | 0.12 | 0.50 |
+| Scripts within the requested length | 3 of 8 | 4 of 8 | 4 of 8 |
 
-| Agent | Installation check | Paired samples | Alone | With skill | Change |
-| --- | --- | ---: | ---: | ---: | ---: |
-| Codex · GPT-5.6 Sol | Installed and discovered | 3 | 76.0 | 80.7 | +4.7 |
-| Claude Code · Sonnet 5.5 | Installed and discovered | 0 | — | — | Three baseline runs completed. Treatment runs failed. |
-| Antigravity CLI · Gemini 4 Hydrogen | Installed and discovered | 3 | 85.0 | 85.3 | +0.3 |
-| Gemini CLI | Installer target verified | 0 | — | — | CLI absent |
-| OpenCode | Installer target verified | 0 | — | — | CLI absent |
-| GitHub Copilot CLI | Installed and discovered | 0 | — | — | Fixed model unavailable |
+Eight requests are too few to prove a preference. An earlier revision lost the same comparison 14–30 against v1.0.0, and was revised because of it.
 
-Codex regressed by 5 points on Staufen after adding an unsupported characterization. Antigravity tied on two of the three samples. The small sample and one evaluator limit what the scores can establish. [Methods, raw outputs, and scores](benchmarks/README.md)
+Known limitations:
 
-## What's included
+- **Length:** scripts often run short. Ask for a word count, and check it.
+- **Missing facts:** compare the script with your notes before recording.
+- **Codex:** the earlier revision made Codex scripts worse than v1.0.0 did (1–11). The current version hasn't been tested there.
+- **Audio and people:** no audio has been evaluated, and no person has rated the scripts.
 
-- [Skill instructions](skills/natural-narration/SKILL.md) for drafting, previewing, and reviewing narration.
-- [Writing profiles](skills/natural-narration/references/profiles.md) for conversational, educational, storytelling, documentary, professional, short-form, and casual narration.
-- [Video handoff guidance](skills/natural-narration/references/integration.md) for approved scripts and audio.
-- [Changelog](CHANGELOG.md) for release notes.
+The [benchmark guide](benchmarks/README.md) has every draft, judgment, and limitation.
 
-## License and attribution
+## Contributing
 
-Copyright (c) 2026 Anand Gutte. Licensed under [CC BY 4.0](LICENSE). Adapted from [Natural Narration in Local Voice Studio v0.2.0](https://github.com/AnandGutte/local-voice-studio/tree/v0.2.0/skills/natural-narration) by Anand Gutte. The standalone edition generalizes synthesis instructions, makes the editing path independent of a TTS engine, and adds writing examples. See the [Agent Skills specification](https://agentskills.io/specification) for the package format.
+You can help without writing code. [Report a script that sounded wrong](https://github.com/AnandGutte/natural-narration/issues/new/choose), or [rank eight blinded sets](benchmarks/README.md#judge-it-yourself) as a listener. The [contributor guide](CONTRIBUTING.md) covers changes to the skill, and the [changelog](CHANGELOG.md) lists what's new.
 
-Browse the [skills.sh listing](https://skills.sh/anandgutte/natural-narration/natural-narration) or share feedback with a public or synthetic script in [GitHub Issues](https://github.com/AnandGutte/natural-narration/issues).
+## License
+
+Copyright (c) 2026 Anand Gutte. Licensed under [CC BY 4.0](LICENSE), which allows commercial use, changes, and redistribution. If you share the skill or an adapted version, the licence requires you to credit the author, link to the licence, and say what you changed.
+
+Adapted from the Natural Narration skill in Local Voice Studio v0.2.0, also by Anand Gutte. This edition stands alone, makes audio optional, and adds its own voices, structure, speech, and example guides.
+
+## Recommended attribution
+
+**Scripts and recordings you make with the skill need no credit.** If you'd like to mention it anyway, this is enough:
+
+> Script written with Natural Narration by Anand Gutte: https://github.com/AnandGutte/natural-narration
