@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "mystery-roanoke",
+  "arm": "v1.0.0",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 8.2,
+  "tokens": {
+    "input_tokens": 14932,
+    "output_tokens": 993,
+    "thinking_tokens": 466,
+    "cache_read_tokens": 0,
+    "total_tokens": 15925
+  },
+  "output": "<script>\nIn August 1590, John White stepped onto Roanoke Island expecting to find the colony he had left behind three years earlier. Instead, the settlement was empty.\n\nWhite wasn't an outsider. In 1587, he had been the colony's governor. When supplies ran dangerously low, the settlers sent him back to England for help. He planned to return by the spring of 1588.\n\nThen the Spanish Armada intervened. Queen Elizabeth the First ordered English ships to stay and defend the country, leaving White stranded. He couldn't secure passage back until 1590, and even then, only aboard a group of privateers.\n\nWhen he finally landed on the eighteenth of August, there was no sign of the colonists. What he found instead were clues.\n\nThe houses hadn't been burned or smashed. They had been taken down. His own belongings—books torn from their covers, maps ruined by rain, armor nearly eaten through with rust—sat abandoned.\n\nAnd carved into a tree were three letters: C-R-O. On a palisade post, a full word: Croatoan.\n\nBefore White left, the colonists had agreed on a signal. If they were forced to leave in distress, they would carve a cross beside the name of where they went.\n\nThere was no cross.\n\nTo White, the evidence pointed to an orderly departure. He concluded the colonists had relocated to Croatoan Island, though he was never able to confirm it.\n\nSince then, theories have ranged from a hurricane—though White noted no storm damage—to hunger, disease, or joining local communities. None have been proven.\n\nWhat remains isn't a supernatural mystery, just an unfinished record: a dismantled village, a single carved name, and a governor who arrived too late to ask what happened.\n</script>\n\n**Delivery & Script Notes:**\n- **Profile:** Documentary (curious adults) — measured, observant, evidence-first, with short turns after key facts.\n- **Estimated runtime:** ~2 minutes at a steady documentary pace (~275 words).\n- **Pronunciation flags:**\n  - *Roanoke* (`ROH-uh-nohk`)\n  - *Croatoan* (`kroh-uh-TOH-un`)\n  - *Palisade* (`PAL-ih-sayd`)\n- **Pacing:** Give a beat of silence after \"There was no cross.\" and before the final paragraph."
+}

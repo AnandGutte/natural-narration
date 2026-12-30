@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "thin-glass-plates",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 7.5,
+  "tokens": {
+    "input_tokens": 13567,
+    "output_tokens": 776,
+    "thinking_tokens": 258,
+    "cache_read_tokens": 0,
+    "total_tokens": 14343
+  },
+  "output": "<script>\nIn 1911, high in the attic of the Linfield library, someone came across a box. Inside were fourteen glass photographic plates.\n\nThere was no name on the box. No date. No note to explain who had taken them, or why they had been tucked away above the shelves.\n\nFor decades, those fourteen plates had waited in the dark. And even now, more than a century after they were found, their origins remain a mystery.\n\nTwo of the plates are cracked—fragile reminders of how easily history can fracture, and how much of it we only ever see in pieces. Yet the images they hold still endure.\n\nLook closely at one of them. A woman stands beside a canal, holding an umbrella. We don't know her name. We don't know what she was waiting for, or who stood behind the lens to capture that quiet moment. We don't know the day, the year, or even the season—only that she paused there long enough for light to fix her image onto glass.\n\nThat is the strange power of an unlabelled photograph. Without a caption, without a signature, the usual anchors of history fall away. There is no famous event to point to, no biography to recite. Instead, there is just the image itself: a canal, an umbrella, a woman standing still, and the silent work of an unknown photographer.\n\nSince 1988, these fourteen plates have been on display. For nearly four decades, visitors have stepped up to the glass, looking at a past that refuses to give away its secrets. They see the two cracked plates, and they see the woman by the water, and they are left with the same questions that greeted the discovery in 1911.\n\nWho took these photographs? When were they made? And how did a box of fourteen glass plates end up in the attic of the Linfield library?\n\nPerhaps we will never know. The plates offer no names and no dates. They offer only what survives: fourteen moments held in glass, waiting—just as they have since 1988—for someone to look, and to wonder.\n</script>\n\nThis script is approximately 345 words, which reads at about 2.5 to 3 minutes at a measured documentary pace (roughly 115–135 words per minute with natural pauses). All details are strictly limited to the five facts you provided, with no invented names, dates, or locations."
+}

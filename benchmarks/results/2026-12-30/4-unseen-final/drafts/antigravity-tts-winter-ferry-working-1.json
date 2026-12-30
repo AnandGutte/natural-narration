@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "tts-winter-ferry",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "3b4e6f2dac33b2f259b612ff800cdfbfdc70c9af6808f2cf897ba6d967b8e779",
+  "status": "ok",
+  "seconds": 8.7,
+  "tokens": {
+    "input_tokens": 19184,
+    "output_tokens": 1516,
+    "thinking_tokens": 1111,
+    "cache_read_tokens": 0,
+    "total_tokens": 20700
+  },
+  "output": "<script>\nHello, you've reached Skerrow Ferries. Our winter timetable starts on Monday the fourth of January, twenty twenty-seven, and the big change is the first sailing. It leaves at six forty-five in the morning, not six fifteen, and the last sailing back is at nine thirty at night.\n\nPlease note there will be no sailings from the second to the fourth of February, while the M-V EE-fa is in dry dock for her annual survey.\n\nA single crossing for a car and driver is thirty-eight pounds fifty. Foot passengers are nine pounds twenty, and children under five travel free. Check-in closes twenty minutes before departure for cars, and ten minutes before for foot passengers.\n\nIf winds are over forty-five knots, we may have to cancel. If you gave us a mobile number, we'll text you by five in the morning. Dogs are welcome on the lower deck, as long as they're on a lead.\n\nTo book, visit skerrow ferries dot example, slash winter, or press two to speak to KEE-va or ROO-ree, Monday to Friday, nine to five.\n</script>\n\n**Notes:**\n- **Voice:** Warm, clear, matter-of-fact customer service (\"At work\" style), 178 words (just over a minute at ~150 words per minute).\n- **Respelled names for plain-text TTS:**\n  - *MV Aoife* → `M-V EE-fa`\n  - *Caoimhe* → `KEE-va` (note: some speakers pronounce this `KWEE-va`; adjust if needed for your team)\n  - *Ruaridh* → `ROO-ree`\n- **TTS formatting:** All dates, times, prices, and the web address are written out as words so the engine doesn't misread symbols or abbreviations."
+}

@@ -1,0 +1,82 @@
+{
+  "P006": {
+    "writer": "antigravity",
+    "scenario": "tts-winter-ferry",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P004": {
+    "writer": "antigravity",
+    "scenario": "commentary-gym-letter",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P016": {
+    "writer": "antigravity",
+    "scenario": "explainer-lake-ice",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P012": {
+    "writer": "antigravity",
+    "scenario": "reel-mars-sunset",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P011": {
+    "writer": "antigravity",
+    "scenario": "emotional-towel-bench",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P001": {
+    "writer": "antigravity",
+    "scenario": "cinematic-gemini-eight",
+    "repeat": 1,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P007": {
+    "writer": "antigravity",
+    "scenario": "long-unofficial-postman",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P010": {
+    "writer": "antigravity",
+    "scenario": "mystery-flannan-isles",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "working",
+      "Z": "none"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "commentary-dishwasher",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "8ec3cd42daa1d362c175b7ce0379452ffec7293c98792b61e0fc7c6ec35f7f75",
+  "status": "ok",
+  "seconds": 12.2,
+  "tokens": {
+    "input_tokens": 17743,
+    "output_tokens": 1934,
+    "thinking_tokens": 1701,
+    "cache_read_tokens": 0,
+    "total_tokens": 19677
+  },
+  "output": "<script>\nI bought a basic dishwasher for four hundred and twenty-nine pounds, and it has a delay start button right there on the front. I can press it, it lights up, and then it tells me to download the app.\n\nThe button is physically on the machine. My old dishwasher was from two thousand and nine, it had a dial, and the dial just worked. Now, if I want to delay a wash, I have to make an account and hand over my date of birth and my location, supposedly to \"improve my experience.\"\n\nI don't know what a dishwasher does with my location, so I gave it a fake birthday. According to my kitchen, I'm now a hundred and four years old. And then it sent me a happy birthday notification.\n\nLook, I don't hate technology. I just already paid for the button.\n</script>\n\n**Notes:**\n- **Voice:** Conversational commentary (~165 words per minute).\n- **Length:** ~145 words, which lands right around 55–60 seconds at a natural commentary pace."
+}

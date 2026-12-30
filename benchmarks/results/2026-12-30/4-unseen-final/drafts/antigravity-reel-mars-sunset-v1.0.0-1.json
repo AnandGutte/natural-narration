@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "reel-mars-sunset",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 6.2,
+  "tokens": {
+    "input_tokens": 14722,
+    "output_tokens": 591,
+    "thinking_tokens": 408,
+    "cache_read_tokens": 0,
+    "total_tokens": 15313
+  },
+  "output": "<script>\nOn Earth, sunsets turn the sky red and orange. On Mars, it’s the exact opposite.\n\nDuring the day, the Martian sky mostly looks rusty red from all the dust in the air.\n\nBut at sunset, the sky around the sun actually turns blue. That fine dust is just the right size to let blue light through a little better than other colors.\n\nOh, and because Mars is further away, the sun looks about two-thirds the size it does from Earth.\n</script>\n\n**Delivery notes:**\n- **Profile:** Short-form video / Conversational.\n- **Pacing:** ~30 seconds at a natural, energetic pace (78 words).\n- **Beats:** Pause briefly after \"the exact opposite\" to let the hook land, and give \"Oh, and...\" a light, casual pivot before the final fact."
+}

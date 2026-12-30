@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "explainer-lake-ice",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 9.2,
+  "tokens": {
+    "input_tokens": 14699,
+    "output_tokens": 1123,
+    "thinking_tokens": 609,
+    "cache_read_tokens": 0,
+    "total_tokens": 15822
+  },
+  "output": "<script>\nIf you’ve ever seen a frozen lake in winter, you probably know it’s safe to walk on the ice only when it’s thick enough. But have you ever wondered why the ice is on top in the first place?\n\nNormally, when things get colder, they get denser. Their molecules pack closer together, so the coldest stuff sinks. If water followed that rule all the way down to freezing, lakes would freeze from the bottom up.\n\nAnd honestly, that would be terrible news for anything living in the water.\n\nSo why doesn’t that happen? Water is a rule-breaker.\n\nAs lake water cools down in the fall, it behaves like most other liquids—at first. Cold water at the surface sinks, and warmer water rises to take its place. That keeps going until the water reaches four degrees Celsius, or about thirty-nine degrees Fahrenheit.\n\nFour degrees Celsius is water’s maximum density. It’s as tightly packed as liquid water gets.\n\nBut here’s the twist. Cool water any further—from four degrees down to zero degrees Celsius—and it actually starts to expand. Instead of packing closer together, the water molecules begin arranging themselves into an open, crystal-like pattern, getting ready to turn into ice.\n\nThat open space makes the colder water less dense. So instead of sinking to the bottom, that near-freezing water stays right at the surface.\n\nWhen it finally hits zero degrees Celsius, it freezes into a sheet of ice on top. And because ice is also less dense than liquid water, it floats.\n\nEven better, that layer of ice acts like a blanket, insulating the water underneath from the freezing air above. Down at the bottom, the water stays at a steady four degrees Celsius—cold, sure, but liquid enough for fish and frogs to survive until spring.\n</script>\n\n**Delivery & Production Notes**\n- **Profile:** Educational (for 10–13-year-olds), with a warm, direct-address opening and clear, one-idea-at-a-time progression.\n- **Estimated Runtime:** ~2 minutes at a measured ~140 words per minute.\n- **Pronunciation / Units:** Both Celsius and Fahrenheit are included for accessibility; you can trim the Fahrenheit conversions if your channel uses metric only.\n- **Pacing:** Let the question in the opening paragraph and the \"rule-breaker\" line breathe before moving into the 4°C explanation."
+}

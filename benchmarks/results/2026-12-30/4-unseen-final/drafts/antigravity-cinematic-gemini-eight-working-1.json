@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "cinematic-gemini-eight",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "9a846da76a776be216533377d9d8f44e1ad120677727ce2be452bcaceccb07d0",
+  "status": "ok",
+  "seconds": 12.3,
+  "tokens": {
+    "input_tokens": 18778,
+    "output_tokens": 2042,
+    "thinking_tokens": 1706,
+    "cache_read_tokens": 0,
+    "total_tokens": 20820
+  },
+  "output": "<script>\nOn the sixteenth of March, 1966, Neil Armstrong and David Scott make the first docking ever in space. In orbit, they join Gemini 8 to an uncrewed target vehicle called Agena.\n\nTwenty-seven minutes later, the joined craft starts to yaw and tumble.\n\nArmstrong undocks, and it gets worse. Soon Gemini 8 is rolling close to once every second, possibly more.\n\nThey shut down the main manoeuvring thrusters and fire all sixteen re-entry thrusters to stop the roll. It works.\n\nAfterward, they find the cause: one thruster, number eight, had been firing continuously.\n\nUsing the re-entry thrusters early has cost them seventy-five percent of that fuel. Under the safety rules, the spacewalk is cancelled, and they have to land immediately.\n\nJust over ten and a half hours after launch, Gemini 8 splashes down in the western Pacific, about eight hundred kilometres west of Okinawa.\n\nThree hours later, the USS Mason picks them up.\n</script>\n\n**Notes:**\n- **Voice:** Cinematic storytelling / professional documentary (~120–130 words per minute, leaving room for picture and sound). The script is 159 words, which sits right around 75–80 seconds of spoken time plus pauses.\n- **Facts & limits:** All details come directly from your notes, with no added atmosphere or explanations. Command pilot (Armstrong) and pilot (Scott) roles were omitted to keep the opening light; if you want them named, they can be added to the first sentence."
+}

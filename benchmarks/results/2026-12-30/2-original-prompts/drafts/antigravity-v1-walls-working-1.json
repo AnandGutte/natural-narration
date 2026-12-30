@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "v1-walls",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "8ec3cd42daa1d362c175b7ce0379452ffec7293c98792b61e0fc7c6ec35f7f75",
+  "status": "ok",
+  "seconds": 7.8,
+  "tokens": {
+    "input_tokens": 17676,
+    "output_tokens": 1215,
+    "thinking_tokens": 1131,
+    "cache_read_tokens": 0,
+    "total_tokens": 18891
+  },
+  "output": "Around some English gardens, the brick walls don't run straight. They weave in alternating curves, a shape sometimes called a crinkle-crankle wall.\n\nThose curves help the wall resist sideways movement. That gives some of them enough stability to stand without buttresses, even though they're only one brick thick. Not every wall is built the same, though: the thickness varies from wall to wall."
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "emotional-repair-shop",
+  "arm": "none",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 7.8,
+  "tokens": {
+    "input_tokens": 13691,
+    "output_tokens": 605,
+    "thinking_tokens": 362,
+    "cache_read_tokens": 0,
+    "total_tokens": 14296
+  },
+  "output": "<script>\nFor forty-one years, Tomasz Wierzba repaired radios on Dunmore Street.\n\nWhen someone didn't come back for one, he didn't throw it out. He put it on a shelf with a paper tag tied to the handle: a name, a date, and what was wrong.\n\nBy the time he died in March, there were a hundred and twelve of them.\n\nHis daughter, Hania, is closing the shop. Before she locks the door for good, she has been working her way through the tags, phoning the numbers she can still find.\n\nSo far, nineteen people have come.\n\nOne of them was a man in his seventies. The tag on his radio was in his mother's name, from 1983. It read: \"Hums on long wave.\"\n\nTomasz had fixed it. He had fixed all of them.\n\nHania is taking one radio home for herself. Its tag has no name on it.\n</script>\n\nThis is about 153 words, which reads at roughly 75 seconds at a calm, unhurried pace with brief pauses between paragraphs."
+}

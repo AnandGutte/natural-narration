@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "commentary-dishwasher",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "8d8853ad221a4225e20290e2bc7033debbe463dc98624d1e6041b2c0065a7522",
+  "status": "ok",
+  "seconds": 10.2,
+  "tokens": {
+    "input_tokens": 18010,
+    "output_tokens": 1395,
+    "thinking_tokens": 1108,
+    "cache_read_tokens": 0,
+    "total_tokens": 19405
+  },
+  "output": "<script>\nI bought a basic dishwasher for four hundred and twenty-nine pounds, and the delay start button doesn't work unless I download an app.\n\nThe button is physically on the machine. I can press it, it lights up, and then it tells me to get the app. My old one was from two thousand and nine. It had a dial, and the dial worked.\n\nSo I download the app, and it wants an account, my date of birth, and my location, to \"improve my experience.\" I don't know what experience it's improving. It's a box that sprays hot water on plates.\n\nI gave it a fake birthday, obviously, so according to my dishwasher I am now a hundred and four years old. Which I forgot about, until it sent me a happy birthday notification.\n\nLook, I don't hate technology. I just already paid for the button.\n</script>\n\n**Notes:**\n- **Voice:** Conversational commentary (~165 words per minute).\n- **Length:** 145 words, which reads at roughly 53–58 seconds at a natural commentary pace.\n- **Kept as given:** All details, the £429 price, the 2009 dial comparison, the 104-year-old birthday notification, and your closing line."
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "commentary-dishwasher",
+  "arm": "v1.0.0",
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 12.5,
+  "tokens": {
+    "input_tokens": 26841,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 203,
+    "reasoning_output_tokens": 0
+  },
+  "output": "<script>\nMy dishwasher wished me a happy birthday. Apparently I’m 104.\n\nAll I wanted to do was wash the plates a bit later.\n\nI paid £429 for a basic dishwasher. It’s got a delay start button right there on the front. I can press it. It lights up. And then it tells me to download the app.\n\nSo I download the app. It wants me to make an account. It wants my date of birth. It wants my location, “to improve my experience.”\n\nI’m in the kitchen. How much more specific do you need me to be?\n\nMy old dishwasher was from 2009. It had a dial. I turned the dial, and the dial worked. We never exchanged birthdays.\n\nSo I gave the app a fake one, and that’s how I ended up getting a happy birthday notification from a dishwasher that thinks I’m 104.\n\nAnd look, I don’t hate technology. I just already paid for the button.\n</script>"
+}

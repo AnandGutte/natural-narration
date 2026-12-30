@@ -1,0 +1,274 @@
+{
+  "preference": {
+    "listen": {
+      "working vs v1.0.0": {
+        "all": {
+          "wins": 20,
+          "ties": 0,
+          "losses": 4
+        },
+        "writer: antigravity": {
+          "wins": 12,
+          "ties": 0,
+          "losses": 0
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 20,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: v1-staufen": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 2
+        },
+        "writer: codex": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: v1-walls": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: v1-football": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 2
+        }
+      },
+      "working vs none": {
+        "all": {
+          "wins": 20,
+          "ties": 0,
+          "losses": 4
+        },
+        "writer: antigravity": {
+          "wins": 10,
+          "ties": 0,
+          "losses": 2
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 20,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: v1-staufen": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        },
+        "writer: codex": {
+          "wins": 10,
+          "ties": 0,
+          "losses": 2
+        },
+        "scenario: v1-walls": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: v1-football": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        }
+      },
+      "v1.0.0 vs none": {
+        "all": {
+          "wins": 12,
+          "ties": 0,
+          "losses": 12
+        },
+        "writer: antigravity": {
+          "wins": 7,
+          "ties": 0,
+          "losses": 5
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 12,
+          "ties": 0,
+          "losses": 12
+        },
+        "scenario: v1-staufen": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 5
+        },
+        "writer: codex": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 7
+        },
+        "scenario: v1-walls": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "scenario: v1-football": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        }
+      }
+    },
+    "human": {
+      "working vs v1.0.0": {
+        "all": {
+          "wins": 22,
+          "ties": 0,
+          "losses": 2
+        },
+        "writer: antigravity": {
+          "wins": 12,
+          "ties": 0,
+          "losses": 0
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 22,
+          "ties": 0,
+          "losses": 2
+        },
+        "scenario: v1-staufen": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        },
+        "writer: codex": {
+          "wins": 10,
+          "ties": 0,
+          "losses": 2
+        },
+        "scenario: v1-walls": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: v1-football": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 2
+        }
+      },
+      "working vs none": {
+        "all": {
+          "wins": 21,
+          "ties": 0,
+          "losses": 3
+        },
+        "writer: antigravity": {
+          "wins": 10,
+          "ties": 0,
+          "losses": 2
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 21,
+          "ties": 0,
+          "losses": 3
+        },
+        "scenario: v1-staufen": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        },
+        "writer: codex": {
+          "wins": 11,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: v1-walls": {
+          "wins": 7,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: v1-football": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 2
+        }
+      },
+      "v1.0.0 vs none": {
+        "all": {
+          "wins": 7,
+          "ties": 0,
+          "losses": 17
+        },
+        "writer: antigravity": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 10
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 7,
+          "ties": 0,
+          "losses": 17
+        },
+        "scenario: v1-staufen": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 6
+        },
+        "writer: codex": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 7
+        },
+        "scenario: v1-walls": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 7
+        },
+        "scenario: v1-football": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        }
+      }
+    }
+  },
+  "per_draft": {
+    "unsupported": {
+      "none": 0.54,
+      "v1.0.0": 0.54,
+      "working": 0.25
+    },
+    "lost": {
+      "none": 0.46,
+      "v1.0.0": 0.29,
+      "working": 0.25
+    }
+  },
+  "checks": {
+    "none": {
+      "drafts": 12,
+      "in_word_range": 12,
+      "stock_phrases": 0,
+      "markup": 0,
+      "unspoken_symbols": 0,
+      "locked_lines_changed": 0,
+      "fragment_share": 0.0,
+      "longest_sentence": 26
+    },
+    "v1.0.0": {
+      "drafts": 12,
+      "in_word_range": 12,
+      "stock_phrases": 1,
+      "markup": 0,
+      "unspoken_symbols": 0,
+      "locked_lines_changed": 0,
+      "fragment_share": 0.018,
+      "longest_sentence": 27
+    },
+    "working": {
+      "drafts": 12,
+      "in_word_range": 12,
+      "stock_phrases": 0,
+      "markup": 0,
+      "unspoken_symbols": 0,
+      "locked_lines_changed": 0,
+      "fragment_share": 0.0,
+      "longest_sentence": 25
+    }
+  }
+}

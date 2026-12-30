@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "cinematic-apollo-12",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 17.4,
+  "tokens": {
+    "input_tokens": 14807,
+    "output_tokens": 1605,
+    "thinking_tokens": 1246,
+    "cache_read_tokens": 0,
+    "total_tokens": 16412
+  },
+  "output": "<script>\nNovember 14, 1969.\nAt Pad A, Launch Complex 39, Kennedy Space Center, Apollo 12 lifts off on a Saturn V.\n\nThirty-six and a half seconds after lift-off, at about six thousand feet, lightning strikes the rocket.\n\nAt fifty-two seconds, it is struck again.\n\nOn board, there is an electrical disturbance. To the controllers watching from the ground, the spacecraft's readings are suddenly in trouble.\n\nFlight controller John Aaron realises there is a way to restore normal readings. He calls for the Signal Conditioning Electronics—the SCE—to be switched to its auxiliary setting. On AUX, it still works when the voltage is low.\n\nIt works.\n\nThe readings return. The crew goes on to the Moon, and comes home safely.\n</script>\n\n**Delivery & Pronunciation Notes**\n- **Profile:** Documentary, curious adults — measured, observant, and grounded. Let the silence after *\"lightning strikes the rocket\"*, *\"it is struck again\"*, and *\"It works\"* do the dramatic work rather than pushing the voice.\n- **Pacing:** ~128 words; at a deliberate documentary pace (120–130 wpm) with pauses at paragraph breaks, this lands right around 65–70 seconds.\n- **Pronunciation:**\n  - **Saturn V:** \"Saturn Five\"\n  - **SCE:** Spell out as letters (\"S-C-E\")\n  - **AUX:** Pronounce as the word \"ox\" / \"awx\" (or \"A-U-X\" if preferred for clarity, though \"ox\" is standard in NASA audio)"
+}

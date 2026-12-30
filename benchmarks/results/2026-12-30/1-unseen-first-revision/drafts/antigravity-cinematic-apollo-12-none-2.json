@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "cinematic-apollo-12",
+  "arm": "none",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 15.5,
+  "tokens": {
+    "input_tokens": 13672,
+    "output_tokens": 755,
+    "thinking_tokens": 560,
+    "cache_read_tokens": 0,
+    "total_tokens": 14427
+  },
+  "output": "<script>\nNovember 14, 1969. Kennedy Space Center.\n\nAt Launch Complex 39, Pad A, a Saturn V lifts off, carrying Apollo 12 toward the Moon.\n\nThirty-six and a half seconds into the flight, at about six thousand feet, lightning strikes the rocket.\n\nAt fifty-two seconds, it is struck again.\n\nAn electrical disturbance hits the spacecraft.\n\nIn Mission Control, flight controller John Aaron realizes that normal readings can be restored by putting the Signal Conditioning Electronics—the SCE—on its auxiliary setting. On AUX, it still works when the voltage is low.\n\nThe switch is made.\n\nIt works.\n\nApollo 12 goes on to the Moon, and the crew comes home safely.\n</script>\n\nAt a measured, cinematic pace with brief pauses after the two strikes and the switch, this runs right around 65 to 70 seconds."
+}

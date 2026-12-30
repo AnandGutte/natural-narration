@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "cinematic-apollo-12",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 15.8,
+  "tokens": {
+    "input_tokens": 13682,
+    "output_tokens": 838,
+    "thinking_tokens": 595,
+    "cache_read_tokens": 0,
+    "total_tokens": 14520
+  },
+  "output": "<script>\nFourteenth of November, 1969.\nPad A, Launch Complex 39, Kennedy Space Center.\nA Saturn V rises off the pad, carrying Apollo 12 toward the Moon.\n\nThirty-six and a half seconds into flight. Six thousand feet up.\nLightning strikes the rocket.\n\nAt fifty-two seconds, it’s hit again.\nInside the spacecraft, electrical systems go haywire.\nReadings across the console drop into nonsense.\n\nIn Mission Control, flight controller John Aaron spots the pattern.\nHe knows there’s one way to bring the data back:\nswitch the Signal Conditioning Electronics—SCE—to auxiliary.\nEven when the voltage is low, AUX still works.\n\nThe call goes up. The switch is thrown.\nAnd just like that, the readings snap back to normal.\n\nApollo 12 flies on to the Moon.\nAnd brings its crew home safely.\n</script>\n\n**Pacing note:** At a measured, cinematic delivery (~115–120 words per minute with beats after the lightning strikes and the switch), this lands right around 70 seconds."
+}

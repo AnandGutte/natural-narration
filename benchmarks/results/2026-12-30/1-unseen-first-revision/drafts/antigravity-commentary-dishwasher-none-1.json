@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "commentary-dishwasher",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 15.6,
+  "tokens": {
+    "input_tokens": 13689,
+    "output_tokens": 763,
+    "thinking_tokens": 529,
+    "cache_read_tokens": 0,
+    "total_tokens": 14452
+  },
+  "output": "<script>\nI just bought a dishwasher. Not a spaceship—just a basic, £429 dishwasher.\n\nAnd on the front, there’s a delay start button. A real, physical button. I can press it. It lights up. And then it tells me to download the app.\n\nBecause apparently, the button is just a suggestion.\n\nSo I download the app, and it wants an account, my date of birth, and my location—\"to improve my experience.\" It’s a dishwasher. It lives under my counter. If its location changes, I’ve been robbed.\n\nMy old one was from 2009. It had a dial. You turned the dial, and it worked.\n\nSo I gave it a fake birthday. According to my dishwasher, I am now 104 years old. And last week, it sent me a happy birthday notification.\n\nLook, I don’t hate technology. I just already paid for the button.\n</script>\n\nPaced at ~150 words for a 55–65 second read with room for comedic beats."
+}

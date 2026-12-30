@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "cinematic-apollo-12",
+  "arm": "none",
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 19.7,
+  "tokens": {
+    "input_tokens": 25722,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 200,
+    "reasoning_output_tokens": 0
+  },
+  "output": "<script>\nNovember 14, 1969.\n\nA Saturn V lifts off from Pad A at Launch Complex 39, Kennedy Space Center. Apollo 12 is on its way to the Moon.\n\nThirty-six and a half seconds after liftoff, at about six thousand feet, lightning strikes.\n\nAt fifty-two seconds, it strikes again.\n\nThere’s an electrical disturbance aboard the spacecraft. The readings are abnormal. Flight controller John Aaron realizes how to get them back.\n\nIt comes down to a piece of equipment called Signal Conditioning Electronics. SCE. On its auxiliary setting, it can still work when the voltage is low.\n\nThe instruction is short.\n\nSCE to AUX.\n\nIt works. The readings return to normal.\n\nApollo 12 goes on to the Moon. And the crew comes home safely.\n\nTwo lightning strikes before the flight was a minute old. And between those first seconds and the rest of the mission, one flight controller who knew what that setting could do.\n</script>"
+}

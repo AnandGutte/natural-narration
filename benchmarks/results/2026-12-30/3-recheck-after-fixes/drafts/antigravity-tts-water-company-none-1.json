@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "tts-water-company",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 9.8,
+  "tokens": {
+    "input_tokens": 13724,
+    "output_tokens": 1933,
+    "thinking_tokens": 1419,
+    "cache_read_tokens": 0,
+    "total_tokens": 15657
+  },
+  "output": "<script>\nHello everyone. Here is the Harrow Vale Water third-quarter update, prepared by Doctor Shiv-awn Nee Vree-in, Head of Network Operations.\n\nFirst, on performance. Leakage is down 14 percent compared with the third quarter last year, dropping from 21.5 to 18.5 megalitres per day.\n\nOn mains replacement, we have replaced 3.2 kilometres of main on Saint Anne's Road, with 1.1 kilometres left to go. Completion is estimated for the 9th of February, 2027.\n\nOn finance, we have spent 4.6 million pounds out of our 5.25 million pound budget.\n\nFor the Scada upgrade, 37 of 52 sites are now complete.\n\nFinally, on safety. We had one serious injury involving a contractor on the 17th of November. The H-S-E investigation is still open, and the cause has not been established. Please do not speculate about it.\n\nAs a reminder, please report any near misses within 24 hours by calling extension 4-4-1-0. Thank you.\n</script>\n\nNotes on adjustments made for TTS:\n- **Name & title:** Expanded \"Dr.\" to \"Doctor\", \"Ops\" to \"Operations\", and wrote \"Siobhán Ní Bhriain\" phonetically as \"Shiv-awn Nee Vree-in\".\n- **Units & abbreviations:** Expanded \"Ml/d\" to \"megalitres per day\", \"km\" to \"kilometres\", \"St.\" to \"Saint\", \"Rd\" to \"Road\", \"£4.6m / £5.25m\" to \"4.6 million pounds / 5.25 million pound\", \"hrs\" to \"hours\", and \"ext.\" to \"extension\".\n- **Acronyms & numbers:** Changed \"SCADA\" to \"Scada\" so it is spoken as a word rather than spelled out, hyphenated \"H-S-E\" so it is spelled out cleanly, and hyphenated \"4-4-1-0\" so the extension is read digit by digit.\n- **Dates:** Spelled out \"09/02/2027\" as \"the 9th of February, 2027\" and \"17 Nov\" as \"the 17th of November\"."
+}

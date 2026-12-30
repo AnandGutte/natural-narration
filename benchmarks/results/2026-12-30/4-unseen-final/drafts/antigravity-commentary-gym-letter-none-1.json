@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "commentary-gym-letter",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 7.1,
+  "tokens": {
+    "input_tokens": 13662,
+    "output_tokens": 516,
+    "thinking_tokens": 303,
+    "cache_read_tokens": 0,
+    "total_tokens": 14178
+  },
+  "output": "<script>\nSo I finally tried to cancel my gym membership this week. I've been twice since January, so it felt like time.\n\nAnd it's funny, because you can join on your phone in about two minutes—I actually timed it afterwards just to check. But to cancel? You have to write a letter. An actual physical letter, in the post.\n\nI didn't even have a stamp. I'm 34 years old and I had to look up how stamps work now. Then I walked to the post office—two kilometres there and back.\n\nAnd then I had to do that exact same walk twice, because a few days later they wrote back to say I hadn't signed it.\n\nSo honestly, the most exercise I got out of that gym was leaving it.\n\nAnd the best part? This morning, they sent me a survey.\n</script>\n\nThat's about 145 words, which should land right around a minute at a relaxed, conversational pace."
+}

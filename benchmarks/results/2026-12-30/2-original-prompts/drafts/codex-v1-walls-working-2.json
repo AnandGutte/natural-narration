@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "v1-walls",
+  "arm": "working",
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "8ec3cd42daa1d362c175b7ce0379452ffec7293c98792b61e0fc7c6ec35f7f75",
+  "status": "ok",
+  "seconds": 5.4,
+  "tokens": {
+    "input_tokens": 29472,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "output": "Around some gardens in England, brick walls curve first one way, then the other. A wall built this way is sometimes called a crinkle-crankle wall. Those bends help it resist being pushed sideways. The thickness varies from wall to wall, but the curves give some enough stability to stand without buttresses, even when they’re only one brick thick."
+}

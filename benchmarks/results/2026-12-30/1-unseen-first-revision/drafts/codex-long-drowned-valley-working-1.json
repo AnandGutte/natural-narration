@@ -1,0 +1,12 @@
+{
+  "agent": "codex",
+  "scenario": "long-drowned-valley",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "ac59e1b0161bf2079e312ac36cba57a80779dd22ac480926433961cafea8f0bc",
+  "status": "failed",
+  "failure": "quota",
+  "seconds": 3.4
+}

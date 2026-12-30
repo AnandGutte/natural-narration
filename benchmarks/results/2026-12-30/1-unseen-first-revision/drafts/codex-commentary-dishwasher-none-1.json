@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "commentary-dishwasher",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 20.4,
+  "tokens": {
+    "input_tokens": 25720,
+    "cached_input_tokens": 11520,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 215,
+    "reasoning_output_tokens": 0
+  },
+  "output": "<script>\nI bought a dishwasher. Basic one. Four hundred and twenty-nine quid. And it’s got a delay start button, which I thought was a nice little feature. I could load it up before bed and have it come on later.\n\nSo I press the button. It lights up. And then it tells me to download the app.\n\nI think that’s the bit that got me. The button’s right there. It’s heard from my finger. What else does it need?\n\nWell, an account, my date of birth, and my location. “To improve my experience.” My old dishwasher was from 2009. It had a dial. I turned it, and we both got on with our evening.\n\nAnyway, I gave the app a fake birthday, so according to my dishwasher, I’m 104. And it sent me a happy birthday notification. Which, to be fair, was quite sweet. I’d known it about twenty minutes.\n\nAnd I don’t hate technology. I just already paid for the button.\n</script>"
+}

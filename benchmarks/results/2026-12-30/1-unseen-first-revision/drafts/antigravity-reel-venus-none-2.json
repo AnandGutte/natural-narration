@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "reel-venus",
+  "arm": "none",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 6.2,
+  "tokens": {
+    "input_tokens": 13567,
+    "output_tokens": 531,
+    "thinking_tokens": 346,
+    "cache_read_tokens": 0,
+    "total_tokens": 14098
+  },
+  "output": "<script>\nOn Venus, a single spin takes longer than an entire year.\n\nWait—how does that even work? Here’s the math: Venus takes 225 Earth days to go around the Sun. That’s its year.\n\nBut it spins so slowly that it takes 243 Earth days just to rotate once.\n\nAnd it gets weirder. Venus spins the opposite way to most planets—which means if you stood there, you’d watch the Sun come up in the west.\n</script>\n\n**Word count:** 73 words (roughly 28–30 seconds at a natural, punchy pace).\n**Notes:** Kept \"a single spin\" in the hook rather than \"a day\" to avoid any ambiguity between a sidereal day (243 Earth days) and a solar day, staying strictly faithful to your facts."
+}

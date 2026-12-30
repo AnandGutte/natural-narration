@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "emotional-repair-shop",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 47.5,
+  "tokens": {
+    "input_tokens": 25746,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 181,
+    "reasoning_output_tokens": 0
+  },
+  "output": "<script>\nFor forty-one years, Tomasz Wierzba repaired radios in his shop on Dunmore Street.\n\nWhen someone didn’t come back for a radio, he kept it. There were a hundred and twelve of them. Each had a paper tag with a name, a date, and what was wrong.\n\nTomasz died in March. His daughter Hania is closing the shop. She’s been calling the people named on the tags. So far, nineteen people have come in.\n\nOne was a man in his seventies. The tag on his radio was in his mother’s name. The date was 1983. Under what was wrong, it said, “Hums on long wave.”\n\nTomasz had fixed it.\n\nHe’d fixed all a hundred and twelve.\n\nHania has kept one radio for herself. There’s no name on its tag.\n</script>"
+}

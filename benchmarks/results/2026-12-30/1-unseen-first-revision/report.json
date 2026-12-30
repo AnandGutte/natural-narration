@@ -1,0 +1,424 @@
+{
+  "preference": {
+    "listen": {
+      "working vs v1.0.0": {
+        "all": {
+          "wins": 14,
+          "ties": 0,
+          "losses": 30
+        },
+        "writer: codex": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 11
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 14,
+          "ties": 0,
+          "losses": 30
+        },
+        "scenario: emotional-repair-shop": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 5
+        },
+        "scenario: cinematic-apollo-12": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 8
+        },
+        "writer: antigravity": {
+          "wins": 13,
+          "ties": 0,
+          "losses": 19
+        },
+        "scenario: commentary-dishwasher": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 7
+        },
+        "scenario: long-drowned-valley": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 2
+        },
+        "scenario: tts-water-company": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: thin-glass-plates": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: mystery-roanoke": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: reel-venus": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 2
+        }
+      },
+      "working vs none": {
+        "all": {
+          "wins": 16,
+          "ties": 0,
+          "losses": 28
+        },
+        "writer: codex": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 10
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 16,
+          "ties": 0,
+          "losses": 28
+        },
+        "scenario: emotional-repair-shop": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: cinematic-apollo-12": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 7
+        },
+        "writer: antigravity": {
+          "wins": 14,
+          "ties": 0,
+          "losses": 18
+        },
+        "scenario: commentary-dishwasher": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 5
+        },
+        "scenario: long-drowned-valley": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 2
+        },
+        "scenario: tts-water-company": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: thin-glass-plates": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: mystery-roanoke": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: reel-venus": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 2
+        }
+      },
+      "v1.0.0 vs none": {
+        "all": {
+          "wins": 26,
+          "ties": 0,
+          "losses": 18
+        },
+        "writer: codex": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 7
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 26,
+          "ties": 0,
+          "losses": 18
+        },
+        "scenario: emotional-repair-shop": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: cinematic-apollo-12": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "writer: antigravity": {
+          "wins": 21,
+          "ties": 0,
+          "losses": 11
+        },
+        "scenario: commentary-dishwasher": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "scenario: long-drowned-valley": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: tts-water-company": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: thin-glass-plates": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: mystery-roanoke": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 2
+        },
+        "scenario: reel-venus": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    },
+    "human": {
+      "working vs v1.0.0": {
+        "all": {
+          "wins": 26,
+          "ties": 0,
+          "losses": 18
+        },
+        "writer: codex": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 8
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 26,
+          "ties": 0,
+          "losses": 18
+        },
+        "scenario: emotional-repair-shop": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "scenario: cinematic-apollo-12": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 8
+        },
+        "writer: antigravity": {
+          "wins": 22,
+          "ties": 0,
+          "losses": 10
+        },
+        "scenario: commentary-dishwasher": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: long-drowned-valley": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 2
+        },
+        "scenario: tts-water-company": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: thin-glass-plates": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: mystery-roanoke": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: reel-venus": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "working vs none": {
+        "all": {
+          "wins": 30,
+          "ties": 0,
+          "losses": 14
+        },
+        "writer: codex": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 9
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 30,
+          "ties": 0,
+          "losses": 14
+        },
+        "scenario: emotional-repair-shop": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: cinematic-apollo-12": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 5
+        },
+        "writer: antigravity": {
+          "wins": 27,
+          "ties": 0,
+          "losses": 5
+        },
+        "scenario: commentary-dishwasher": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 5
+        },
+        "scenario: long-drowned-valley": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: tts-water-company": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: thin-glass-plates": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: mystery-roanoke": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: reel-venus": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "v1.0.0 vs none": {
+        "all": {
+          "wins": 28,
+          "ties": 0,
+          "losses": 16
+        },
+        "writer: codex": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 7
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 28,
+          "ties": 0,
+          "losses": 16
+        },
+        "scenario: emotional-repair-shop": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: cinematic-apollo-12": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "writer: antigravity": {
+          "wins": 23,
+          "ties": 0,
+          "losses": 9
+        },
+        "scenario: commentary-dishwasher": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 2
+        },
+        "scenario: long-drowned-valley": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: tts-water-company": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 3
+        },
+        "scenario: thin-glass-plates": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: mystery-roanoke": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: reel-venus": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 3
+        }
+      }
+    }
+  },
+  "per_draft": {
+    "unsupported": {
+      "none": 3.16,
+      "v1.0.0": 2.73,
+      "working": 1.75
+    },
+    "lost": {
+      "none": 0.27,
+      "v1.0.0": 0.23,
+      "working": 0.57
+    }
+  },
+  "checks": {
+    "none": {
+      "drafts": 24,
+      "in_word_range": 10,
+      "stock_phrases": 0,
+      "markup": 0,
+      "unspoken_symbols": 61,
+      "locked_lines_changed": 0,
+      "fragment_share": 0.152,
+      "longest_sentence": 34
+    },
+    "v1.0.0": {
+      "drafts": 24,
+      "in_word_range": 11,
+      "stock_phrases": 2,
+      "markup": 0,
+      "unspoken_symbols": 47,
+      "locked_lines_changed": 0,
+      "fragment_share": 0.134,
+      "longest_sentence": 33
+    },
+    "working": {
+      "drafts": 22,
+      "in_word_range": 11,
+      "stock_phrases": 0,
+      "markup": 0,
+      "unspoken_symbols": 0,
+      "locked_lines_changed": 0,
+      "fragment_share": 0.06,
+      "longest_sentence": 32
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "P011": {
+    "writer": "antigravity",
+    "scenario": "emotional-repair-shop",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P010": {
+    "writer": "antigravity",
+    "scenario": "reel-venus",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "working",
+      "Z": "none"
+    }
+  },
+  "P004": {
+    "writer": "antigravity",
+    "scenario": "commentary-dishwasher",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P001": {
+    "writer": "antigravity",
+    "scenario": "cinematic-apollo-12",
+    "repeat": 1,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P007": {
+    "writer": "antigravity",
+    "scenario": "mystery-roanoke",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P012": {
+    "writer": "antigravity",
+    "scenario": "thin-glass-plates",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P006": {
+    "writer": "antigravity",
+    "scenario": "tts-water-company",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P016": {
+    "writer": "antigravity",
+    "scenario": "long-drowned-valley",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  }
+}

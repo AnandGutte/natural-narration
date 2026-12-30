@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "commentary-gym-letter",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "99245db00a2dc6931762e4977dc31f060ce216776c8aee6319ecb58049980433",
+  "status": "ok",
+  "seconds": 11.1,
+  "tokens": {
+    "input_tokens": 18027,
+    "output_tokens": 1677,
+    "thinking_tokens": 1462,
+    "cache_read_tokens": 0,
+    "total_tokens": 19704
+  },
+  "output": "<script>\nI tried to cancel my gym membership, because I'd been twice since January. You can join on your phone in two minutes, and I timed it afterwards. But to cancel, you can only do it by letter. An actual letter, in the post.\n\nI didn't have a stamp. I'm thirty-four, and I had to look up how stamps work now. Then I walked to the post office, two kilometres there and back.\n\nAnd I did that walk twice, because they wrote back to say I hadn't signed it. So the most exercise I got out of that gym was leaving it.\n\nAnyway, they've sent me a survey.\n</script>\n\n**Notes:**\n- **Voice:** Conversational commentary (first-person, telling a friend).\n- **Length:** 108 words, which runs about 40–45 seconds at a natural conversational pace (around 150–165 words per minute) with room for pauses."
+}

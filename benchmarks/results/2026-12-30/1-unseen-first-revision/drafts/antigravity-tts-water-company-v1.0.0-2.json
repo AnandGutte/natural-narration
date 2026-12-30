@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "tts-water-company",
+  "arm": "v1.0.0",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 10.4,
+  "tokens": {
+    "input_tokens": 14848,
+    "output_tokens": 1824,
+    "thinking_tokens": 1326,
+    "cache_read_tokens": 0,
+    "total_tokens": 16672
+  },
+  "output": "<script>\nHere is the third-quarter update for Harrow Vale Water, prepared by Doctor Siobhán Ní Bhriain, Head of Network Operations.\n\nFirst, our network performance. Leakage is down fourteen percent compared with Q3 last year, dropping from twenty-one point five to eighteen point five megalitres per day.\n\nOn Saint Anne's Road, we have replaced three point two kilometres of main, with one point one kilometres left to go. We estimate completion on the ninth of February, twenty twenty-seven. So far, we have spent four point six million pounds of our five point two five million pound budget. Our SCADA upgrade is also progressing well, with thirty-seven of fifty-two sites now complete.\n\nOn a serious note, a contractor sustained a serious injury on the seventeenth of November. The Health and Safety Executive investigation is still open, and the cause has not been established. Please do not speculate about it.\n\nIf you see a near miss, report it within twenty-four hours on extension four-four-one-zero. Thank you.\n</script>\n\n### Pronunciation & TTS Notes\n- **Profile used:** Professional (colleagues or stakeholders) — warm, precise, and assured, with short turns at the safety update and call to action (~163 words, roughly 1 minute).\n- **Siobhán Ní Bhriain:** Kept in its proper spelling. Depending on your TTS voice, it may mispronounce this; if it does, test a phonetic spelling like *Shuh-vawn Nee Vree-in* (or *Bree-in*, depending on her preference).\n- **SCADA:** Written as `SCADA` (typically pronounced *skah-da*). If your engine spells it out or mispronounces it, replace with *Skah-da*.\n- **Expanded for TTS:** `Ml/d` (megalitres per day), `St. Anne's Rd` (Saint Anne's Road), `09/02/2027` (the ninth of February, twenty twenty-seven), `£4.6m` / `£5.25m`, `HSE` (Health and Safety Executive), and `ext. 4410` (extension four-four-one-zero) are written out so the engine reads them cleanly without SSML."
+}

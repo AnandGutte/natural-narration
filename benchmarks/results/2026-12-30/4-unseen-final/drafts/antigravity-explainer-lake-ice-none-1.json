@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "explainer-lake-ice",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 7.3,
+  "tokens": {
+    "input_tokens": 13563,
+    "output_tokens": 621,
+    "thinking_tokens": 214,
+    "cache_read_tokens": 0,
+    "total_tokens": 14184
+  },
+  "output": "<script>\nHave you ever wondered why a lake freezes into a solid sheet of ice on top, while fish are still swimming around in liquid water underneath? \n\nIf you think about how most things work, that actually seems backwards. Usually, when something gets colder, its molecules slow down and pack closer together. That makes it denser, so it sinks. If water followed that rule all the way down to freezing, the coldest water would sink to the bottom, turn to ice, and lakes would freeze from the bottom up.\n\nLuckily for fish, water breaks the rules.\n\nAs water cools down, it does get denser—up to a point. Water reaches its maximum density at 4 degrees Celsius, which is about 39 degrees Fahrenheit. That means 4-degree water is the heaviest water in the lake, so it sinks to the bottom.\n\nNow, here’s where things get weird. When water cools below 4 degrees Celsius, its molecules actually start to spread back out. Why? Because water molecules are shaped a bit like tiny magnets, and as they slow down, they begin lining up into a rigid, open, honeycomb-like pattern. That open space makes colder water—and especially solid ice—less dense than the 4-degree water below it.\n\nBecause it’s lighter, that near-freezing water stays right at the surface. When it hits zero degrees Celsius, it freezes into ice and floats on top, forming a lid over the lake.\n\nAnd that floating lid of ice acts like a blanket. It traps the slightly warmer, 4-degree water underneath and shields it from the freezing winter air above. That’s why lakes freeze from the top down—and why life underwater can survive the winter.\n</script>\n\nThis script is around 275 words, which comes out to roughly 2 minutes at a natural, engaging presenter pace (around 130–140 words per minute with brief pauses for emphasis)."
+}

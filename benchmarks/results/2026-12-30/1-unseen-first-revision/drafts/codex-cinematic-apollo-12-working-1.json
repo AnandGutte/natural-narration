@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "cinematic-apollo-12",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "a7456e2a76f0eab42060ffcbde189f35f8195c436b6c3d7a56dd2cc29f04bfab",
+  "status": "ok",
+  "seconds": 19.5,
+  "tokens": {
+    "input_tokens": 30176,
+    "cached_input_tokens": 11520,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 207,
+    "reasoning_output_tokens": 18
+  },
+  "output": "<script>\nApollo Twelve is less than a minute into its flight when lightning strikes it for the second time.\n\nIt’s November fourteenth, nineteen sixty-nine. The Saturn Five has just lifted off from Pad A at Kennedy Space Center’s Launch Complex Thirty-Nine. Thirty-six and a half seconds after liftoff, at about six thousand feet, lightning hits. At fifty-two seconds, it hits again. The strikes disturb the spacecraft’s electrical systems, and the readings in Mission Control go wrong.\n\nFlight controller John Aaron realizes there’s a way to get those readings back. The electronics that condition the signals have an auxiliary setting. Even at low voltage, they can still do their job on that setting.\n\nSo the crew puts the Signal Conditioning Electronics on AUX. The readings return to normal.\n\nApollo Twelve goes on to the Moon. And the crew that was struck twice in the first minute comes home safely.\n</script>"
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "mystery-roanoke",
+  "arm": "none",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 7.0,
+  "tokens": {
+    "input_tokens": 13768,
+    "output_tokens": 788,
+    "thinking_tokens": 405,
+    "cache_read_tokens": 0,
+    "total_tokens": 14556
+  },
+  "output": "<script>\nIn 1587, English colonists settled on Roanoke Island. Supplies quickly ran short, so they sent their governor, John White, back to England for help. He planned to return by the spring of 1588.\n\nThen history intervened. The Spanish Armada threatened England, and Queen Elizabeth I ordered English ships to stay home and defend the country. White couldn’t secure passage back until 1590, when he finally sailed with a group of privateers.\n\nOn August 18, 1590, White landed on Roanoke Island. The settlement was empty.\n\nWhat he found wasn’t a scene of chaos, though—it was a set of clues. The houses hadn’t been destroyed; they had been carefully taken down. Carved into a tree were the letters \"CRO,\" and into a palisade, the full word: \"CROATOAN.\" Before White had left, the colonists had agreed on a distress signal—a cross carved alongside any message if they were forced to leave under threat. There was no cross.\n\nNearby, White found his own belongings: books torn from their covers, maps spoiled by rain, and armor almost eaten through with rust.\n\nBased on the carvings and the lack of a distress signal, White concluded the colonists had relocated to Croatoan Island. He was never able to confirm it.\n\nIn the centuries since, theories have multiplied: a hurricane, though White saw no storm damage; hunger and disease; or the colonists moving in with local people. None of them have been proven. What remains is the evidence on the ground—a dismantled village, a single word, and a departure that was never explained.\n</script>\n\n**Word count:** 258 words (roughly 1 minute 50 seconds to 2 minutes at a measured narration pace)."
+}

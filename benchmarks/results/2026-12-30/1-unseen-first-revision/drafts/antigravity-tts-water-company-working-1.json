@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "tts-water-company",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "6057d278cc742ba504aaa4774873fc2d1d89abb13876b36f512fb60be69b30ef",
+  "status": "ok",
+  "seconds": 9.5,
+  "tokens": {
+    "input_tokens": 18863,
+    "output_tokens": 1522,
+    "thinking_tokens": 1154,
+    "cache_read_tokens": 0,
+    "total_tokens": 20385
+  },
+  "output": "<script>\nHere is the third-quarter update for Harrow Vale Water, from Doctor Siobhán Ní Bhriain, Head of Network Operations.\n\nOn the network, leakage is down fourteen percent compared with the third quarter last year, dropping from twenty-one point five to eighteen point five megalitres a day. On Saint Anne's Road, we have replaced three point two kilometres of main, with one point one kilometres left to go. We expect to finish on the ninth of February, twenty twenty-seven. So far, we have spent four point six million pounds of our five and a quarter million pound budget, and our SCADA upgrade is now live at thirty-seven of fifty-two sites.\n\nThere is also serious news to share. On the seventeenth of November, a contractor suffered a serious injury. The H S E investigation is still open, and the cause has not been established, so please do not speculate about it.\n\nIf you see a near miss, please report it within twenty-four hours on extension four four one zero.\n</script>\n\n**Notes:**\n- **Voice:** *At work* (around 163 words, roughly 1 minute at 150 words per minute).\n- **Pronunciations to check in your TTS engine:**\n  - *Siobhán Ní Bhriain*: usually `shih-VAWN nee VREE-in` (if the engine misreads the Irish spelling, you may need to respell it phonetically in a separate engine copy).\n  - *SCADA*: usually `SKAY-duh` or `SKAH-duh`.\n  - *H S E*: spaced out so the engine reads the letters rather than trying to pronounce it as a word."
+}

@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "cinematic-gemini-eight",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 7.9,
+  "tokens": {
+    "input_tokens": 13732,
+    "output_tokens": 952,
+    "thinking_tokens": 688,
+    "cache_read_tokens": 0,
+    "total_tokens": 14684
+  },
+  "output": "<script>\nMarch 16, 1966. Command pilot Neil Armstrong and pilot David Scott.\n\nIn orbit, they meet an uncrewed target vehicle: Agena. They lock together. The first docking ever in space.\n\nTwenty-seven minutes later, the joined craft begins to yaw. Then, a violent tumble.\n\nArmstrong undocks. Without Agena's mass, it gets worse—close to one revolution per second, possibly more.\n\nThey shut down the main manoeuvring thrusters and fire all sixteen re-entry thrusters to stop the roll. It works. But it burns seventy-five percent of that fuel.\n\nOnly then do they find the cause: thruster number eight had been firing continuously.\n\nThe safety rules are clear. Having used the re-entry thrusters early, they must land immediately. The spacewalk is cancelled.\n\nJust over ten and a half hours after launch, Gemini 8 splashes down in the western Pacific, about eight hundred kilometres west of Okinawa.\n\nThree hours later, the USS Mason pulls them from the sea.\n</script>\n\nThis comes in at roughly 163 words, which paces out to about 90 seconds at a deliberate, restrained delivery with room for the visuals to breathe."
+}

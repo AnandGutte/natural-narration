@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "v1-staufen",
+  "arm": "working",
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "8ec3cd42daa1d362c175b7ce0379452ffec7293c98792b61e0fc7c6ec35f7f75",
+  "status": "ok",
+  "seconds": 45.1,
+  "tokens": {
+    "input_tokens": 29478,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 74,
+    "reasoning_output_tokens": 0
+  },
+  "output": "In Staufen, Germany, geothermal drilling opened a path for groundwater to reach rock beneath the town. The rock contained a mineral called anhydrite, which can turn into gypsum when it comes into contact with water. That change helped make the rock swell. As it swelled, it pushed parts of the ground upward, and the movement damaged buildings."
+}

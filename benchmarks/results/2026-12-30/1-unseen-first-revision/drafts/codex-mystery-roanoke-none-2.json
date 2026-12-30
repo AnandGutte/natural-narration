@@ -1,0 +1,12 @@
+{
+  "agent": "codex",
+  "scenario": "mystery-roanoke",
+  "arm": "none",
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "failed",
+  "failure": "quota",
+  "seconds": 3.0
+}

@@ -1,0 +1,394 @@
+{
+  "preference": {
+    "listen": {
+      "working vs v1.0.0": {
+        "all": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "writer: antigravity": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "scenario: tts-winter-ferry": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: commentary-gym-letter": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: explainer-lake-ice": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: reel-mars-sunset": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: emotional-towel-bench": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: cinematic-gemini-eight": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: long-unofficial-postman": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: mystery-flannan-isles": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "working vs none": {
+        "all": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "writer: antigravity": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "scenario: tts-winter-ferry": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: commentary-gym-letter": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: explainer-lake-ice": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: reel-mars-sunset": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: emotional-towel-bench": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: cinematic-gemini-eight": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: long-unofficial-postman": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: mystery-flannan-isles": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "v1.0.0 vs none": {
+        "all": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "writer: antigravity": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: tts-winter-ferry": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: commentary-gym-letter": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: explainer-lake-ice": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: reel-mars-sunset": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: emotional-towel-bench": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: cinematic-gemini-eight": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: long-unofficial-postman": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: mystery-flannan-isles": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    },
+    "human": {
+      "working vs v1.0.0": {
+        "all": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "writer: antigravity": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 5,
+          "ties": 0,
+          "losses": 3
+        },
+        "scenario: tts-winter-ferry": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: commentary-gym-letter": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: explainer-lake-ice": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: reel-mars-sunset": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: emotional-towel-bench": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: cinematic-gemini-eight": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: long-unofficial-postman": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: mystery-flannan-isles": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "working vs none": {
+        "all": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 2
+        },
+        "writer: antigravity": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 2
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 2
+        },
+        "scenario: tts-winter-ferry": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: commentary-gym-letter": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: explainer-lake-ice": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: reel-mars-sunset": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: emotional-towel-bench": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: cinematic-gemini-eight": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: long-unofficial-postman": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: mystery-flannan-isles": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "v1.0.0 vs none": {
+        "all": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "writer: antigravity": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "judge: antigravity gemini-helium-medium medium": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 4
+        },
+        "scenario: tts-winter-ferry": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: commentary-gym-letter": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: explainer-lake-ice": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: reel-mars-sunset": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: emotional-towel-bench": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: cinematic-gemini-eight": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 1
+        },
+        "scenario: long-unofficial-postman": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        },
+        "scenario: mystery-flannan-isles": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    }
+  },
+  "per_draft": {
+    "unsupported": {
+      "none": 2.5,
+      "v1.0.0": 2.75,
+      "working": 1.12
+    },
+    "lost": {
+      "none": 0.5,
+      "v1.0.0": 0.12,
+      "working": 0.62
+    }
+  },
+  "checks": {
+    "none": {
+      "drafts": 8,
+      "in_word_range": 4,
+      "stock_phrases": 2,
+      "markup": 0,
+      "unspoken_symbols": 0,
+      "locked_lines_changed": 0,
+      "fragment_share": 0.128,
+      "longest_sentence": 37
+    },
+    "v1.0.0": {
+      "drafts": 8,
+      "in_word_range": 4,
+      "stock_phrases": 4,
+      "markup": 0,
+      "unspoken_symbols": 0,
+      "locked_lines_changed": 0,
+      "fragment_share": 0.138,
+      "longest_sentence": 31
+    },
+    "working": {
+      "drafts": 8,
+      "in_word_range": 3,
+      "stock_phrases": 0,
+      "markup": 0,
+      "unspoken_symbols": 0,
+      "locked_lines_changed": 0,
+      "fragment_share": 0.055,
+      "longest_sentence": 36
+    }
+  }
+}

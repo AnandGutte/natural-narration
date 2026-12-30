@@ -1,0 +1,442 @@
+{
+  "P005": {
+    "writer": "codex",
+    "scenario": "emotional-repair-shop",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P002": {
+    "writer": "codex",
+    "scenario": "cinematic-apollo-12",
+    "repeat": 1,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P008": {
+    "writer": "codex",
+    "scenario": "emotional-repair-shop",
+    "repeat": 2,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P003": {
+    "writer": "antigravity",
+    "scenario": "commentary-dishwasher",
+    "repeat": 2,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P004": {
+    "writer": "codex",
+    "scenario": "cinematic-apollo-12",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P006": {
+    "writer": "codex",
+    "scenario": "cinematic-apollo-12",
+    "repeat": 2,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P007": {
+    "writer": "antigravity",
+    "scenario": "long-drowned-valley",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P001": {
+    "writer": "antigravity",
+    "scenario": "tts-water-company",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P009": {
+    "writer": "antigravity",
+    "scenario": "thin-glass-plates",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P010": {
+    "writer": "codex",
+    "scenario": "commentary-dishwasher",
+    "repeat": 2,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P013": {
+    "writer": "antigravity",
+    "scenario": "emotional-repair-shop",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P012": {
+    "writer": "antigravity",
+    "scenario": "thin-glass-plates",
+    "repeat": 1,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P014": {
+    "writer": "antigravity",
+    "scenario": "tts-water-company",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P016": {
+    "writer": "antigravity",
+    "scenario": "cinematic-apollo-12",
+    "repeat": 2,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P011": {
+    "writer": "antigravity",
+    "scenario": "tts-water-company",
+    "repeat": 1,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P015": {
+    "writer": "antigravity",
+    "scenario": "mystery-roanoke",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P017": {
+    "writer": "codex",
+    "scenario": "commentary-dishwasher",
+    "repeat": 1,
+    "labels": {
+      "X": "none",
+      "Y": "working",
+      "Z": "v1.0.0"
+    }
+  },
+  "P020": {
+    "writer": "codex",
+    "scenario": "emotional-repair-shop",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P021": {
+    "writer": "codex",
+    "scenario": "cinematic-apollo-12",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P018": {
+    "writer": "antigravity",
+    "scenario": "mystery-roanoke",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P019": {
+    "writer": "antigravity",
+    "scenario": "long-drowned-valley",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P022": {
+    "writer": "antigravity",
+    "scenario": "emotional-repair-shop",
+    "repeat": 2,
+    "labels": {
+      "X": "none",
+      "Y": "working",
+      "Z": "v1.0.0"
+    }
+  },
+  "P023": {
+    "writer": "antigravity",
+    "scenario": "mystery-roanoke",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P025": {
+    "writer": "codex",
+    "scenario": "emotional-repair-shop",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P027": {
+    "writer": "antigravity",
+    "scenario": "reel-venus",
+    "repeat": 1,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P026": {
+    "writer": "antigravity",
+    "scenario": "thin-glass-plates",
+    "repeat": 2,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P029": {
+    "writer": "antigravity",
+    "scenario": "commentary-dishwasher",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P028": {
+    "writer": "antigravity",
+    "scenario": "reel-venus",
+    "repeat": 2,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P030": {
+    "writer": "antigravity",
+    "scenario": "reel-venus",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P024": {
+    "writer": "antigravity",
+    "scenario": "long-drowned-valley",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P033": {
+    "writer": "antigravity",
+    "scenario": "cinematic-apollo-12",
+    "repeat": 1,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P031": {
+    "writer": "antigravity",
+    "scenario": "emotional-repair-shop",
+    "repeat": 2,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "working",
+      "Z": "none"
+    }
+  },
+  "P032": {
+    "writer": "antigravity",
+    "scenario": "commentary-dishwasher",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P035": {
+    "writer": "antigravity",
+    "scenario": "reel-venus",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P034": {
+    "writer": "antigravity",
+    "scenario": "mystery-roanoke",
+    "repeat": 2,
+    "labels": {
+      "X": "none",
+      "Y": "v1.0.0",
+      "Z": "working"
+    }
+  },
+  "P038": {
+    "writer": "antigravity",
+    "scenario": "tts-water-company",
+    "repeat": 2,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P036": {
+    "writer": "antigravity",
+    "scenario": "thin-glass-plates",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P037": {
+    "writer": "antigravity",
+    "scenario": "commentary-dishwasher",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  },
+  "P039": {
+    "writer": "codex",
+    "scenario": "commentary-dishwasher",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P042": {
+    "writer": "antigravity",
+    "scenario": "cinematic-apollo-12",
+    "repeat": 2,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P040": {
+    "writer": "codex",
+    "scenario": "commentary-dishwasher",
+    "repeat": 1,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "working",
+      "Z": "none"
+    }
+  },
+  "P041": {
+    "writer": "antigravity",
+    "scenario": "emotional-repair-shop",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "none",
+      "Z": "v1.0.0"
+    }
+  },
+  "P043": {
+    "writer": "antigravity",
+    "scenario": "cinematic-apollo-12",
+    "repeat": 1,
+    "labels": {
+      "X": "working",
+      "Y": "v1.0.0",
+      "Z": "none"
+    }
+  },
+  "P044": {
+    "writer": "antigravity",
+    "scenario": "long-drowned-valley",
+    "repeat": 2,
+    "labels": {
+      "X": "v1.0.0",
+      "Y": "none",
+      "Z": "working"
+    }
+  }
+}

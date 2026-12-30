@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "reel-mars-sunset",
+  "arm": "none",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 6.0,
+  "tokens": {
+    "input_tokens": 13609,
+    "output_tokens": 587,
+    "thinking_tokens": 426,
+    "cache_read_tokens": 0,
+    "total_tokens": 14196
+  },
+  "output": "<script>\nOn Earth, we get red and orange sunsets. On Mars, it’s the opposite. During the day, the Martian sky mostly looks rusty and dusty. But at sunset, the sky right around the sun actually turns blue. That’s because the air is full of super-fine dust that’s just the right size to let blue light slip through a little better than other colors. Oh, and because Mars is farther away, the sun also looks about two-thirds the size it does here.\n</script>\n\nAt ~78 words, this should land right around 28–30 seconds at a natural, conversational pace. You can pair it with a quick split-screen or transition from an Earth sunset to a NASA Mars rover sunset photo."
+}

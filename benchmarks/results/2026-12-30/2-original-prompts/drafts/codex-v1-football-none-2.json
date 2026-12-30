@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "v1-football",
+  "arm": "none",
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "ok",
+  "seconds": 7.8,
+  "tokens": {
+    "input_tokens": 25694,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 84,
+    "reasoning_output_tokens": 0
+  },
+  "output": "During a live football broadcast, people in many households can end up doing the same thing at the same time. At half-time, lots of viewers may switch on their electric kett within minutes of one another. That can cause a sudden rise in demand for electricity across Britain. The grid operator plans for that possibility before the match, because what viewers do during the break can affect how much power is needed."
+}

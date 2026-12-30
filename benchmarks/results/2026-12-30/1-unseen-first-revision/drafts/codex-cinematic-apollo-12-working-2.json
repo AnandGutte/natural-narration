@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "cinematic-apollo-12",
+  "arm": "working",
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "a7456e2a76f0eab42060ffcbde189f35f8195c436b6c3d7a56dd2cc29f04bfab",
+  "status": "ok",
+  "seconds": 20.4,
+  "tokens": {
+    "input_tokens": 30178,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 202,
+    "reasoning_output_tokens": 0
+  },
+  "output": "<script>\nApollo Twelve is about six thousand feet above the ground when lightning strikes.\n\nThirty-six and a half seconds earlier, on November fourteenth, nineteen sixty-nine, the mission lifted off aboard a Saturn Five from Pad A at Launch Complex Thirty-Nine. The rocket is still climbing away from Kennedy Space Center when, fifty-two seconds into the flight, lightning strikes it again.\n\nThe strikes disturb the spacecraft’s electrical systems. In Mission Control, the readings no longer make sense. But flight controller John Aaron realizes there’s a way to get those readings back.\n\nHe calls for the crew to switch a piece of equipment called the Signal Conditioning Electronics to its auxiliary setting. It’s a small change with a specific purpose. On that setting, the electronics can still do their job when the voltage is low.\n\nThe crew makes the switch. The readings return to normal.\n\nApollo Twelve goes on to the Moon. Its crew comes home safely.\n</script>\n\nAbout 70 seconds at a measured documentary pace."
+}

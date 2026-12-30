@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "mystery-flannan-isles",
+  "arm": "working",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "99245db00a2dc6931762e4977dc31f060ce216776c8aee6319ecb58049980433",
+  "status": "ok",
+  "seconds": 13.4,
+  "tokens": {
+    "input_tokens": 18143,
+    "output_tokens": 3123,
+    "thinking_tokens": 2663,
+    "cache_read_tokens": 0,
+    "total_tokens": 21266
+  },
+  "output": "<script>\nOn the twenty-sixth of December, nineteen hundred, the relief ship Hesperus reached the Flannan Isles lighthouse in Scotland. There was no flag flying.\n\nJoseph Moore, the relief keeper, went up first. He found the gate closed, and the outside doors closed too. Inside, the clock had stopped. There was no fire lit, and the beds were empty. The lamp itself had been cleaned and was ready to be lit, which meant whoever had been tending it had finished their work for the day.\n\nThere were supposed to be three men on the island: James Ducat, the principal keeper, Thomas Marshall, the second assistant, and Donald McArthur, an occasional keeper covering for someone on sick leave. Their last entries were for the fifteenth of December, written on a slate to be copied into the log later. Around midnight that same night, a passing ship had noticed the light wasn't showing, and reported it once it reached port.\n\nSo what had pulled all three men out of a closed-up lighthouse?\n\nMoore looked at their gear. Ducat's and Marshall's sea boots and wet weather gear were gone. McArthur's coat was still there, which made Moore think he'd gone out in his shirt sleeves.\n\nThen he checked the landings. The east landing was all in order. The west landing wasn't. A box of mooring ropes had vanished, ropes were strewn across the rocks, and the iron railings were broken.\n\nThe official report concluded that the three keepers had gone out, probably to secure gear or check for damage, and a big unexpected wave had swept them into the sea.\n</script>\n\n**Notes:**\n- **Voice:** History and mystery (~145 words/minute). At 265 words, this runs just under two minutes (~1 min 50 sec).\n- **Facts:** All details come directly from your notes, with nothing invented.\n- **Pronunciation:** *Hesperus* (HES-per-us), *Flannan* (FLAN-an), *Ducat* (DOO-cat or DUCK-it—worth checking which the Northern Lighthouse Board uses if you want to be certain)."
+}

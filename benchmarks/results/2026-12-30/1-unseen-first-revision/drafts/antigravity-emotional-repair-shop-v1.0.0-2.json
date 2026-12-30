@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "emotional-repair-shop",
+  "arm": "v1.0.0",
+  "repeat": 2,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 13.6,
+  "tokens": {
+    "input_tokens": 14838,
+    "output_tokens": 1126,
+    "thinking_tokens": 814,
+    "cache_read_tokens": 0,
+    "total_tokens": 15964
+  },
+  "output": "<script>\nFor forty-one years, Tomasz Wierzba repaired radios on Dunmore Street.\n\nWhen someone dropped off a set and never came back for it, he didn't throw it out. He kept it. One hundred and twelve of them, stacked on the back shelves, each with a paper tag tied to the handle: a name, a date, and what was wrong.\n\nTomasz died in March. Now his daughter, Hania, is closing the shop.\n\nShe has been working through the tags, phoning the numbers she can still find. So far, nineteen people have come in.\n\nOne was a man in his seventies. The tag on his radio was in his mother's name, from 1983. It read: \"Hums on long wave.\"\n\nHer father had fixed it. He had fixed all of them.\n\nHania has kept one radio for herself. Its tag has no name on it.\n</script>\n\n**Notes**\n- **Profile:** Documentary — measured, observant, and unsentimental, letting the facts and pauses carry the weight.\n- **Pacing:** 142 words, which lands around 70–75 seconds at a calm documentary pace with full beats between paragraphs.\n- **Pronunciation check:** Confirm with the family how they pronounce **Tomasz Wierzba** (typically *TOH-mash VYEZH-ba*) and **Hania** (*HAH-nya*) before recording."
+}

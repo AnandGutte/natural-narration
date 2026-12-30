@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "scenario": "v1-football",
+  "arm": "working",
+  "repeat": 2,
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "guidance_sha256": "8ec3cd42daa1d362c175b7ce0379452ffec7293c98792b61e0fc7c6ec35f7f75",
+  "status": "ok",
+  "seconds": 14.9,
+  "tokens": {
+    "input_tokens": 29481,
+    "cached_input_tokens": 24576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 64,
+    "reasoning_output_tokens": 0
+  },
+  "output": "When a live football match reaches half-time, the break can put a lot of households on the same schedule. If enough viewers switch on their electric kettins within a few moments of one another, Britain’s electricity demand can rise suddenly. The grid operator plans for that possibility before the match even begins."
+}

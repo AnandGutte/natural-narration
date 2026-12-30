@@ -1,0 +1,19 @@
+{
+  "agent": "antigravity",
+  "scenario": "commentary-gym-letter",
+  "arm": "v1.0.0",
+  "repeat": 1,
+  "model": "gemini-4-hydrogen-low",
+  "effort": "low",
+  "guidance_sha256": "b9560f5327d5acbb79750cb6c7d1b04d6f6e2c22d083c60eed7520007a64d6eb",
+  "status": "ok",
+  "seconds": 7.8,
+  "tokens": {
+    "input_tokens": 14805,
+    "output_tokens": 848,
+    "thinking_tokens": 577,
+    "cache_read_tokens": 0,
+    "total_tokens": 15653
+  },
+  "output": "<script>\nSo I finally tried to cancel my gym membership this week. I’ve been twice since January, so it was well past time.\n\nYou can join on your phone in two minutes. I actually timed it afterwards, just to make sure I wasn't imagining it. Two minutes.\n\nTo cancel, though, you have to send a letter. An actual letter, in the post.\n\nWhich meant I needed a stamp. I’m thirty-four, and I genuinely had to look up how stamps work now. Then I walked to the post office—two kilometres there and back.\n\nAnd then I had to do that exact same walk a second time, because they wrote back to say I hadn't signed it.\n\nHonestly, the most exercise I got out of that gym was leaving it.\n\nAnyway, they’ve just sent me a survey.\n</script>\n\n**Notes:**\n- **Profile:** Casual, familiar listeners (~145 words, roughly 55–65 seconds at a relaxed conversational pace).\n- **Delivery:** Keep it dry and matter-of-fact rather than punchy—let the short pause before \"Two minutes\" and \"Anyway, they've just sent me a survey\" do the work instead of leaning into them like punchlines."
+}

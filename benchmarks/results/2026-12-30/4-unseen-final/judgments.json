@@ -1,0 +1,411 @@
+{
+  "judge": "antigravity gemini-helium-medium medium",
+  "judgments": {
+    "P006": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Please note there will be no sailings from the second to the fourth of February, while the M-V EE-fa is in dry dock for her annual survey.",
+        "Y": "You can book at skerrowferries dot example slash winter, or press two to speak to Keeva or Rory, Monday to Friday, nine a.m. to five p.m.",
+        "Z": "You can book online at skerrow ferries dot example, slash winter, or press two to speak to Caoimhe or Ruaridh, Monday to Friday, nine to five."
+      },
+      "why": "X wins because it sounds like a real person on a phone line while actually following the plain-text TTS brief with phonetic spellings, spaced URL phrasing, and natural times instead of a.m./p.m. abbreviations. Z reads pleasantly for a human actor but fails the core brief by leaving Aoife, Caoimhe, and Ruaridh unspelled for a plain-text TTS voice to mispronounce."
+    },
+    "P004": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [],
+        "Y": [
+          "finally",
+          "this week",
+          "just to make sure I wasn't imagining it",
+          "they've just sent me a survey"
+        ],
+        "Z": [
+          "finally",
+          "this week",
+          "just to check",
+          "a few days later",
+          "This morning"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "Changed 'did that walk twice' to walking once and then doing 'that exact same walk twice', which implies three walks total."
+        ]
+      },
+      "worst_line": {
+        "X": "But to cancel, you can only do it by letter.",
+        "Y": "I actually timed it afterwards, just to make sure I wasn't imagining it. Two minutes.",
+        "Z": "And the best part? This morning, they sent me a survey."
+      },
+      "why": "Y hits the requested length and sounds most like someone casually telling a friend, whereas Z slips into stand-up and generated-copy setups ('But to cancel?', 'And the best part?') while adding invented timestamps and confusing the walk count."
+    },
+    "P016": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "that's the only reason lakes don't freeze solid from the bottom up",
+          "start pushing apart into a rigid, open pattern with tiny gaps between them (liquid water below 4 degrees is not yet rigid)"
+        ],
+        "Y": [
+          "water molecules are shaped a bit like tiny magnets",
+          "begin lining up into a rigid, open, honeycomb-like pattern (liquid water below 4 degrees is not yet rigid)"
+        ],
+        "Z": [
+          "Down at the bottom, the water stays at a steady four degrees Celsius"
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [
+          "does not explain the autumn turnover cycle (warmer water rising to replace sinking cooled water)"
+        ],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Instead, they start pushing apart into a rigid, open pattern with tiny gaps between them.",
+        "Y": "Now, here’s where things get weird.",
+        "Z": "If you’ve ever seen a frozen lake in winter, you probably know it’s safe to walk on the ice only when it’s thick enough."
+      },
+      "why": "X opens with a concrete everyday image, builds the density idea naturally before naming it, and avoids canned transitions, whereas Z starts with an awkward safety tangent and leans heavily on formulaic hype lines."
+    },
+    "P012": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "On Earth, sunsets turn the sky red and orange.",
+          "it’s the exact opposite."
+        ],
+        "Y": [
+          "On Earth, we get red and orange sunsets.",
+          "it’s the opposite."
+        ],
+        "Z": [
+          "On Mars, a sunset turns the sky blue."
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "Oh, and because Mars is further away, the sun looks about two-thirds the size it does from Earth.",
+        "Y": "During the day, the Martian sky mostly looks rusty and dusty.",
+        "Z": "But that dust is so fine it happens to be the right size to let blue light through slightly better than other colours, so when the sun drops low, the sky around it goes blue instead."
+      },
+      "why": "Y hooks a non-space audience with a quick contrast and uses brisk, natural phrasing that fits a 30-second reel easily. Z covers the same facts, but its 35-word middle sentence copies the brief almost verbatim and is harder to follow on a single listen."
+    },
+    "P011": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "he always said the same thing"
+        ],
+        "Y": [
+          "always"
+        ],
+        "Z": []
+      },
+      "lost": {
+        "X": [
+          "That he came every Tuesday (dropped 'every Tuesday')",
+          "That the club started in 1976 (only implied via 'from the second week, back in 1976')"
+        ],
+        "Y": [
+          "Slightly distances the club's shared perspective by changing 'we offered to teach him' to 'People offered to teach him'"
+        ],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "We offered to teach him, more than once, and he always said the same thing: somebody had to mind the towels.",
+        "Y": "If you got out at the wrong end of the pool, he'd walk round with it.",
+        "Z": "Len Okafor came from the second week, every Tuesday, right up until last autumn."
+      },
+      "why": "All three avoid sentimentality and fit the brief, but Z keeps every fact accurate and holds the club's 'we' voice from start to finish ('While we swam'), while X drops 'every Tuesday' and slips into slightly more scripted phrasing like 'always said the same thing.' Y edges Z on sounding like a real person speaking aloud thanks to natural idioms, though it softens the ending slightly with 'just' and briefly steps out of 'we' with 'People offered.'"
+    },
+    "P001": {
+      "listen": [
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "Without Agena's mass"
+        ],
+        "Y": [
+          "climb into Gemini 8",
+          "When the latches lock",
+          "Without Agena’s weight to steady them"
+        ],
+        "Z": []
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": [
+          "dropped the roles command pilot and pilot",
+          "dropped that the tumble was violent",
+          "shifted the 75% fuel cost to using the re-entry thrusters early instead of the firing to stop the roll"
+        ]
+      },
+      "worst_line": {
+        "X": "Having used the re-entry thrusters early, they must land immediately.",
+        "Y": "Without Agena’s weight to steady them, the spin only gets worse—close to one revolution per second, possibly more.",
+        "Z": "Using the re-entry thrusters early has cost them seventy-five percent of that fuel."
+      },
+      "why": "X wins on listening because its restrained, clipped pacing leaves room for the pictures and preserves the dramatic order of events, while Z sounds the most naturally spoken despite slightly garbling the fuel-cost beat and dropping 'violently.' Y lands last in both rankings because it pads the story with generated-sounding documentary phrasing and adds an awkward, invented cause ('without Agena's weight to steady them')."
+    },
+    "P007": {
+      "listen": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "human": [
+        [
+          "Z"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "He knew every door, every dog, and every family along the lane.",
+          "at his usual time",
+          "carefully stitching the original brass buttons onto the fresh cloth.",
+          "of rain, wind, and winter mornings",
+          "The little label beside it",
+          "She didn't hesitate."
+        ],
+        "Y": [
+          "taking the brass buttons off the old jacket",
+          "Rain, wind, winter, summer.",
+          "The little label next to it",
+          "She didn't hesitate."
+        ],
+        "Z": [
+          "along the coast",
+          "Haddow's report was strict."
+        ]
+      },
+      "lost": {
+        "X": [],
+        "Y": [],
+        "Z": []
+      },
+      "worst_line": {
+        "X": "This went on not for a few weeks, or even a few months.",
+        "Y": "In his report, Haddow wrote that Pell, quote, \"stopped at every house, including two with no post, to say there was none.\"",
+        "Z": "To understand how that happened, you have to go back to nineteen fifty-one."
+      },
+      "why": "Z opens with an immediate mystery that keeps a distracted listener hooked and tells the story plainly without AI-template padding or invented weather and props. Y opens flatly, leans on mechanical transitions and a clunky spoken 'quote,' and shares X's stock phrasing."
+    },
+    "P010": {
+      "listen": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "human": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "unsupported": {
+        "X": [
+          "And no one came down to meet the boat.",
+          "What he found was eerie",
+          "Upstairs",
+          "the light wasn't burning",
+          "still hanging there",
+          "stark and simple"
+        ],
+        "Y": [
+          "which meant whoever had been tending it had finished their work for the day",
+          "the light wasn't showing",
+          "Then he checked the landings."
+        ],
+        "Z": [
+          "a passing ship noticed the lighthouse was dark",
+          "to greet them",
+          "What he found was an eerie stillness.",
+          "the harsh reality of the North Atlantic",
+          "massive"
+        ]
+      },
+      "lost": {
+        "X": [
+          "Changed 'the light wasn't seen' to 'the light wasn't burning'."
+        ],
+        "Y": [],
+        "Z": [
+          "Framed the passing ship as definitively noticing 'the lighthouse was dark' before mentioning the light hadn't been seen."
+        ]
+      },
+      "worst_line": {
+        "X": "What he found was eerie, not because of anything supernatural, but because everything looked almost normal.",
+        "Y": "The lamp itself had been cleaned and was ready to be lit, which meant whoever had been tending it had finished their work for the day.",
+        "Z": "The official conclusion was grounded in the harsh reality of the North Atlantic: the men had likely gone out to secure gear or check for damage, and a massive, unexpected wave swept all three into the sea."
+      },
+      "why": "Y sounds like a real narrator talking to one listener—opening on the empty lighthouse, using plain spoken rhythm with contractions, and landing a natural pivot question—while Z front-loads the roster chronologically and leans on stiff, generated tropes like 'eerie stillness,' 'told a different story,' and 'the harsh reality of the North Atlantic.'"
+    }
+  }
+}
